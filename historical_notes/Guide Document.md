@@ -6,7 +6,7 @@
 
 ## How this project works
 
-The goal is to read ancient myths first-hand to understand human storytelling and how early people saw nature. Thirteen traditions are listed below as candidates; none has been chosen yet.
+The goal is to read ancient myths first-hand to understand human storytelling and their nature. Thirteen traditions are listed below as candidates; none has been chosen yet.
 
 1. Choose a tradition and pick its source texts.
 2. Gather the original-language text and a public-domain translation to work from.
