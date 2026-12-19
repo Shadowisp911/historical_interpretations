@@ -6,7 +6,7 @@
 
 ## How this project works
 
-The goal is to read ancient myths first-hand to understand human storytelling and their nature. Thirteen traditions are listed below as candidates. Greek is selected first, starting with the Odyssey: see [[Odyssey sources]].
+The goal is to read ancient myths first-hand to understand human storytelling and their nature. Thirteen traditions are listed below as candidates. Greek is selected first, starting with the Odyssey: see [[Odyssey sources]]. The Odyssey is fully translated (all 24 books, from Allen's Greek), with a printable English edition in `Greek/Odyssey/Print edition`.
 
 1. Choose a tradition and pick its source texts.
 2. Gather the original-language text and a public-domain translation to work from.
@@ -21,13 +21,13 @@ The goal is to read ancient myths first-hand to understand human storytelling an
 
 ## Tracker
 
-Greek is selected; the other 12 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
+Greek is under way (Odyssey done); the other 12 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
 
 | Tradition | Status | Original language(s) | Approx. date of texts | Public-domain English |
 | --- | --- | --- | --- | --- |
 | Mesopotamian | Not chosen | Sumerian, Akkadian | c. 2100–600 BCE | Some |
 | Egyptian | Not chosen | Egyptian (Old, Middle, Late) | c. 2400 BCE–100 CE | Plenty |
-| Greek | Selected | Ancient Greek | c. 750 BCE–200 CE | Plenty |
+| Greek | Translating | Ancient Greek | c. 750 BCE–200 CE | Plenty |
 | Roman | Not chosen | Latin | 1st c. BCE–1st c. CE | Plenty |
 | Norse | Not chosen | Old Norse | written c. 1220–1270 CE | Plenty |
 | Celtic (Irish, Welsh) | Not chosen | Old and Middle Irish, Middle Welsh | written c. 1100–1400 CE | Plenty |
