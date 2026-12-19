@@ -73,10 +73,10 @@ of his own mind.
 The heron of forgetfulness it is called, the one who hovers over drinking bouts:  
 he steals a man's mind;  
 with that bird's feathers I was fettered  
-in the courts of Gunnlod.
+in the courts of Gunnlöð.
 
 I was drunk, I was very drunk  
-at wise Fialar's;  
+at wise Fjalarr's;  
 the best drinking is when each man  
 gets his own mind back again.
 
@@ -396,7 +396,7 @@ you yourself die the same;
 I know one thing that never dies:  
 the judgement on each one dead.
 
-I saw full folds for Fitiung's sons:  
+I saw full folds for Fitjungr's sons:  
 now they carry a beggar's staff;  
 wealth is like the blink of an eye:  
 it is the most fickle of friends.
@@ -489,12 +489,12 @@ and waited for my love;
 body and heart the wise girl was to me,  
 yet I did not have her for all that.
 
-I found Billing's daughter on the bed,  
+I found Billingr's daughter on the bed,  
 sun-white, sleeping:  
 a nobleman's pleasures seemed nothing to me  
 unless I could live with that body.
 
-"Towards evening you must come, Odin,  
+"Towards evening you must come, Óðinn,  
 if you want to talk a girl round;  
 all is lost unless we alone know  
 of such a sin together."
@@ -531,9 +531,9 @@ that is the mark of the unwise.
 I went to see the old giant: now I have come back;  
 I got little by keeping silent there:  
 with many words I spoke for my own advantage  
-in Suttung's halls.
+in Suttungr's halls.
 
-Gunnlod gave me on a golden chair  
+Gunnlöð gave me on a golden chair  
 a drink of the precious mead;  
 a bad reward I let her have afterwards  
 for her whole heart,  
@@ -546,29 +546,29 @@ so I risked my head.
 
 Of the cheaply bought looks I have made good use,  
 the wise lack for little;  
-for Odrerir has now come up  
+for Óðrerir has now come up  
 to the rim of the holy places of men.
 
 I doubt that I would have come back  
 out of the giants' courts  
-if I had not had the help of Gunnlod, the good woman,  
+if I had not had the help of Gunnlöð, the good woman,  
 whom I laid my arm around.
 
 The next day the frost giants went  
 to ask for the High One's counsel  
 in the High One's hall:  
-they asked about Bolverk, whether he had come back among the gods  
-or whether Suttung had slain him.
+they asked about Bölverkr, whether he had come back among the gods  
+or whether Suttungr had slain him.
 
-A ring-oath I think Odin has sworn:  
+A ring-oath I think Óðinn has sworn:  
 how can his pledges be trusted?  
-He left Suttung cheated of his drink  
-and made Gunnlod weep.
+He left Suttungr cheated of his drink  
+and made Gunnlöð weep.
 
 <center>———</center>
 
 It is time to chant from the sage's seat  
-at the well of Urd;  
+at the well of Urðr;  
 I saw and was silent, I saw and I thought,  
 I listened to the speech of men:  
 I heard them talk of runes, nor were they silent about counsel,  
@@ -578,13 +578,13 @@ I heard them say this:
 
 <center>———</center>
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 do not get up at night unless you are on watch  
 or you are looking for a place outside to relieve yourself.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 in the arms of a woman skilled in magic you should not sleep,  
@@ -595,19 +595,19 @@ for the assembly nor for the king's word;
 you will not want food nor any man's joy,  
 you will go to sleep full of sorrow.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never lure another man's wife  
 into secret talk.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 on mountain or fjord, if you happen to travel,  
 take plenty of food with you.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never let a bad man  
@@ -620,7 +620,7 @@ by the words of a bad woman:
 a lying tongue was the death of him,  
 and not over a true charge at all.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 you know, if you have a friend whom you trust well,  
@@ -628,13 +628,13 @@ go often to see him;
 for brushwood grows and tall grass  
 on the road that no one walks.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 draw a good man to you with pleasant talk  
 and learn healing charms while you live.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never be the first  
@@ -642,7 +642,7 @@ to break with your friend.
 Sorrow eats the heart if you cannot tell  
 someone all your mind.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 you should never exchange words  
@@ -658,14 +658,14 @@ another all his mind;
 anything is better than to be fickle;  
 he is no friend to another who only says what pleases.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 not even three words should you quarrel with a worse man;  
 often the better man gives way  
 when the worse man fights.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 be neither a shoemaker nor a shaft-maker,  
@@ -673,26 +673,26 @@ unless it is for yourself;
 if the shoe is badly made or the shaft is crooked,  
 then evil is wished on you.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 wherever you know of evil, call it evil,  
 and give your enemies no peace.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never be glad at evil,  
 but let good things please you.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 you should not look up in battle  
 (the sons of men become like madmen),  
 lest men cast a spell on you.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 if you want to win a good woman for pleasant talk  
@@ -700,14 +700,14 @@ and get joy from her,
 you should make fair promises and keep them;  
 no one tires of good if he gets it.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 I bid you be wary, but not too wary;  
 be most wary of ale and of another man's wife,  
 and of the third thing, that thieves do not trick you.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never hold up to mockery or laughter  
@@ -718,7 +718,7 @@ what kin they are who come;
 no man is so good that no fault goes with him,  
 nor so bad that he is good for nothing.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 never laugh at a grey-haired sage:  
@@ -728,7 +728,7 @@ from the one who hangs among the hides
 and dangles among the skins  
 and swings among the rennet-bags.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 do not bark at a guest or drive him from your gate;  
@@ -739,7 +739,7 @@ to open for everyone;
 give a ring, or it will call down on you  
 every kind of harm on your limbs.
 
-I counsel you, Loddfafnir, take my counsel:  
+I counsel you, Loddfáfnir, take my counsel:  
 it will help you if you take it,  
 it will do you good if you get it:  
 wherever you drink ale, choose the power of earth;  
@@ -753,7 +753,7 @@ the soil should take up a flood.
 
 I know that I hung on a windy tree  
 all of nine nights,  
-wounded with a spear and given to Odin,  
+wounded with a spear and given to Óðinn,  
 myself to myself,  
 on that tree of which no man knows  
 from what roots it runs.
@@ -764,9 +764,9 @@ I took up the runes, screaming I took them:
 I fell back from there.
 
 Nine mighty songs I learned from the famous son  
-of Bolthor, Bestla's father,  
+of Bölþorn, Bestla's father,  
 and I got a drink of the precious mead,  
-poured from Odrerir.
+poured from Óðrerir.
 
 Then I began to grow fruitful and wise,  
 and to grow and to thrive;  
@@ -780,9 +780,9 @@ which the mighty sage coloured
 and the great gods made  
 and the Sage of the gods carved,
 
-Odin among the Aesir, and Dain for the elves,  
-Dvalin for the dwarfs,  
-Asvid for the giants,  
+Óðinn among the Æsir, and Dáinn for the elves,  
+Dvalinn for the dwarfs,  
+Ásviðr for the giants,  
 I carved some myself.
 
 Do you know how to carve? Do you know how to read?  
@@ -794,7 +794,7 @@ It is better not to ask than to sacrifice too much:
 a gift always looks for a return;  
 it is better not to send than to slaughter too much:  
 . . . . . . . . . . .  
-So Thund carved before the history of peoples;  
+So Þundr carved before the history of peoples;  
 there he rose up, when he came back.
 
 <center>———</center>
@@ -871,13 +871,13 @@ that man will not sink before swords.
 
 I know a fourteenth: if I must count up the gods  
 before the host of men,  
-of the Aesir and the elves, I know the difference between them all;  
+of the Æsir and the elves, I know the difference between them all;  
 few who are unwise know that.
 
-I know a fifteenth, which Thiodrerir sang,  
-the dwarf, before Delling's doors:  
-he sang strength to the Aesir, and success to the elves,  
-wisdom to Hroptatyr.
+I know a fifteenth, which Þjóðrerir sang,  
+the dwarf, before Dellingr's doors:  
+he sang strength to the Æsir, and success to the elves,  
+wisdom to Hroptatýr.
 
 I know a sixteenth: if I want to have  
 all the heart and love of a clever woman,  
@@ -886,7 +886,7 @@ and change all her thoughts.
 
 I know a seventeenth, so that the young girl  
 will hardly shun me.  
-Of these songs, Loddfafnir,  
+Of these songs, Loddfáfnir,  
 you will long be in want;  
 yet they would be good for you if you got them,  
 useful if you learned them,  

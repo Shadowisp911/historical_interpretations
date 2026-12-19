@@ -32,7 +32,7 @@ So the practical way to make our own translation is to translate from a public-d
 
 ## Names in the translation
 
-Names are given in a plain English spelling of the Old Norse: þ becomes th, ð becomes d, ǫ and ø become o, and accents are dropped (Óðinn becomes Odin, Þórr becomes Thor, Iðavǫllr becomes Idavoll). Names are kept rather than translated, as in the Odyssey.
+Names are kept in Old Norse, in the standard dictionary spelling (Óðinn, Þórr, Yggdrasill, Iðavöllr), and in the form a name takes as the subject of a sentence. [[00 Name key]] lists every name used, with the plain English spelling found in older books (Odin, Thor, Yggdrasil, Idavoll). Descriptive titles such as Valföðr are translated in the poems (Father of the Slain) when they are used as titles, and kept as names in the lists of Óðinn's names.
 
 ## Our translation
 
@@ -41,3 +41,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 <!-- poems -->
 - 1 Völuspá (The Seeress's Prophecy): [[01 Völuspá (English, reading)|reading version]] · [[01 Völuspá (English)|numbered]] · [[01 Völuspá (Old Norse)|Old Norse]]
 - 2 Hávamál (The Sayings of the High One): [[02 Hávamál (English, reading)|reading version]] · [[02 Hávamál (English)|numbered]] · [[02 Hávamál (Old Norse)|Old Norse]]
+- 3 Vafþrúðnismál (The Lay of Vafthrudnir): [[03 Vafþrúðnismál (English, reading)|reading version]] · [[03 Vafþrúðnismál (English)|numbered]] · [[03 Vafþrúðnismál (Old Norse)|Old Norse]]
+- 4 Grímnismál (The Lay of Grimnir): [[04 Grímnismál (English, reading)|reading version]] · [[04 Grímnismál (English)|numbered]] · [[04 Grímnismál (Old Norse)|Old Norse]]

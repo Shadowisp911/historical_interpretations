@@ -8,7 +8,7 @@ text/CODE.txt: Neckel's Old Norse, typed from the scans.
   12 a | b         stanza 12 starts; ' | ' separates the two half-lines
   a | b            a long line;  a line without ' | ' is a full line
   @LODD            the Loddfáfnir refrain of Hávamál (three lines)
-  > text           prose (one paragraph per line)
+  > text           prose (one paragraph per line; {@p N} marks a page break inside it)
   ---              Neckel's section rule
   blank line       ends a stanza
 english/CODE.txt: the translation, same layout without the ' | ' and @p,
@@ -83,7 +83,7 @@ def build(code, outdir):
         eprose = [it[1] for it in eitems if it[0] == 'prose']
     n = meta['n']; name = meta['name']
     stem = f'{n:02d} {name}'
-    pages = [it[1] for it in items if it[0] == 'page'] + [p for it in items if it[0] == 'stanza' for p in it[3].values()]
+    pages = [it[1] for it in items if it[0] == 'page'] + [int(x) for it in items if it[0] == 'prose' for x in re.findall(r'\{@p (\d+)\}', it[1])] + [p for it in items if it[0] == 'stanza' for p in it[3].values()]
     stanzas = [it for it in items if it[0] == 'stanza']
     # Old Norse note
     L = ['---', f'poem: "{name}"', f'neckel_title: "{title}"', f'number: {n}',
@@ -101,7 +101,7 @@ def build(code, outdir):
         elif it[0] == 'rule':
             L += ['<center>———</center>', '']
         elif it[0] == 'prose':
-            L += [it[1], '']
+            L += [re.sub(r'\{@p (\d+)\}', lambda m: f'*{page_link(int(m.group(1)))}*', it[1]), '']
         elif it[0] == 'stanza':
             num, lines = it[1], it[2]
             breaks = it[3]
@@ -163,3 +163,42 @@ if __name__ == '__main__':
             if os.path.exists(os.path.join(out, stem + ' (English).md')):
                 rows.append(f"- {m['n']} {m['name']} ({m['english']}): [[{stem} (English, reading)|reading version]] · [[{stem} (English)|numbered]] · [[{stem} (Old Norse)|Old Norse]]")
         open(src, 'w', encoding='utf-8').write(head + '\n' + '\n'.join(rows) + '\n')
+    # name key: Old Norse names used in the English, with plain English spellings
+    names = json.load(open(os.path.join(HERE, 'names.json'), encoding='utf-8'))
+    texts = {}
+    for code, m in META.items():
+        p = os.path.join(HERE, 'english', code + '.txt')
+        if os.path.exists(p):
+            texts[m['n']] = open(p, encoding='utf-8').read()
+    used = []
+    for on, plain in names.items():
+        key = on.split(' (')[0]
+        where = [n for n, t in sorted(texts.items()) if re.search(r'(?<!\w)' + re.escape(key) + r'(?!\w)', t)]
+        if where:
+            used.append((key, plain, where))
+    # names with Old Norse letters that are not listed get an automatic plain spelling
+    def fold(w):
+        for x, y in (('Þ', 'Th'), ('þ', 'th'), ('ð', 'd'), ('Ð', 'D'), ('Æ', 'Ae'), ('æ', 'ae'), ('Œ', 'Oe'), ('œ', 'oe'),
+                     ('Ö', 'O'), ('ö', 'o'), ('ǫ', 'o'), ('ø', 'o'), ('Á', 'A'), ('á', 'a'), ('É', 'E'), ('é', 'e'),
+                     ('Í', 'I'), ('í', 'i'), ('Ó', 'O'), ('ó', 'o'), ('Ú', 'U'), ('ú', 'u'), ('Ý', 'Y'), ('ý', 'y')):
+            w = w.replace(x, y)
+        return w
+    known = {k for k, _, _ in used}
+    titles = {m['name'].split()[0] for m in META.values()}
+    found = {}
+    for n, t in texts.items():
+        for w in re.findall(r"(?<!\w)[A-ZÁÉÍÓÚÝÞÆÖŒØ][\wáéíóúýþðæöœøǫ]*", t):
+            if w in known or w in titles or fold(w) == w:
+                continue
+            found.setdefault(w, set()).add(n)
+    for w, ns in found.items():
+        used.append((w, fold(w), sorted(ns)))
+    used.sort(key=lambda u: fold(u[0]).lower())
+    K = ['---', 'title: "Poetic Edda: name key"', '---', '', '# Poetic Edda: name key', '',
+         'The translation keeps the Old Norse names in their standard dictionary form. This key gives the plain English spelling '
+         'often used in older books, where þ is written th, ð d, ǫ or ö o, and accents are dropped. A few names whose meaning '
+         'is usually translated (Valföðr, Father of the Slain) are given with their meaning instead.', '',
+         '| Old Norse | Plain English | Poems |', '| --- | --- | --- |']
+    for on, plain, where in used:
+        K.append(f"| {on} | {plain} | {', '.join(str(w) for w in where)} |")
+    open(os.path.join(out, '00 Name key.md'), 'w', encoding='utf-8').write('\n'.join(K) + '\n')
