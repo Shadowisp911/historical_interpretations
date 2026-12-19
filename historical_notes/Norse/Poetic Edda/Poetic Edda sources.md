@@ -57,3 +57,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 16 Grípisspá (Gripir's Prophecy): [[16 Grípisspá (English, reading)|reading version]] · [[16 Grípisspá (English)|numbered]] · [[16 Grípisspá (Old Norse)|Old Norse]]
 - 17 Reginsmál (The Sayings of Regin): [[17 Reginsmál (English, reading)|reading version]] · [[17 Reginsmál (English)|numbered]] · [[17 Reginsmál (Old Norse)|Old Norse]]
 - 18 Fáfnismál (The Sayings of Fafnir): [[18 Fáfnismál (English, reading)|reading version]] · [[18 Fáfnismál (English)|numbered]] · [[18 Fáfnismál (Old Norse)|Old Norse]]
+- 19 Sigrdrífumál (The Sayings of Sigrdrifa): [[19 Sigrdrífumál (English, reading)|reading version]] · [[19 Sigrdrífumál (English)|numbered]] · [[19 Sigrdrífumál (Old Norse)|Old Norse]]
+- 20 Brot af Sigurðarkviðu (Fragment of a Poem of Sigurd): [[20 Brot af Sigurðarkviðu (English, reading)|reading version]] · [[20 Brot af Sigurðarkviðu (English)|numbered]] · [[20 Brot af Sigurðarkviðu (Old Norse)|Old Norse]]
