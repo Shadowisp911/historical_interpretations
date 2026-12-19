@@ -63,3 +63,6 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 22 Sigurðarkviða in skamma (The Short Poem of Sigurd): [[22 Sigurðarkviða in skamma (English, reading)|reading version]] · [[22 Sigurðarkviða in skamma (English)|numbered]] · [[22 Sigurðarkviða in skamma (Old Norse)|Old Norse]]
 - 23 Helreið Brynhildar (Brynhild's Ride to Hel): [[23 Helreið Brynhildar (English, reading)|reading version]] · [[23 Helreið Brynhildar (English)|numbered]] · [[23 Helreið Brynhildar (Old Norse)|Old Norse]]
 - 24 Dráp Niflunga (The Killing of the Niflungs): [[24 Dráp Niflunga (English, reading)|reading version]] · [[24 Dráp Niflunga (English)|numbered]] · [[24 Dráp Niflunga (Old Norse)|Old Norse]]
+- 25 Guðrúnarkviða II (The Second Poem of Gudrun): [[25 Guðrúnarkviða II (English, reading)|reading version]] · [[25 Guðrúnarkviða II (English)|numbered]] · [[25 Guðrúnarkviða II (Old Norse)|Old Norse]]
+- 26 Guðrúnarkviða III (The Third Poem of Gudrun): [[26 Guðrúnarkviða III (English, reading)|reading version]] · [[26 Guðrúnarkviða III (English)|numbered]] · [[26 Guðrúnarkviða III (Old Norse)|Old Norse]]
+- 27 Oddrúnargrátr (Oddrun's Lament): [[27 Oddrúnargrátr (English, reading)|reading version]] · [[27 Oddrúnargrátr (English)|numbered]] · [[27 Oddrúnargrátr (Old Norse)|Old Norse]]
