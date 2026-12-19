@@ -55,3 +55,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 14 Helgakviða Hundingsbana II (The Second Poem of Helgi Hundingsbani): [[14 Helgakviða Hundingsbana II (English, reading)|reading version]] · [[14 Helgakviða Hundingsbana II (English)|numbered]] · [[14 Helgakviða Hundingsbana II (Old Norse)|Old Norse]]
 - 15 Frá dauða Sinfjötla (Of Sinfiotli's Death): [[15 Frá dauða Sinfjötla (English, reading)|reading version]] · [[15 Frá dauða Sinfjötla (English)|numbered]] · [[15 Frá dauða Sinfjötla (Old Norse)|Old Norse]]
 - 16 Grípisspá (Gripir's Prophecy): [[16 Grípisspá (English, reading)|reading version]] · [[16 Grípisspá (English)|numbered]] · [[16 Grípisspá (Old Norse)|Old Norse]]
+- 17 Reginsmál (The Sayings of Regin): [[17 Reginsmál (English, reading)|reading version]] · [[17 Reginsmál (English)|numbered]] · [[17 Reginsmál (Old Norse)|Old Norse]]
+- 18 Fáfnismál (The Sayings of Fafnir): [[18 Fáfnismál (English, reading)|reading version]] · [[18 Fáfnismál (English)|numbered]] · [[18 Fáfnismál (Old Norse)|Old Norse]]
