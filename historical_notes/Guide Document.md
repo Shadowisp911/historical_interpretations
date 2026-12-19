@@ -6,7 +6,7 @@
 
 ## How this project works
 
-The goal is to read ancient myths first-hand to understand human storytelling and their nature. Thirteen traditions are listed below as candidates. Greek is selected first, starting with the Odyssey: see [[Odyssey sources]]. The Odyssey is fully translated (all 24 books, from Allen's Greek), with a printable English edition in `Greek/Odyssey/Print edition`.
+The goal is to read ancient myths first-hand to understand human storytelling and their nature. Thirteen traditions are listed below as candidates. Greek is selected first. The Odyssey is **complete**: all 24 books translated from Allen's Greek, with a printable English edition (see the Greek texts table below).
 
 1. Choose a tradition and pick its source texts.
 2. Gather the original-language text and a public-domain translation to work from.
@@ -21,7 +21,7 @@ The goal is to read ancient myths first-hand to understand human storytelling an
 
 ## Tracker
 
-Greek is under way (Odyssey done); the other 12 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
+Greek is under way, with the Odyssey complete; the other 12 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
 
 | Tradition | Status | Original language(s) | Approx. date of texts | Public-domain English |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,18 @@ Greek is under way (Odyssey done); the other 12 are candidates. Edit the Status 
 | Mesoamerican | Not chosen | K'iche' Maya, Yucatec Maya, Nahuatl | written 16th–18th c. CE | Scarce |
 | Hittite / Canaanite | Not chosen | Hittite, Ugaritic | c. 1400–1200 BCE | Scarce |
 | Finnish | Not chosen | Finnish | collected 1835–1849 CE | Plenty |
+
+### Greek texts
+
+The Greek tradition has several core texts. The Greek row above stays at Translating until all the chosen texts are done and combined.
+
+| Text | Status | Notes |
+| --- | --- | --- |
+| Homer, *Odyssey* | **Complete** (Dec 19, 2026) | All 24 books translated from T. W. Allen's Greek. Book notes: [[Odyssey sources]]. Printable English edition: `Greek/Odyssey/Print edition/The Odyssey (English, print).pdf` |
+| Homer, *Iliad* | Not started | |
+| Hesiod, *Theogony* and *Works and Days* | Not started | |
+| Homeric Hymns | Not started | |
+| Apollodorus, *Library* | Not started | |
 
 ## Key texts and translations
 
