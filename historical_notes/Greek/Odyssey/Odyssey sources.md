@@ -46,6 +46,10 @@ The British Library manuscripts were digitised, but the BL catalogue currently s
 - **A. T. Murray, Loeb edition, 1919** (public domain). The starting digital text, from the [Perseus Digital Library's TEI file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml), whose encoding is CC BY-SA 4.0, so credit Perseus if the text is shared.
 - Read online with word-by-word help: [Perseus catalogue entry](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0012.tlg002) (clicking a word gives its dictionary entry and grammar).
 
+## Our translation
+
+A plain English translation made directly from Allen's Greek, with no scholarly notes. Done so far: Book 1, as [[Odyssey 01 (English, reading)|a reading version]] and [[Odyssey 01 (English)|a line-numbered version]] that matches the Greek line for line.
+
 ## Suggested workflow
 
 1. Translate a book at a time from the Greek notes, linking each translation line to its Greek line with the block ids (for example `[[Odyssey 01 (Greek)#^l1]]`).
