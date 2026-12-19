@@ -34,7 +34,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `23` to look after the house and guard all its possessions. ^l23
 `24` But come, who will go with you and carry a light for you? ^l24
 `25` You will not let the maids go before you, who could give you light.” ^l25
-`26` Then wise Telemachus answered her in turn: ^l26
+`26` Then thoughtful Telemachus answered her in turn: ^l26
 `27` “This stranger here; for I will not let a man be idle ^l27
 `28` who eats from my ration, even if he has come from far away.” ^l28
 `29` So he spoke, and her words remained unwinged. ^l29
@@ -612,4 +612,4 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `601` not alone, for her handmaids went with her too. ^l601
 `602` And going up to the upper room with her serving women ^l602
 `603` she wept then for Odysseus, her dear husband, until ^l603
-`604` gleaming-eyed Athena cast sweet sleep on her eyelids. ^l604
+`604` grey-eyed Athena cast sweet sleep on her eyelids. ^l604

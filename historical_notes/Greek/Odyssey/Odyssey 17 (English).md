@@ -53,7 +53,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `42` I would never see you again, when you went off in the ship to Pylos ^l42
 `43` in secret, against my will, after news of your dear father. ^l43
 `44` But come, tell me how you met with the sight of him.” ^l44
-`45` Then wise Telemachus answered her in turn: ^l45
+`45` Then thoughtful Telemachus answered her in turn: ^l45
 `46` “My mother, do not stir up weeping in me, nor shake ^l46
 `47` the heart in my breast, when I have just escaped sheer destruction. ^l47
 `48` Instead, bathe and put clean clothes on your body, ^l48
@@ -85,7 +85,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `74` Peiraeus was the first to speak to him: ^l74
 `75` “Telemachus, send women to my house quickly, ^l75
 `76` so that I may send you the gifts that Menelaus gave you.” ^l76
-`77` Then wise Telemachus answered him in turn: ^l77
+`77` Then thoughtful Telemachus answered him in turn: ^l77
 `78` “Peiraeus, we do not know how these things will turn out. ^l78
 `79` If the proud suitors kill me in secret ^l79
 `80` in the halls and divide all my father's goods among them, ^l80
@@ -115,7 +115,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `104` went off with the sons of Atreus to Ilium; and you could not bring yourself, ^l104
 `105` before the proud suitors came into this house, ^l105
 `106` to tell me plainly about your father's return, if you heard anything.” ^l106
-`107` Then wise Telemachus answered her in turn: ^l107
+`107` Then thoughtful Telemachus answered her in turn: ^l107
 `108` “Then I will tell you the truth, mother. ^l108
 `109` We went to Pylos and to Nestor, shepherd of the people; ^l109
 `110` and he received me in his high house ^l110
@@ -398,9 +398,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `387` but no one would invite a beggar, to eat him out of house and home. ^l387
 `388` But you are always harsher than all the suitors ^l388
 `389` to the servants of Odysseus, and to me most of all; but I ^l389
-`390` do not care, as long as prudent Penelope ^l390
+`390` do not care, as long as wise Penelope ^l390
 `391` is alive in the halls, and godlike Telemachus.” ^l391
-`392` Then wise Telemachus answered him in turn: ^l392
+`392` Then thoughtful Telemachus answered him in turn: ^l392
 `393` “Quiet; do not answer him at length for my sake. ^l393
 `394` Antinous always likes to provoke people spitefully ^l394
 `395` with harsh words, and he urges the others on too.” ^l395
@@ -606,7 +606,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `595` First of all keep yourself safe, and think in your heart ^l595
 `596` that nothing happens to you; many of the Achaeans are plotting evil; ^l596
 `597` may Zeus destroy them before they bring harm on us.” ^l597
-`598` Then wise Telemachus answered him in turn: ^l598
+`598` Then thoughtful Telemachus answered him in turn: ^l598
 `599` “It will be so, old friend; go when you have had your evening meal; ^l599
 `600` and come in the morning and bring fine animals for sacrifice; ^l600
 `601` all these things here will be my care, and the immortals'.” ^l601

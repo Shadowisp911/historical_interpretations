@@ -273,7 +273,7 @@ What land is this, what people, what men live here?
 Is it some clear-skied island, or a headland  
 of the rich mainland that lies sloping into the sea?”  
 
-Then the goddess, gleaming-eyed Athena, said to him:  
+Then the goddess, grey-eyed Athena, said to him:  
 
 “You are a fool, stranger, or you have come from far away,  
 if you ask about this land. It is not so very  
@@ -328,7 +328,7 @@ and set them down where I myself lay on the sand.
 Then they went aboard and left for well-peopled Sidon;  
 and I was left behind, grieving at heart.”  
 
-So he spoke, and the goddess, gleaming-eyed Athena, smiled  
+So he spoke, and the goddess, grey-eyed Athena, smiled  
 and stroked him with her hand; and she took the form of a woman,  
 beautiful and tall and skilled in splendid handiwork;  
 and she spoke to him and said winged words:  
@@ -374,7 +374,7 @@ in some other land, and I think you are mocking me
 when you say these things, to deceive my mind:  
 tell me whether I have truly come to my dear native land.”  
 
-Then the goddess, gleaming-eyed Athena, answered him:  
+Then the goddess, grey-eyed Athena, answered him:  
 
 “Always such is the thought in your breast;  
 and so I cannot abandon you in your misery,  
@@ -411,7 +411,7 @@ and we will give you gifts too, as before,
 if the daughter of Zeus, driver of the spoil, graciously lets  
 me live and lets my dear son grow to manhood.”  
 
-Then the goddess, gleaming-eyed Athena, said to him:  
+Then the goddess, grey-eyed Athena, said to him:  
 
 “Take heart, do not let these things trouble your mind.  
 But let us put the goods in the inmost part of the wondrous cave  
@@ -427,7 +427,7 @@ who bears the aegis, set a stone against the entrance.
 
 Then the two sat down by the trunk of the sacred olive tree  
 and planned the destruction of the arrogant suitors.  
-And the goddess, gleaming-eyed Athena, began to speak:  
+And the goddess, grey-eyed Athena, began to speak:  
 
 “Son of Laertes, sprung from Zeus, resourceful Odysseus,  
 consider how you will lay hands on the shameless suitors,  
@@ -445,11 +445,11 @@ if you, goddess, had not told me each thing rightly.
 But come, weave a plan by which I may pay them back;  
 and stand by me yourself, and put bold courage in me,  
 as when we loosed the shining crown of Troy.  
-If you would stand by me with such eagerness, gleaming-eyed one,  
+If you would stand by me with such eagerness, grey-eyed one,  
 I would fight even three hundred men  
 with you, lady goddess, if you would gladly help me.”  
 
-Then the goddess, gleaming-eyed Athena, answered him:  
+Then the goddess, grey-eyed Athena, answered him:  
 
 “Indeed I will be with you, and you will not be out of my mind,  
 when we are at this work; and I think that some  
@@ -481,7 +481,7 @@ Resourceful Odysseus answered her and said:
 Was it so that he too might wander and suffer pains  
 on the barren sea, while others devour his livelihood?”  
 
-Then the goddess, gleaming-eyed Athena, answered him:  
+Then the goddess, grey-eyed Athena, answered him:  
 
 “Do not let him weigh too much on your heart.  
 I sent him myself, so that he might win good fame  

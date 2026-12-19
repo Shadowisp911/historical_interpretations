@@ -515,7 +515,7 @@ and do not tell her every word that you know well,
 but tell her one part, and let the other be hidden.  
 But no murder will come to you, Odysseus, from your wife;  
 for she is very wise and her mind is full of good thoughts,  
-the daughter of Icarius, prudent Penelope.  
+the daughter of Icarius, wise Penelope.  
 She was a young bride when we left her  
 as we went to the war; and she had a child at her breast,  
 a baby, who now, I think, sits among the number of men,  

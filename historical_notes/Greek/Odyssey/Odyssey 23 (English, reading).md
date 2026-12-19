@@ -152,7 +152,7 @@ goes into exile, leaving his kinsmen and his native land;
 but we have killed the bulwark of the city, those who were by far the best  
 of the young men in Ithaca; I bid you think about this.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “See to this yourself, dear father; for they say  
 your counsel is the best among men, and no other  
@@ -285,7 +285,7 @@ and gladly they set foot on land, escaped from evil;
 so welcome to her was her husband as she gazed at him,  
 and she would not quite let her white arms go from his neck.  
 And rosy-fingered Dawn would have appeared to them as they wept,  
-had not the goddess, gleaming-eyed Athena, thought of something else.  
+had not the goddess, grey-eyed Athena, thought of something else.  
 She held back the long night at its end, and held back  
 golden-throned Dawn at Ocean, and would not let her yoke  
 her swift-footed horses that bring light to men,  
@@ -398,7 +398,7 @@ giving him bronze and gold in plenty, and clothing.
 This was the last thing he told, when sweet sleep  
 that loosens the limbs leapt upon him, loosening the cares of his heart.  
 
-Then the goddess, gleaming-eyed Athena, thought of something else.  
+Then the goddess, grey-eyed Athena, thought of something else.  
 When she judged in her heart that Odysseus  
 had had his fill of love with his wife and of sleep,  
 at once she roused golden-throned early Dawn from Ocean  

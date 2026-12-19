@@ -327,7 +327,7 @@ with words; but Odysseus pressed his mouth shut with his strong hands
 without stopping, and saved all the Achaeans,  
 and held him so until Pallas Athena led you away.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Menelaus, son of Atreus, fostered by Zeus, leader of the people,  
 all the more painful; for none of this kept off grim death from him,  
@@ -358,7 +358,7 @@ and sat down by Telemachus, and spoke and called him by name:
 to shining Lacedaemon, over the broad back of the sea?  
 Public business or private? Tell me this truly.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Menelaus, son of Atreus, fostered by Zeus, leader of the people,  
 I came in case you could tell me some news of my father.  
@@ -645,7 +645,7 @@ three horses and a polished chariot; and then
 I will give you a fine cup, so that you can pour drink offerings to the immortal gods  
 and remember me all your days.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Son of Atreus, do not keep me here for long.  
 For I could stay sitting beside you for a year,  
@@ -755,7 +755,7 @@ to stop their work and prepare a feast for them?
 I wish they would stop their wooing and never gather anywhere else again,  
 and would eat their last and final meal here now;  
 you who gather here so often and waste away so much wealth,  
-the property of wise Telemachus; you never heard  
+the property of thoughtful Telemachus; you never heard  
 from your fathers in the old days, when you were children,  
 what sort of man Odysseus was among your parents,  
 how he never did or said anything unjust to anyone  

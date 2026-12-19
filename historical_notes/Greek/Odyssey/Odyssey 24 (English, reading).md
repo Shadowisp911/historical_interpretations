@@ -413,7 +413,7 @@ and he spoke to him with winged words:
 “Father, surely one of the gods who live forever  
 has made you finer to look at, in looks and in stature.”  
 
-Then wise Laertes answered him:  
+Then thoughtful Laertes answered him:  
 
 “I wish, Father Zeus, and Athena, and Apollo,  
 that I were such as I was when I took Nericus, the well-built citadel  
@@ -574,7 +574,7 @@ to where men fight and the best are tested:
 not to shame the family of your fathers, who in the past  
 have been distinguished for strength and courage over all the earth.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “You will see, dear father, if you wish, that in this spirit  
 I will not shame your family, as you say.”  
@@ -584,10 +584,10 @@ So he spoke, and Laertes was glad, and said:
 “What a day is this for me, dear gods! I am truly glad:  
 my son and my grandson are vying with each other in courage.”  
 
-Then gleaming-eyed Athena came and stood beside him and said:  
+Then grey-eyed Athena came and stood beside him and said:  
 
 “Son of Arceisius, dearest by far of all my companions,  
-pray to the gleaming-eyed maiden and to Father Zeus,  
+pray to the grey-eyed maiden and to Father Zeus,  
 and then at once poise your long-shadowed spear and throw it.”  
 
 So she spoke, and Pallas Athena breathed great strength into him.  
@@ -612,8 +612,8 @@ and they turned toward the town, eager to save their lives.
 Much-enduring bright Odysseus gave a terrible shout,  
 and gathering himself he swooped like a high-flying eagle.  
 And then the son of Cronos hurled a smoking thunderbolt,  
-and it fell in front of the gleaming-eyed daughter of the mighty father.  
-Then gleaming-eyed Athena spoke to Odysseus:  
+and it fell in front of the grey-eyed daughter of the mighty father.  
+Then grey-eyed Athena spoke to Odysseus:  
 
 “Son of Laertes, sprung from Zeus, resourceful Odysseus,  
 hold back, stop the strife of this war that spares no one,  

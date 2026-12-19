@@ -454,7 +454,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `443` but tell her one part, and let the other be hidden. ^l443
 `444` But no murder will come to you, Odysseus, from your wife; ^l444
 `445` for she is very wise and her mind is full of good thoughts, ^l445
-`446` the daughter of Icarius, prudent Penelope. ^l446
+`446` the daughter of Icarius, wise Penelope. ^l446
 `447` She was a young bride when we left her ^l447
 `448` as we went to the war; and she had a child at her breast, ^l448
 `449` a baby, who now, I think, sits among the number of men, ^l449

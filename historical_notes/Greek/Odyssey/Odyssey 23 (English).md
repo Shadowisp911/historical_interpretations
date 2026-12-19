@@ -131,7 +131,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 23 (Gr
 `120` goes into exile, leaving his kinsmen and his native land; ^l120
 `121` but we have killed the bulwark of the city, those who were by far the best ^l121
 `122` of the young men in Ithaca; I bid you think about this.” ^l122
-`123` Then wise Telemachus answered him in turn: ^l123
+`123` Then thoughtful Telemachus answered him in turn: ^l123
 `124` “See to this yourself, dear father; for they say ^l124
 `125` your counsel is the best among men, and no other ^l125
 `126` man among mortal men could rival you. ^l126
@@ -250,7 +250,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 23 (Gr
 `239` so welcome to her was her husband as she gazed at him, ^l239
 `240` and she would not quite let her white arms go from his neck. ^l240
 `241` And rosy-fingered Dawn would have appeared to them as they wept, ^l241
-`242` had not the goddess, gleaming-eyed Athena, thought of something else. ^l242
+`242` had not the goddess, grey-eyed Athena, thought of something else. ^l242
 `243` She held back the long night at its end, and held back ^l243
 `244` golden-throned Dawn at Ocean, and would not let her yoke ^l244
 `245` her swift-footed horses that bring light to men, ^l245
@@ -352,7 +352,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 23 (Gr
 `341` giving him bronze and gold in plenty, and clothing. ^l341
 `342` This was the last thing he told, when sweet sleep ^l342
 `343` that loosens the limbs leapt upon him, loosening the cares of his heart. ^l343
-`344` Then the goddess, gleaming-eyed Athena, thought of something else. ^l344
+`344` Then the goddess, grey-eyed Athena, thought of something else. ^l344
 `345` When she judged in her heart that Odysseus ^l345
 `346` had had his fill of love with his wife and of sleep, ^l346
 `347` at once she roused golden-throned early Dawn from Ocean ^l347

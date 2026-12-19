@@ -383,7 +383,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `372` and he spoke to him with winged words: ^l372
 `373` “Father, surely one of the gods who live forever ^l373
 `374` has made you finer to look at, in looks and in stature.” ^l374
-`375` Then wise Laertes answered him: ^l375
+`375` Then thoughtful Laertes answered him: ^l375
 `376` “I wish, Father Zeus, and Athena, and Apollo, ^l376
 `377` that I were such as I was when I took Nericus, the well-built citadel ^l377
 `378` on the coast of the mainland, as lord of the Cephallenians, ^l378
@@ -518,15 +518,15 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `507` to where men fight and the best are tested: ^l507
 `508` not to shame the family of your fathers, who in the past ^l508
 `509` have been distinguished for strength and courage over all the earth.” ^l509
-`510` Then wise Telemachus answered him: ^l510
+`510` Then thoughtful Telemachus answered him: ^l510
 `511` “You will see, dear father, if you wish, that in this spirit ^l511
 `512` I will not shame your family, as you say.” ^l512
 `513` So he spoke, and Laertes was glad, and said: ^l513
 `514` “What a day is this for me, dear gods! I am truly glad: ^l514
 `515` my son and my grandson are vying with each other in courage.” ^l515
-`516` Then gleaming-eyed Athena came and stood beside him and said: ^l516
+`516` Then grey-eyed Athena came and stood beside him and said: ^l516
 `517` “Son of Arceisius, dearest by far of all my companions, ^l517
-`518` pray to the gleaming-eyed maiden and to Father Zeus, ^l518
+`518` pray to the grey-eyed maiden and to Father Zeus, ^l518
 `519` and then at once poise your long-shadowed spear and throw it.” ^l519
 `520` So she spoke, and Pallas Athena breathed great strength into him. ^l520
 `521` Then he prayed to the daughter of great Zeus, ^l521
@@ -548,8 +548,8 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `537` Much-enduring bright Odysseus gave a terrible shout, ^l537
 `538` and gathering himself he swooped like a high-flying eagle. ^l538
 `539` And then the son of Cronos hurled a smoking thunderbolt, ^l539
-`540` and it fell in front of the gleaming-eyed daughter of the mighty father. ^l540
-`541` Then gleaming-eyed Athena spoke to Odysseus: ^l541
+`540` and it fell in front of the grey-eyed daughter of the mighty father. ^l540
+`541` Then grey-eyed Athena spoke to Odysseus: ^l541
 `542` “Son of Laertes, sprung from Zeus, resourceful Odysseus, ^l542
 `543` hold back, stop the strife of this war that spares no one, ^l543
 `544` or Zeus, son of Cronos, who sees far and wide, may be angry with you.” ^l544

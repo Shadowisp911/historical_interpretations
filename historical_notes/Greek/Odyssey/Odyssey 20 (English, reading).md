@@ -56,7 +56,7 @@ And further, I ponder this greater thing in my mind:
 even if I should kill them, by the will of Zeus and of you,  
 where could I escape to? I bid you think of that.”  
 
-Then the goddess, gleaming-eyed Athena, spoke to him again:  
+Then the goddess, grey-eyed Athena, spoke to him again:  
 
 “Stubborn man, people trust even a weaker companion,  
 one who is mortal and does not know so many plans;  
@@ -402,7 +402,7 @@ to marry whoever is the best man and offers the most,
 so that you may enjoy all your father's inheritance in gladness,  
 eating and drinking, and she may keep another man's house.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “No, by Zeus, Agelaus, and by the sufferings of my father,  
 who has perished somewhere far from Ithaca or is wandering,  

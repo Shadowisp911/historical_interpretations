@@ -17,7 +17,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `6` the son of Nestor was overcome by soft sleep, ^l6
 `7` but sweet sleep did not hold Telemachus; in his heart, ^l7
 `8` all through the immortal night, thoughts of his father kept him awake. ^l8
-`9` Standing near him, gleaming-eyed Athena spoke: ^l9
+`9` Standing near him, grey-eyed Athena spoke: ^l9
 `10` “Telemachus, it is no longer good for you to wander far from home, ^l10
 `11` leaving your possessions behind, and men in your house ^l11
 `12` so arrogant; take care they do not divide up and devour ^l12
@@ -94,7 +94,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `83` away empty-handed, but will give us at least one thing to carry, ^l83
 `84` a tripod of fine bronze or a cauldron, ^l84
 `85` or a pair of mules or a golden cup.” ^l85
-`86` Then wise Telemachus answered him: ^l86
+`86` Then thoughtful Telemachus answered him: ^l86
 `87` “Son of Atreus, Menelaus, cherished by Zeus, leader of the people, ^l87
 `88` I want to go home now to my own; for when I left ^l88
 `89` I left no one behind to guard my possessions; ^l89
@@ -162,7 +162,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `151` “Farewell, young men, and give my greeting to Nestor, shepherd of the people; ^l151
 `152` for he was always kind to me like a father, ^l152
 `153` while we sons of the Achaeans fought at Troy.” ^l153
-`154` Then wise Telemachus answered him: ^l154
+`154` Then thoughtful Telemachus answered him: ^l154
 `155` “Indeed, cherished by Zeus, we will tell him all this ^l155
 `156` when we arrive, just as you say. I only wish that I too ^l156
 `157` might return to Ithaca and find Odysseus in the house, ^l157
@@ -187,7 +187,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `176` so Odysseus, after suffering many hardships and wandering far, ^l176
 `177` will come home and take revenge; or he is already ^l177
 `178` at home, and is planting ruin for all the suitors.” ^l178
-`179` Then wise Telemachus answered her: ^l179
+`179` Then thoughtful Telemachus answered her: ^l179
 `180` “May Zeus, the loud-thundering husband of Hera, bring it about; ^l180
 `181` then even there I would pray to you as to a god.” ^l181
 `182` He spoke and laid the whip to the horses, and very swiftly ^l182
@@ -273,7 +273,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `262` by your own life and the lives of the companions who follow you, ^l262
 `263` tell me truly what I ask, and do not hide it: ^l263
 `264` who are you among men, and where from? Where are your city and your parents?” ^l264
-`265` Then wise Telemachus answered him: ^l265
+`265` Then thoughtful Telemachus answered him: ^l265
 `266` “Then I will tell you, stranger, very truly. ^l266
 `267` I am from Ithaca by birth, and my father is Odysseus, ^l267
 `268` if he ever lived; but now he has died a miserable death. ^l268
@@ -287,7 +287,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `276` I am in flight, since it is now my lot to wander among men. ^l276
 `277` But take me on your ship, since I have come to you in flight as a suppliant, ^l277
 `278` so that they do not kill me; for I think they are pursuing me.” ^l278
-`279` Then wise Telemachus answered him: ^l279
+`279` Then thoughtful Telemachus answered him: ^l279
 `280` “Since you want to, I will certainly not drive you from my balanced ship; ^l280
 `281` come with us; and there you will be welcomed with what we have.” ^l281
 `282` So speaking, he took the bronze spear from him ^l282
@@ -300,7 +300,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `289` They raised the mast of fir, set it in the hollow ^l289
 `290` mast-box, and made it fast with the forestays, ^l290
 `291` and hoisted the white sails with twisted oxhide ropes. ^l291
-`292` Gleaming-eyed Athena sent them a following wind, ^l292
+`292` Grey-eyed Athena sent them a following wind, ^l292
 `293` blowing strongly through the air, so that the ship ^l293
 `294` might run swiftly over the salt water of the sea. ^l294
 `295` They went past Crouni and Chalcis of the lovely streams. ^l295
@@ -510,7 +510,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `499` and they themselves went out onto the beach of the sea, ^l499
 `500` and prepared their meal and mixed the gleaming wine. ^l500
 `501` But when they had put away the desire for drink and food, ^l501
-`502` wise Telemachus was the first to speak: ^l502
+`502` thoughtful Telemachus was the first to speak: ^l502
 `503` “You now row the black ship on to the city, ^l503
 `504` while I go to the fields and the herdsmen; ^l504
 `505` in the evening, when I have seen my lands, I will come down to the city. ^l505
@@ -520,7 +520,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `509` “Where shall I go, dear child? Whose house shall I come to, ^l509
 `510` of the men who rule in rocky Ithaca? ^l510
 `511` Or shall I go straight to your mother and your house?” ^l511
-`512` Then wise Telemachus answered him: ^l512
+`512` Then thoughtful Telemachus answered him: ^l512
 `513` “In other times I would tell you to go even to our own house, ^l513
 `514` for there is no lack of hospitality; but it would be worse ^l514
 `515` for you yourself, since I will be away, and my mother ^l515
@@ -543,7 +543,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `532` I knew as soon as I saw it facing me that it was a bird of omen. ^l532
 `533` There is no family more kingly than yours ^l533
 `534` in the land of Ithaca; you will always have the power.” ^l534
-`535` Then wise Telemachus answered him: ^l535
+`535` Then thoughtful Telemachus answered him: ^l535
 `536` “I wish, stranger, that this word might be fulfilled; ^l536
 `537` then you would soon know my friendship and many gifts ^l537
 `538` from me, so that anyone who met you would call you blessed.” ^l538

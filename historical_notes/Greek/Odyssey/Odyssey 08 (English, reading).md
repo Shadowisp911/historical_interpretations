@@ -226,7 +226,7 @@ by feeling for it; for it is not mixed up with the crowd,
 but far in front. Be confident in this contest at least;  
 no Phaeacian will reach this or throw beyond it.”  
 
-So she spoke, and much-enduring noble Odysseus rejoiced,  
+So she spoke, and much-enduring bright Odysseus rejoiced,  
 glad to see a friendly companion in the contest.  
 Then he spoke among the Phaeacians more lightly:  
 
@@ -518,7 +518,7 @@ and she spoke to him, and addressed him with winged words:
 so that no one may rob you on the way, when again  
 you fall into sweet sleep as you travel in the black ship.”  
 
-When much-enduring noble Odysseus heard this,  
+When much-enduring bright Odysseus heard this,  
 at once he fitted the lid, and quickly tied a knot,  
 an intricate one, which lady Circe had once taught him.  
 At once the housekeeper told him to go  

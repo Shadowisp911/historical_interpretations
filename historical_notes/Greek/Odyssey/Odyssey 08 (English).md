@@ -207,7 +207,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `196` by feeling for it; for it is not mixed up with the crowd, ^l196
 `197` but far in front. Be confident in this contest at least; ^l197
 `198` no Phaeacian will reach this or throw beyond it.” ^l198
-`199` So she spoke, and much-enduring noble Odysseus rejoiced, ^l199
+`199` So she spoke, and much-enduring bright Odysseus rejoiced, ^l199
 `200` glad to see a friendly companion in the contest. ^l200
 `201` Then he spoke among the Phaeacians more lightly: ^l201
 `202` “Reach that now, young men; and soon I think I will throw ^l202
@@ -454,7 +454,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `443` “Now see to the lid yourself, and quickly tie a knot, ^l443
 `444` so that no one may rob you on the way, when again ^l444
 `445` you fall into sweet sleep as you travel in the black ship.” ^l445
-`446` When much-enduring noble Odysseus heard this, ^l446
+`446` When much-enduring bright Odysseus heard this, ^l446
 `447` at once he fitted the lid, and quickly tied a knot, ^l447
 `448` an intricate one, which lady Circe had once taught him. ^l448
 `449` At once the housekeeper told him to go ^l449

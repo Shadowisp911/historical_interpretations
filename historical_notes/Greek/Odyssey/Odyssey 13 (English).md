@@ -244,7 +244,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `233` What land is this, what people, what men live here? ^l233
 `234` Is it some clear-skied island, or a headland ^l234
 `235` of the rich mainland that lies sloping into the sea?” ^l235
-`236` Then the goddess, gleaming-eyed Athena, said to him: ^l236
+`236` Then the goddess, grey-eyed Athena, said to him: ^l236
 `237` “You are a fool, stranger, or you have come from far away, ^l237
 `238` if you ask about this land. It is not so very ^l238
 `239` nameless; very many men know it, ^l239
@@ -295,7 +295,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `284` and set them down where I myself lay on the sand. ^l284
 `285` Then they went aboard and left for well-peopled Sidon; ^l285
 `286` and I was left behind, grieving at heart.” ^l286
-`287` So he spoke, and the goddess, gleaming-eyed Athena, smiled ^l287
+`287` So he spoke, and the goddess, grey-eyed Athena, smiled ^l287
 `288` and stroked him with her hand; and she took the form of a woman, ^l288
 `289` beautiful and tall and skilled in splendid handiwork; ^l289
 `290` and she spoke to him and said winged words: ^l290
@@ -337,7 +337,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `326` in some other land, and I think you are mocking me ^l326
 `327` when you say these things, to deceive my mind: ^l327
 `328` tell me whether I have truly come to my dear native land.” ^l328
-`329` Then the goddess, gleaming-eyed Athena, answered him: ^l329
+`329` Then the goddess, grey-eyed Athena, answered him: ^l329
 `330` “Always such is the thought in your breast; ^l330
 `331` and so I cannot abandon you in your misery, ^l331
 `332` because you are courteous, and quick-witted, and sensible. ^l332
@@ -369,7 +369,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `358` and we will give you gifts too, as before, ^l358
 `359` if the daughter of Zeus, driver of the spoil, graciously lets ^l359
 `360` me live and lets my dear son grow to manhood.” ^l360
-`361` Then the goddess, gleaming-eyed Athena, said to him: ^l361
+`361` Then the goddess, grey-eyed Athena, said to him: ^l361
 `362` “Take heart, do not let these things trouble your mind. ^l362
 `363` But let us put the goods in the inmost part of the wondrous cave ^l363
 `364` at once, so that they may stay safe for you; ^l364
@@ -382,7 +382,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `371` who bears the aegis, set a stone against the entrance. ^l371
 `372` Then the two sat down by the trunk of the sacred olive tree ^l372
 `373` and planned the destruction of the arrogant suitors. ^l373
-`374` And the goddess, gleaming-eyed Athena, began to speak: ^l374
+`374` And the goddess, grey-eyed Athena, began to speak: ^l374
 `375` “Son of Laertes, sprung from Zeus, resourceful Odysseus, ^l375
 `376` consider how you will lay hands on the shameless suitors, ^l376
 `377` who for three years now have been lording it in your hall, ^l377
@@ -397,10 +397,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `386` But come, weave a plan by which I may pay them back; ^l386
 `387` and stand by me yourself, and put bold courage in me, ^l387
 `388` as when we loosed the shining crown of Troy. ^l388
-`389` If you would stand by me with such eagerness, gleaming-eyed one, ^l389
+`389` If you would stand by me with such eagerness, grey-eyed one, ^l389
 `390` I would fight even three hundred men ^l390
 `391` with you, lady goddess, if you would gladly help me.” ^l391
-`392` Then the goddess, gleaming-eyed Athena, answered him: ^l392
+`392` Then the goddess, grey-eyed Athena, answered him: ^l392
 `393` “Indeed I will be with you, and you will not be out of my mind, ^l393
 `394` when we are at this work; and I think that some ^l394
 `395` of the suitors who devour your livelihood will spatter ^l395
@@ -428,7 +428,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 13 (Gr
 `417` “Why did you not tell him, since you know everything in your mind? ^l417
 `418` Was it so that he too might wander and suffer pains ^l418
 `419` on the barren sea, while others devour his livelihood?” ^l419
-`420` Then the goddess, gleaming-eyed Athena, answered him: ^l420
+`420` Then the goddess, grey-eyed Athena, answered him: ^l420
 `421` “Do not let him weigh too much on your heart. ^l421
 `422` I sent him myself, so that he might win good fame ^l422
 `423` by going there; and he has no trouble, but sits at ease ^l423

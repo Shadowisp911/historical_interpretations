@@ -6,7 +6,7 @@ book: 6
 
 *Reading version. The same translation as [[Odyssey 06 (English)]], without line numbers. Breaks follow the paragraph and speech breaks in Allen's Greek.*
 
-So much-enduring noble Odysseus slept there,  
+So much-enduring bright Odysseus slept there,  
 overcome by sleep and weariness; but Athena  
 went to the land and the city of the Phaeacians,  
 who once lived in spacious Hypereia,  
@@ -277,7 +277,7 @@ But give the stranger food and drink, my handmaids.”
 
 So she spoke, and they listened to her and obeyed,  
 and set food and drink beside Odysseus.  
-And much-enduring noble Odysseus drank and ate  
+And much-enduring bright Odysseus drank and ate  
 greedily; for he had gone a long time without tasting food.  
 
 But white-armed Nausicaa thought of something else.  

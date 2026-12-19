@@ -9,7 +9,7 @@ translator: "Claude, for this project"
 
 A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Greek)]], line for line, so that line 1 here is line 1 there. It keeps Homer's repeated epithets ("grey-eyed Athena", "thoughtful Telemachus") because they are part of how the poem was made. There are no notes.
 
-`1` Then the goddess, gleaming-eyed Athena, put it in the mind ^l1
+`1` Then the goddess, grey-eyed Athena, put it in the mind ^l1
 `2` of the daughter of Icarius, wise Penelope, ^l2
 `3` to set the bow and the grey iron before the suitors ^l3
 `4` in the halls of Odysseus, as a contest and the beginning of slaughter. ^l4
@@ -351,7 +351,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `340` and give him a sharp javelin, to ward off dogs and men, ^l340
 `341` and a two-edged sword; and I will give him sandals for his feet, ^l341
 `342` and send him wherever his heart and spirit bid him.” ^l342
-`343` Then wise Telemachus answered her in turn: ^l343
+`343` Then thoughtful Telemachus answered her in turn: ^l343
 `344` “My mother, as for the bow, no one of the Achaeans has more right than I ^l344
 `345` to give it or refuse it to whom I will, ^l345
 `346` neither those who lord it in rocky Ithaca, ^l346
@@ -366,7 +366,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `355` for she laid her son's wise words to heart. ^l355
 `356` And going up to the upper room with her serving women ^l356
 `357` she wept then for Odysseus, her dear husband, until ^l357
-`358` gleaming-eyed Athena cast sweet sleep on her eyelids. ^l358
+`358` grey-eyed Athena cast sweet sleep on her eyelids. ^l358
 `359` Meanwhile the bright swineherd took the curved bow and was carrying it, ^l359
 `360` and the suitors all shouted at him in the halls; ^l360
 `361` and thus would one of the arrogant young men speak: ^l361

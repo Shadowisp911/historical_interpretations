@@ -6,7 +6,7 @@ book: 21
 
 *Reading version. The same translation as [[Odyssey 21 (English)]], without line numbers. Breaks follow the paragraph and speech breaks in Allen's Greek.*
 
-Then the goddess, gleaming-eyed Athena, put it in the mind  
+Then the goddess, grey-eyed Athena, put it in the mind  
 of the daughter of Icarius, wise Penelope,  
 to set the bow and the grey iron before the suitors  
 in the halls of Odysseus, as a contest and the beginning of slaughter.  
@@ -396,7 +396,7 @@ and give him a sharp javelin, to ward off dogs and men,
 and a two-edged sword; and I will give him sandals for his feet,  
 and send him wherever his heart and spirit bid him.”  
 
-Then wise Telemachus answered her in turn:  
+Then thoughtful Telemachus answered her in turn:  
 
 “My mother, as for the bow, no one of the Achaeans has more right than I  
 to give it or refuse it to whom I will,  
@@ -413,7 +413,7 @@ She went back to her room in amazement;
 for she laid her son's wise words to heart.  
 And going up to the upper room with her serving women  
 she wept then for Odysseus, her dear husband, until  
-gleaming-eyed Athena cast sweet sleep on her eyelids.  
+grey-eyed Athena cast sweet sleep on her eyelids.  
 
 Meanwhile the bright swineherd took the curved bow and was carrying it,  
 and the suitors all shouted at him in the halls;  

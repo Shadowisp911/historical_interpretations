@@ -58,7 +58,7 @@ I would never see you again, when you went off in the ship to Pylos
 in secret, against my will, after news of your dear father.  
 But come, tell me how you met with the sight of him.”  
 
-Then wise Telemachus answered her in turn:  
+Then thoughtful Telemachus answered her in turn:  
 
 “My mother, do not stir up weeping in me, nor shake  
 the heart in my breast, when I have just escaped sheer destruction.  
@@ -95,7 +95,7 @@ Peiraeus was the first to speak to him:
 “Telemachus, send women to my house quickly,  
 so that I may send you the gifts that Menelaus gave you.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “Peiraeus, we do not know how these things will turn out.  
 If the proud suitors kill me in secret  
@@ -129,7 +129,7 @@ went off with the sons of Atreus to Ilium; and you could not bring yourself,
 before the proud suitors came into this house,  
 to tell me plainly about your father's return, if you heard anything.”  
 
-Then wise Telemachus answered her in turn:  
+Then thoughtful Telemachus answered her in turn:  
 
 “Then I will tell you the truth, mother.  
 We went to Pylos and to Nestor, shepherd of the people;  
@@ -457,10 +457,10 @@ For these men are invited all over the boundless earth;
 but no one would invite a beggar, to eat him out of house and home.  
 But you are always harsher than all the suitors  
 to the servants of Odysseus, and to me most of all; but I  
-do not care, as long as prudent Penelope  
+do not care, as long as wise Penelope  
 is alive in the halls, and godlike Telemachus.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “Quiet; do not answer him at length for my sake.  
 
@@ -715,7 +715,7 @@ First of all keep yourself safe, and think in your heart
 that nothing happens to you; many of the Achaeans are plotting evil;  
 may Zeus destroy them before they bring harm on us.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “It will be so, old friend; go when you have had your evening meal;  
 and come in the morning and bring fine animals for sacrifice;  

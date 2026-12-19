@@ -167,7 +167,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `155` But even so he did not escape his doom; Athena bound him too, ^l155
 `156` to be killed by force at the hands and spear of Telemachus. ^l156
 `157` He went back and sat down again on the chair from which he had risen. ^l157
-`158` Then the goddess, gleaming-eyed Athena, put it into the mind ^l158
+`158` Then the goddess, grey-eyed Athena, put it into the mind ^l158
 `159` of the daughter of Icarius, wise Penelope, ^l159
 `160` to show herself to the suitors, so that she might flutter ^l160
 `161` the suitors' hearts as much as possible, and be more highly honoured ^l161
@@ -196,7 +196,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `184` I will not go among the men alone; for I am ashamed.” ^l184
 `185` So she spoke, and the old woman went out through the hall ^l185
 `186` to give the women the message and tell them to come. ^l186
-`187` Then the goddess, gleaming-eyed Athena, thought of something else. ^l187
+`187` Then the goddess, grey-eyed Athena, thought of something else. ^l187
 `188` She poured sweet sleep over the daughter of Icarius, ^l188
 `189` and she leaned back and slept, and all her joints were loosened, ^l189
 `190` there on the couch; and meanwhile the bright goddess ^l190
@@ -235,7 +235,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `223` What now, if a stranger sitting in our house ^l223
 `224` were to suffer some harm from such cruel abuse? ^l224
 `225` Shame and disgrace would be yours among men.” ^l225
-`226` Then wise Telemachus answered her in turn: ^l226
+`226` Then thoughtful Telemachus answered her in turn: ^l226
 `227` “My mother, I do not blame you for being angry; ^l227
 `228` but I understand in my heart, and I know everything, ^l228
 `229` both good and bad; before I was still a child. ^l229

@@ -298,7 +298,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `287` with words; but Odysseus pressed his mouth shut with his strong hands ^l287
 `288` without stopping, and saved all the Achaeans, ^l288
 `289` and held him so until Pallas Athena led you away.” ^l289
-`290` Then wise Telemachus answered him: ^l290
+`290` Then thoughtful Telemachus answered him: ^l290
 `291` “Menelaus, son of Atreus, fostered by Zeus, leader of the people, ^l291
 `292` all the more painful; for none of this kept off grim death from him, ^l292
 `293` not even if the heart inside him had been made of iron. ^l293
@@ -323,7 +323,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `312` “What need has brought you here, Telemachus, hero, ^l312
 `313` to shining Lacedaemon, over the broad back of the sea? ^l313
 `314` Public business or private? Tell me this truly.” ^l314
-`315` Then wise Telemachus answered him: ^l315
+`315` Then thoughtful Telemachus answered him: ^l315
 `316` “Menelaus, son of Atreus, fostered by Zeus, leader of the people, ^l316
 `317` I came in case you could tell me some news of my father. ^l317
 `318` My house is being eaten up, my rich farms are ruined, ^l318
@@ -601,7 +601,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `590` three horses and a polished chariot; and then ^l590
 `591` I will give you a fine cup, so that you can pour drink offerings to the immortal gods ^l591
 `592` and remember me all your days.” ^l592
-`593` Then wise Telemachus answered him: ^l593
+`593` Then thoughtful Telemachus answered him: ^l593
 `594` “Son of Atreus, do not keep me here for long. ^l594
 `595` For I could stay sitting beside you for a year, ^l595
 `596` and no longing for my home or my parents would come over me; ^l596
@@ -695,7 +695,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `684` I wish they would stop their wooing and never gather anywhere else again, ^l684
 `685` and would eat their last and final meal here now; ^l685
 `686` you who gather here so often and waste away so much wealth, ^l686
-`687` the property of wise Telemachus; you never heard ^l687
+`687` the property of thoughtful Telemachus; you never heard ^l687
 `688` from your fathers in the old days, when you were children, ^l688
 `689` what sort of man Odysseus was among your parents, ^l689
 `690` how he never did or said anything unjust to anyone ^l690

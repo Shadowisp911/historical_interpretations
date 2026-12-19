@@ -6,7 +6,7 @@ book: 7
 
 *Reading version. The same translation as [[Odyssey 07 (English)]], without line numbers. Breaks follow the paragraph and speech breaks in Allen's Greek.*
 
-So he prayed there, much-enduring noble Odysseus,  
+So he prayed there, much-enduring bright Odysseus,  
 while the strength of the two mules carried the girl to the city.  
 When she came to the famous house of her father,  
 she halted them at the gateway, and her brothers gathered round her,  
@@ -150,13 +150,13 @@ the whole garden, and the other runs the other way under the courtyard threshold
 toward the high house, where the townspeople draw their water.  
 Such were the splendid gifts of the gods at the house of Alcinous.  
 
-There much-enduring noble Odysseus stood and gazed.  
+There much-enduring bright Odysseus stood and gazed.  
 But when he had gazed at everything in his heart,  
 he quickly stepped over the threshold into the house.  
 He found the leaders and rulers of the Phaeacians  
 pouring drink-offerings from their cups to the keen-sighted Slayer of Argus,  
 to whom they poured the last offering when they were thinking of bed.  
-Then much-enduring noble Odysseus went through the house  
+Then much-enduring bright Odysseus went through the house  
 wrapped in the thick mist that Athena had poured around him,  
 until he came to Arete and King Alcinous.  
 Odysseus threw his arms around the knees of Arete,  
@@ -198,7 +198,7 @@ and poured it over a silver basin
 for him to wash his hands, and set a polished table beside him.  
 The respected housekeeper brought bread and set it before him,  
 adding many dishes, giving freely from what she had.  
-So much-enduring noble Odysseus drank and ate;  
+So much-enduring bright Odysseus drank and ate;  
 and then the strength of Alcinous spoke to the herald:  
 
 “Pontonous, mix a bowl and serve wine  
@@ -367,7 +367,7 @@ and came back home again on the same day.
 You will see for yourself, in your own mind, how far the best  
 are my ships and my young men at tossing up the sea with the oar.”  
 
-So he spoke, and much-enduring noble Odysseus rejoiced,  
+So he spoke, and much-enduring bright Odysseus rejoiced,  
 and he prayed, and spoke aloud and said:  
 
 “Father Zeus, may Alcinous bring to pass all  
@@ -385,7 +385,7 @@ they came and stood by Odysseus and urged him with words:
 
 “Get up and go to bed, stranger; your bed is made.”  
 So they spoke; and it seemed welcome to him to lie down.  
-So much-enduring noble Odysseus slept there  
+So much-enduring bright Odysseus slept there  
 on the corded bed under the echoing portico;  
 
 and Alcinous lay down in the inner room of the high house,  

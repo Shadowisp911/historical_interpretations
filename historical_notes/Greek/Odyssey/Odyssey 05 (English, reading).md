@@ -196,7 +196,7 @@ so that you reach your own country quite unharmed,
 if the gods are willing, who hold the broad sky,  
 who are stronger than I am both to plan and to accomplish.”  
 
-So she spoke, and much-enduring noble Odysseus shuddered,  
+So she spoke, and much-enduring bright Odysseus shuddered,  
 and spoke to her and said winged words:  
 
 “You are planning something else here, goddess, not my send-off,  
@@ -397,7 +397,7 @@ far from the land, and turn your face away.”
 So the goddess spoke and gave him the veil,  
 and she herself dived back into the surging sea  
 like a seabird; and the dark wave covered her.  
-But much-enduring noble Odysseus pondered,  
+But much-enduring bright Odysseus pondered,  
 and, deeply troubled, he said to his own great heart:  
 
 “Oh, wretched me, I hope this is not one of the immortals  
@@ -541,7 +541,7 @@ crept. At once he heaped up a bed with his own hands,
 a wide one; for there was a great pile of fallen leaves,  
 enough to cover two or three men  
 in the winter season, however hard the weather.  
-Much-enduring noble Odysseus saw it and was glad,  
+Much-enduring bright Odysseus saw it and was glad,  
 and lay down in the middle of it, and heaped the fallen leaves over himself.  
 As a man hides a burning log in black ashes  
 on a remote farm, where he has no neighbours,  

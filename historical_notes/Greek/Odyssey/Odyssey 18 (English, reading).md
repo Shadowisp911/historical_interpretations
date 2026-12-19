@@ -194,7 +194,7 @@ But even so he did not escape his doom; Athena bound him too,
 to be killed by force at the hands and spear of Telemachus.  
 He went back and sat down again on the chair from which he had risen.  
 
-Then the goddess, gleaming-eyed Athena, put it into the mind  
+Then the goddess, grey-eyed Athena, put it into the mind  
 of the daughter of Icarius, wise Penelope,  
 to show herself to the suitors, so that she might flutter  
 the suitors' hearts as much as possible, and be more highly honoured  
@@ -230,7 +230,7 @@ I will not go among the men alone; for I am ashamed.”
 So she spoke, and the old woman went out through the hall  
 to give the women the message and tell them to come.  
 
-Then the goddess, gleaming-eyed Athena, thought of something else.  
+Then the goddess, grey-eyed Athena, thought of something else.  
 She poured sweet sleep over the daughter of Icarius,  
 and she leaned back and slept, and all her joints were loosened,  
 there on the couch; and meanwhile the bright goddess  
@@ -273,7 +273,7 @@ What now, if a stranger sitting in our house
 were to suffer some harm from such cruel abuse?  
 Shame and disgrace would be yours among men.”  
 
-Then wise Telemachus answered her in turn:  
+Then thoughtful Telemachus answered her in turn:  
 
 “My mother, I do not blame you for being angry;  
 but I understand in my heart, and I know everything,  

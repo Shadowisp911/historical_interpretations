@@ -15,7 +15,7 @@ the son of Nestor was overcome by soft sleep,
 
 but sweet sleep did not hold Telemachus; in his heart,  
 all through the immortal night, thoughts of his father kept him awake.  
-Standing near him, gleaming-eyed Athena spoke:  
+Standing near him, grey-eyed Athena spoke:  
 
 “Telemachus, it is no longer good for you to wander far from home,  
 leaving your possessions behind, and men in your house  
@@ -102,7 +102,7 @@ away empty-handed, but will give us at least one thing to carry,
 a tripod of fine bronze or a cauldron,  
 or a pair of mules or a golden cup.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Son of Atreus, Menelaus, cherished by Zeus, leader of the people,  
 I want to go home now to my own; for when I left  
@@ -178,7 +178,7 @@ He stood in front of the horses, and raising the cup to them he said:
 for he was always kind to me like a father,  
 while we sons of the Achaeans fought at Troy.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Indeed, cherished by Zeus, we will tell him all this  
 when we arrive, just as you say. I only wish that I too  
@@ -209,7 +209,7 @@ so Odysseus, after suffering many hardships and wandering far,
 will come home and take revenge; or he is already  
 at home, and is planting ruin for all the suitors.”  
 
-Then wise Telemachus answered her:  
+Then thoughtful Telemachus answered her:  
 
 “May Zeus, the loud-thundering husband of Hera, bring it about;  
 then even there I would pray to you as to a god.”  
@@ -311,7 +311,7 @@ by your own life and the lives of the companions who follow you,
 tell me truly what I ask, and do not hide it:  
 who are you among men, and where from? Where are your city and your parents?”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Then I will tell you, stranger, very truly.  
 I am from Ithaca by birth, and my father is Odysseus,  
@@ -329,7 +329,7 @@ I am in flight, since it is now my lot to wander among men.
 But take me on your ship, since I have come to you in flight as a suppliant,  
 so that they do not kill me; for I think they are pursuing me.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Since you want to, I will certainly not drive you from my balanced ship;  
 come with us; and there you will be welcomed with what we have.”  
@@ -345,7 +345,7 @@ to take hold of the tackle; and they quickly obeyed.
 They raised the mast of fir, set it in the hollow  
 mast-box, and made it fast with the forestays,  
 and hoisted the white sails with twisted oxhide ropes.  
-Gleaming-eyed Athena sent them a following wind,  
+Grey-eyed Athena sent them a following wind,  
 blowing strongly through the air, so that the ship  
 might run swiftly over the salt water of the sea.  
 They went past Crouni and Chalcis of the lovely streams.  
@@ -575,7 +575,7 @@ They threw out the anchor stones and made fast the stern cables;
 and they themselves went out onto the beach of the sea,  
 and prepared their meal and mixed the gleaming wine.  
 But when they had put away the desire for drink and food,  
-wise Telemachus was the first to speak:  
+thoughtful Telemachus was the first to speak:  
 
 “You now row the black ship on to the city,  
 while I go to the fields and the herdsmen;  
@@ -589,7 +589,7 @@ Then godlike Theoclymenus said to him:
 of the men who rule in rocky Ithaca?  
 Or shall I go straight to your mother and your house?”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “In other times I would tell you to go even to our own house,  
 for there is no lack of hospitality; but it would be worse  
@@ -616,7 +616,7 @@ I knew as soon as I saw it facing me that it was a bird of omen.
 There is no family more kingly than yours  
 in the land of Ithaca; you will always have the power.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “I wish, stranger, that this word might be fulfilled;  
 then you would soon know my friendship and many gifts  

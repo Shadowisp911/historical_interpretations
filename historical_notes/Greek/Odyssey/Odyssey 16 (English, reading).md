@@ -40,7 +40,7 @@ For you do not often come out to the farm and the herdsmen,
 but stay in town; that is how it pleases your heart,  
 to watch the destructive crowd of the suitors.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “So it will be, old friend; it is for your sake I have come here,  
 to see you with my eyes and hear what you have to say,  
@@ -89,7 +89,7 @@ Now he has escaped from a ship of Thesprotian men
 and come to my farmstead, and I will put him in your hands;  
 do as you wish; he says that he is your suppliant.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Eumaeus, that is a painful word you have spoken;  
 how can I welcome this stranger into my house?  
@@ -137,7 +137,7 @@ dragged shamefully through the beautiful halls,
 and wine drawn off, and men eating up the bread  
 idly, without end, in a business that will never be finished.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Then I will tell you, stranger, very truly.  
 It is not that all the people are hostile and angry with me,  
@@ -175,7 +175,7 @@ they say he has not eaten or drunk as before,
 nor looked to the work, but sits groaning and lamenting,  
 mourning, and the flesh wastes from his bones.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “It is sadder, but still we will leave him, grieved as we are;  
 for if mortals could have everything for the choosing,  
@@ -287,7 +287,7 @@ and then I will ponder in my excellent heart
 and decide whether the two of us will be able to take them on  
 alone without others, or whether we should look for others.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Father, I have always heard of your great fame,  
 that you are a spearman with your hands and wise in counsel;  
@@ -313,7 +313,7 @@ Then much-enduring bright Odysseus said to him:
 consider whether Athena with father Zeus  
 will be enough for us, or whether I should think of some other helper.”  
 
-Then wise Telemachus answered him:  
+Then thoughtful Telemachus answered him:  
 
 “Those are two good helpers you name,  
 though they sit high up in the clouds; they rule  
@@ -524,7 +524,7 @@ at least from the suitors; but from a god there is no escaping it.”
 So he spoke to reassure her, but he himself was preparing his death.  
 She went up to her shining upper room  
 and wept then for Odysseus, her dear husband, until  
-gleaming-eyed Athena cast sweet sleep on her eyelids.  
+grey-eyed Athena cast sweet sleep on her eyelids.  
 
 In the evening the noble swineherd came back to Odysseus  
 and his son; and they were busy preparing supper,  

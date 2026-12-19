@@ -179,7 +179,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `168` so that you reach your own country quite unharmed, ^l168
 `169` if the gods are willing, who hold the broad sky, ^l169
 `170` who are stronger than I am both to plan and to accomplish.” ^l170
-`171` So she spoke, and much-enduring noble Odysseus shuddered, ^l171
+`171` So she spoke, and much-enduring bright Odysseus shuddered, ^l171
 `172` and spoke to her and said winged words: ^l172
 `173` “You are planning something else here, goddess, not my send-off, ^l173
 `174` when you tell me to cross the great gulf of the sea on a raft, ^l174
@@ -362,7 +362,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `351` So the goddess spoke and gave him the veil, ^l351
 `352` and she herself dived back into the surging sea ^l352
 `353` like a seabird; and the dark wave covered her. ^l353
-`354` But much-enduring noble Odysseus pondered, ^l354
+`354` But much-enduring bright Odysseus pondered, ^l354
 `355` and, deeply troubled, he said to his own great heart: ^l355
 `356` “Oh, wretched me, I hope this is not one of the immortals ^l356
 `357` weaving a trick for me again, telling me to leave the raft. ^l357
@@ -494,7 +494,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `483` a wide one; for there was a great pile of fallen leaves, ^l483
 `484` enough to cover two or three men ^l484
 `485` in the winter season, however hard the weather. ^l485
-`486` Much-enduring noble Odysseus saw it and was glad, ^l486
+`486` Much-enduring bright Odysseus saw it and was glad, ^l486
 `487` and lay down in the middle of it, and heaped the fallen leaves over himself. ^l487
 `488` As a man hides a burning log in black ashes ^l488
 `489` on a remote farm, where he has no neighbours, ^l489

@@ -9,7 +9,7 @@ translator: "Claude, for this project"
 
 A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Greek)]], line for line, so that line 1 here is line 1 there. It keeps Homer's repeated epithets ("grey-eyed Athena", "thoughtful Telemachus") because they are part of how the poem was made. There are no notes.
 
-`1` So he prayed there, much-enduring noble Odysseus, ^l1
+`1` So he prayed there, much-enduring bright Odysseus, ^l1
 `2` while the strength of the two mules carried the girl to the city. ^l2
 `3` When she came to the famous house of her father, ^l3
 `4` she halted them at the gateway, and her brothers gathered round her, ^l4
@@ -141,13 +141,13 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Gr
 `130` the whole garden, and the other runs the other way under the courtyard threshold ^l130
 `131` toward the high house, where the townspeople draw their water. ^l131
 `132` Such were the splendid gifts of the gods at the house of Alcinous. ^l132
-`133` There much-enduring noble Odysseus stood and gazed. ^l133
+`133` There much-enduring bright Odysseus stood and gazed. ^l133
 `134` But when he had gazed at everything in his heart, ^l134
 `135` he quickly stepped over the threshold into the house. ^l135
 `136` He found the leaders and rulers of the Phaeacians ^l136
 `137` pouring drink-offerings from their cups to the keen-sighted Slayer of Argus, ^l137
 `138` to whom they poured the last offering when they were thinking of bed. ^l138
-`139` Then much-enduring noble Odysseus went through the house ^l139
+`139` Then much-enduring bright Odysseus went through the house ^l139
 `140` wrapped in the thick mist that Athena had poured around him, ^l140
 `141` until he came to Arete and King Alcinous. ^l141
 `142` Odysseus threw his arms around the knees of Arete, ^l142
@@ -185,7 +185,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Gr
 `174` for him to wash his hands, and set a polished table beside him. ^l174
 `175` The respected housekeeper brought bread and set it before him, ^l175
 `176` adding many dishes, giving freely from what she had. ^l176
-`177` So much-enduring noble Odysseus drank and ate; ^l177
+`177` So much-enduring bright Odysseus drank and ate; ^l177
 `178` and then the strength of Alcinous spoke to the herald: ^l178
 `179` “Pontonous, mix a bowl and serve wine ^l179
 `180` to everyone in the hall, so that we may pour an offering also to Zeus ^l180
@@ -337,7 +337,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Gr
 `326` and came back home again on the same day. ^l326
 `327` You will see for yourself, in your own mind, how far the best ^l327
 `328` are my ships and my young men at tossing up the sea with the oar.” ^l328
-`329` So he spoke, and much-enduring noble Odysseus rejoiced, ^l329
+`329` So he spoke, and much-enduring bright Odysseus rejoiced, ^l329
 `330` and he prayed, and spoke aloud and said: ^l330
 `331` “Father Zeus, may Alcinous bring to pass all ^l331
 `332` that he has said; then his fame would never die ^l332
@@ -352,7 +352,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Gr
 `341` they came and stood by Odysseus and urged him with words: ^l341
 `342` “Get up and go to bed, stranger; your bed is made.” ^l342
 `343` So they spoke; and it seemed welcome to him to lie down. ^l343
-`344` So much-enduring noble Odysseus slept there ^l344
+`344` So much-enduring bright Odysseus slept there ^l344
 `345` on the corded bed under the echoing portico; ^l345
 `346` and Alcinous lay down in the inner room of the high house, ^l346
 `347` and beside him the lady his wife made up their bed and slept. ^l347

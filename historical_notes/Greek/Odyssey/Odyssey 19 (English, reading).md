@@ -37,7 +37,7 @@ to look after the house and guard all its possessions.
 But come, who will go with you and carry a light for you?  
 You will not let the maids go before you, who could give you light.”  
 
-Then wise Telemachus answered her in turn:  
+Then thoughtful Telemachus answered her in turn:  
 
 “This stranger here; for I will not let a man be idle  
 who eats from my ration, even if he has come from far away.”  
@@ -685,4 +685,4 @@ So saying she went up to her shining upper room,
 not alone, for her handmaids went with her too.  
 And going up to the upper room with her serving women  
 she wept then for Odysseus, her dear husband, until  
-gleaming-eyed Athena cast sweet sleep on her eyelids.  
+grey-eyed Athena cast sweet sleep on her eyelids.  

@@ -185,7 +185,7 @@ And at once he spoke winged words to Telemachus:
 “Telemachus, surely one of the women in the halls  
 is stirring up evil battle against us, or else Melantheus.”  
 
-Then wise Telemachus answered him in turn:  
+Then thoughtful Telemachus answered him in turn:  
 
 “Father, it was I myself who made this mistake—no one else  
 is to blame—I left the close-fitting door of the storeroom  
@@ -547,7 +547,7 @@ And when they had set the whole hall in order,
 they led the serving women out of the well-built hall,  
 between the round-house and the blameless wall of the courtyard,  
 and penned them in a narrow space, from which there was no escape.  
-Then wise Telemachus began to speak among them:  
+Then thoughtful Telemachus began to speak among them:  
 
 “Let me not take away the life of these women by a clean death,  
 who have poured insults on my head  

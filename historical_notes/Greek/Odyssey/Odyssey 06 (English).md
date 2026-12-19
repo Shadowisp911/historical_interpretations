@@ -9,7 +9,7 @@ translator: "Claude, for this project"
 
 A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Greek)]], line for line, so that line 1 here is line 1 there. It keeps Homer's repeated epithets ("grey-eyed Athena", "thoughtful Telemachus") because they are part of how the poem was made. There are no notes.
 
-`1` So much-enduring noble Odysseus slept there, ^l1
+`1` So much-enduring bright Odysseus slept there, ^l1
 `2` overcome by sleep and weariness; but Athena ^l2
 `3` went to the land and the city of the Phaeacians, ^l3
 `4` who once lived in spacious Hypereia, ^l4
@@ -257,7 +257,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `246` But give the stranger food and drink, my handmaids.” ^l246
 `247` So she spoke, and they listened to her and obeyed, ^l247
 `248` and set food and drink beside Odysseus. ^l248
-`249` And much-enduring noble Odysseus drank and ate ^l249
+`249` And much-enduring bright Odysseus drank and ate ^l249
 `250` greedily; for he had gone a long time without tasting food. ^l250
 `251` But white-armed Nausicaa thought of something else. ^l251
 `252` She folded the clothes and put them in the fine wagon, ^l252

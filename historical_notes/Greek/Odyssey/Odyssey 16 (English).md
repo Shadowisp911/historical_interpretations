@@ -38,7 +38,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `27` For you do not often come out to the farm and the herdsmen, ^l27
 `28` but stay in town; that is how it pleases your heart, ^l28
 `29` to watch the destructive crowd of the suitors.” ^l29
-`30` Then wise Telemachus answered him: ^l30
+`30` Then thoughtful Telemachus answered him: ^l30
 `31` “So it will be, old friend; it is for your sake I have come here, ^l31
 `32` to see you with my eyes and hear what you have to say, ^l32
 `33` whether my mother still stays in the halls, or whether by now ^l33
@@ -76,7 +76,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `65` Now he has escaped from a ship of Thesprotian men ^l65
 `66` and come to my farmstead, and I will put him in your hands; ^l66
 `67` do as you wish; he says that he is your suppliant.” ^l67
-`68` Then wise Telemachus answered him: ^l68
+`68` Then thoughtful Telemachus answered him: ^l68
 `69` “Eumaeus, that is a painful word you have spoken; ^l69
 `70` how can I welcome this stranger into my house? ^l70
 `71` I am young myself, and do not yet trust my hands ^l71
@@ -120,7 +120,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `109` dragged shamefully through the beautiful halls, ^l109
 `110` and wine drawn off, and men eating up the bread ^l110
 `111` idly, without end, in a business that will never be finished.” ^l111
-`112` Then wise Telemachus answered him: ^l112
+`112` Then thoughtful Telemachus answered him: ^l112
 `113` “Then I will tell you, stranger, very truly. ^l113
 `114` It is not that all the people are hostile and angry with me, ^l114
 `115` nor do I blame my brothers, on whom a man ^l115
@@ -154,7 +154,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `143` they say he has not eaten or drunk as before, ^l143
 `144` nor looked to the work, but sits groaning and lamenting, ^l144
 `145` mourning, and the flesh wastes from his bones.” ^l145
-`146` Then wise Telemachus answered him: ^l146
+`146` Then thoughtful Telemachus answered him: ^l146
 `147` “It is sadder, but still we will leave him, grieved as we are; ^l147
 `148` for if mortals could have everything for the choosing, ^l148
 `149` we would choose first the day of my father's homecoming. ^l149
@@ -248,7 +248,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `237` and then I will ponder in my excellent heart ^l237
 `238` and decide whether the two of us will be able to take them on ^l238
 `239` alone without others, or whether we should look for others.” ^l239
-`240` Then wise Telemachus answered him: ^l240
+`240` Then thoughtful Telemachus answered him: ^l240
 `241` “Father, I have always heard of your great fame, ^l241
 `242` that you are a spearman with your hands and wise in counsel; ^l242
 `243` but what you have said is too much; amazement holds me; it could not be ^l243
@@ -270,7 +270,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `259` “Then I will tell you, and you mark it and listen to me: ^l259
 `260` consider whether Athena with father Zeus ^l260
 `261` will be enough for us, or whether I should think of some other helper.” ^l261
-`262` Then wise Telemachus answered him: ^l262
+`262` Then thoughtful Telemachus answered him: ^l262
 `263` “Those are two good helpers you name, ^l263
 `264` though they sit high up in the clouds; they rule ^l264
 `265` over other men and the immortal gods.” ^l265
@@ -459,7 +459,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `448` So he spoke to reassure her, but he himself was preparing his death. ^l448
 `449` She went up to her shining upper room ^l449
 `450` and wept then for Odysseus, her dear husband, until ^l450
-`451` gleaming-eyed Athena cast sweet sleep on her eyelids. ^l451
+`451` grey-eyed Athena cast sweet sleep on her eyelids. ^l451
 `452` In the evening the noble swineherd came back to Odysseus ^l452
 `453` and his son; and they were busy preparing supper, ^l453
 `454` having sacrificed a yearling pig. But Athena ^l454

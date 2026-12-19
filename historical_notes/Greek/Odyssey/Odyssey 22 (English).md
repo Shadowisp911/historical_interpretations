@@ -161,7 +161,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 22 (Gr
 `150` And at once he spoke winged words to Telemachus: ^l150
 `151` “Telemachus, surely one of the women in the halls ^l151
 `152` is stirring up evil battle against us, or else Melantheus.” ^l152
-`153` Then wise Telemachus answered him in turn: ^l153
+`153` Then thoughtful Telemachus answered him in turn: ^l153
 `154` “Father, it was I myself who made this mistake—no one else ^l154
 `155` is to blame—I left the close-fitting door of the storeroom ^l155
 `156` ajar; and their watchman was better than ours. ^l156
@@ -469,7 +469,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 22 (Gr
 `458` they led the serving women out of the well-built hall, ^l458
 `459` between the round-house and the blameless wall of the courtyard, ^l459
 `460` and penned them in a narrow space, from which there was no escape. ^l460
-`461` Then wise Telemachus began to speak among them: ^l461
+`461` Then thoughtful Telemachus began to speak among them: ^l461
 `462` “Let me not take away the life of these women by a clean death, ^l462
 `463` who have poured insults on my head ^l463
 `464` and on my mother, and slept beside the suitors.” ^l464

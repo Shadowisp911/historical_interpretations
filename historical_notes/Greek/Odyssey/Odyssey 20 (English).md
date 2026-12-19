@@ -52,7 +52,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `41` And further, I ponder this greater thing in my mind: ^l41
 `42` even if I should kill them, by the will of Zeus and of you, ^l42
 `43` where could I escape to? I bid you think of that.” ^l43
-`44` Then the goddess, gleaming-eyed Athena, spoke to him again: ^l44
+`44` Then the goddess, grey-eyed Athena, spoke to him again: ^l44
 `45` “Stubborn man, people trust even a weaker companion, ^l45
 `46` one who is mortal and does not know so many plans; ^l46
 `47` but I am a goddess, who guard you to the end ^l47
@@ -346,7 +346,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `335` to marry whoever is the best man and offers the most, ^l335
 `336` so that you may enjoy all your father's inheritance in gladness, ^l336
 `337` eating and drinking, and she may keep another man's house.” ^l337
-`338` Then wise Telemachus answered him in turn: ^l338
+`338` Then thoughtful Telemachus answered him in turn: ^l338
 `339` “No, by Zeus, Agelaus, and by the sufferings of my father, ^l339
 `340` who has perished somewhere far from Ithaca or is wandering, ^l340
 `341` I do not delay my mother's marriage, but I urge her ^l341
