@@ -48,3 +48,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 7 Hymiskviða (The Poem of Hymir): [[07 Hymiskviða (English, reading)|reading version]] · [[07 Hymiskviða (English)|numbered]] · [[07 Hymiskviða (Old Norse)|Old Norse]]
 - 8 Lokasenna (Loki's Quarrel): [[08 Lokasenna (English, reading)|reading version]] · [[08 Lokasenna (English)|numbered]] · [[08 Lokasenna (Old Norse)|Old Norse]]
 - 9 Þrymskviða (The Poem of Thrym): [[09 Þrymskviða (English, reading)|reading version]] · [[09 Þrymskviða (English)|numbered]] · [[09 Þrymskviða (Old Norse)|Old Norse]]
+- 10 Völundarkviða (The Poem of Volund): [[10 Völundarkviða (English, reading)|reading version]] · [[10 Völundarkviða (English)|numbered]] · [[10 Völundarkviða (Old Norse)|Old Norse]]
+- 11 Alvíssmál (The Sayings of Alvis): [[11 Alvíssmál (English, reading)|reading version]] · [[11 Alvíssmál (English)|numbered]] · [[11 Alvíssmál (Old Norse)|Old Norse]]

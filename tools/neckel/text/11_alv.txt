@@ -1,0 +1,182 @@
+## Alvíssmál
+@p 120
+1 'Bekki breiða | nú skal brúðr með mér
+heim í sinni snúaz!
+Hratat um mægi | mun hveriom þikkia;
+heima skalat hvíld nema!'
+
+2 'Hvat er þat fira? | Hví ertu svá fǫlr um nasar?
+Vartu í nótt með ná?
+Þursa líki | þikki mér á þér vera;
+ertattu til brúðar borinn!'
+
+3 'Alvíss ek heiti, | bý ek fyr iǫrð neðan,
+á ek und steini stað.
+Vagna vers | ek em á vit kominn:
+bregði engi fǫsto heiti fira!'
+
+4 'Ek mun bregða, | þvíat ek brúðar á
+flest um ráð sem faðir.
+Varka ek heima, | þá er þér heitit var,
+at sá einn er giǫfer með goðom.'
+
+5 'Hvat er þat rekka, | er í ráðom telz
+flióðs ins fagrglóa?
+Fiarrafleina | þik muno fáir kunna.
+Hverr hefir þik baugom borit?'
+
+@p 121
+6 'Vingþórr ek heiti | — ek hefi víða ratat —
+sonr em ek Síðgrana.
+At ósátt minni | skaltu þat it unga man hafa
+ok þat giaforð geta!'
+
+7 'Sáttir þínar | er ek vil snemma hafa
+ok þat giaforð geta!
+Eiga vilia, | heldr en án vera,
+þat it miallhvíta man!'
+
+8 'Meyiar ástom | muna þér verða,
+vísi gestr, of varit,
+ef þú ór heimi kant | hveriom at segia
+allt, þat er ek vil vita.
+
+9 Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sú iǫrð heitir, | er liggr fyr alda sonom,
+heimi hveriom í?'
+
+10 'Iǫrð heitir með mǫnnom, | en með ásom fold,
+kalla vega vanir,
+ígrœn iǫtnar, | álfar gróandi,
+kalla aur uppregin.'
+
+11 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sá himinn heitir, | erakendi
+heimi hveriom í?'
+
+12 'Himinn heitir með mǫnnom, | en hlýrnir með goðom,
+kalla vindofni vanir,
+uppheim iǫtnar, | álfar fagra ræfr,
+dvergar driúpan sal.'
+
+@p 122
+13 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hverso máni heitir, | sá er menn séa,
+heimi hveriom í?'
+
+14 'Máni heitir með mǫnnom, | en mylinn með goðom,
+kalla hverfanda hvél helio í,
+skyndi iǫtnar, | en skin dvergar,
+kalla álfar ártala.'
+
+15 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sú sól heitir, | er siá alda synir,
+heimi hveriom í?'
+
+16 'Sól heitir með mǫnnom, | en sunna með goðom,
+kalla dvergar Dvalins leika,
+eygló iǫtnar, | álfar fagra hvél,
+alskír ása synir.'
+
+17 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé þau ský heita, | er skúrom blandaz,
+heimi hveriom í?'
+
+18 'Ský heita með mǫnnom, | en skúrván með goðom,
+kalla vindflot vanir,
+úrván iǫtnar, | álfar veðrmegin,
+kalla í helio hiálm huliz.'
+
+19 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sá vindr heitir, | er víðast ferr,
+heimi hveriom í?'
+
+@p 123
+20 'Vindr heitir með mǫnnom, | en váfuðr með goðom,
+kalla gneggiuð ginnregin,
+œpi iǫtnar, | álfar dynfara,
+kalla í helio hviðuð.'
+
+21 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé þat logn heitir, | er liggia skal
+heimi hveriom í?'
+
+22 'Logn heitir með mǫnnom, | en lægi með goðom,
+kalla vindslot vanir,
+ofhlý iǫtnar, | álfar dagsefa,
+kalla dvergar dags vero.'
+
+23 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sá marr heitir, | er menn róa
+heimi hveriom í?'
+
+24 'Sær heitir með mǫnnom, | en sílægia með goðom,
+kalla vág vanir,
+álheim iǫtnar, | álfar lagastaf,
+kalla dvergar diúpan mar.'
+
+25 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sá eldr heitir, | er brenn fyr alda sonom
+heimi hveriom í?'
+
+26 'Eldr heitir með mǫnnom, | en með ásom funi,
+kalla vægin vanir,
+freka iǫtnar, | en forbrenni dvergar,
+kalla í helio hrǫðuð.'
+
+@p 124
+27 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sá viðr heitir, | er vex fyr alda sonom
+heimi hveriom í?'
+
+28 'Viðr heitir með mǫnnom, | en vallar fax með goðom,
+kalla hlíðþang halir,
+eldi iǫtnar, | álfar fagrlima,
+kalla vǫnd vanir.'
+
+29 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé sú nótt heitir, | in Nǫrvi kenda,
+heimi hveriom í?'
+
+30 'Nótt heitir með mǫnnom, | en niól með goðom,
+kalla grímo ginnregin,
+óliós iǫtnar, | álfar svefngaman,
+kalla dvergar draumniǫrun.'
+
+31 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé þat sáð heitir, | er sá alda synir
+heimi hveriom í?'
+
+32 'Bygg heitir með mǫnnom, | en barr með goðom,
+kalla vǫxt vanir,
+æti iǫtnar, | álfar lagastaf,
+kalla í helio hnipinn.'
+
+33 'Segðu mér þat, Alvíss | — ǫll of rǫk fira
+vǫromk, dvergr, at vitir —:
+hvé þat ǫl heitir, | er drekka alda synir
+heimi hveriom í?'
+
+@p 125
+34 'Ǫl heitir með mǫnnom, | en með ásom biórr,
+kalla veig vanir,
+hreina lǫg iǫtnar, | en í helio miǫð,
+kalla sumbl Suttungs synir.'
+
+35 'Í eino briósti | ek sák aldregi
+fleiri forna stafi!
+Miklom tálom | ek kveð tældan þik:
+uppi ertu, dvergr, um dagaðr:
+nú skínn sól í sali!'
