@@ -37,25 +37,25 @@ There he sat and took his pleasure at the feast. But the other gods
 were gathered together in the halls of Olympian Zeus.  
 The father of men and gods began to speak among them,  
 for he was thinking in his heart of noble Aegisthus,  
-whom Agamemnon's son, far-famed Orestes, had killed.  
+whom Agamemnon’s son, far-famed Orestes, had killed.  
 Remembering him, he spoke these words among the immortals:  
 
-"Look how mortals blame the gods!  
+“Look how mortals blame the gods!  
 They say their troubles come from us, but they themselves,  
 by their own reckless folly, have pains beyond what is fated.  
 Just so Aegisthus, beyond what was fated, married  
-the wedded wife of Atreus' son and killed him when he came home,  
+the wedded wife of Atreus’ son and killed him when he came home,  
 knowing it meant sheer destruction, since we told him beforehand,  
 sending Hermes, the sharp-eyed slayer of Argus,  
 not to kill the man and not to court his wife:  
-'For vengeance will come from Orestes for the son of Atreus,  
-once he grows up and longs for his own land.'  
+‘For vengeance will come from Orestes for the son of Atreus,  
+once he grows up and longs for his own land.’  
 So Hermes told him, but for all his good intent he could not  
-persuade the mind of Aegisthus. And now he has paid for it all at once."  
+persuade the mind of Aegisthus. And now he has paid for it all at once.”  
 
 Then the goddess, grey-eyed Athena, answered him:  
 
-"Our father, son of Cronus, highest of all who rule,  
+“Our father, son of Cronus, highest of all who rule,  
 that man surely lies in a death he deserved.  
 So may anyone else die who does such things!  
 But my heart is torn for wise Odysseus,  
@@ -72,11 +72,11 @@ longing to see even the smoke rising up
 from his own land, wishes he could die. And yet your heart,  
 Olympian, is not moved at all. Did Odysseus not  
 please you with sacrifices beside the Argive ships  
-in wide Troy? Why are you so angry with him, Zeus?"  
+in wide Troy? Why are you so angry with him, Zeus?”  
 
 Zeus the cloud-gatherer answered her:  
 
-"My child, what a word has escaped the fence of your teeth!  
+“My child, what a word has escaped the fence of your teeth!  
 How could I forget godlike Odysseus,  
 who is beyond all mortals in mind, and beyond them in the offerings  
 he has given the immortal gods who hold wide heaven?  
@@ -91,11 +91,11 @@ does not kill Odysseus, but drives him wandering from his native land.
 Come, let all of us here think about  
 his homecoming, how he may get there. Poseidon will let go  
 of his anger, for he cannot fight on alone  
-against all the immortal gods, against their will."  
+against all the immortal gods, against their will.”  
 
 Then the goddess, grey-eyed Athena, answered him:  
 
-"Our father, son of Cronus, highest of all who rule,  
+“Our father, son of Cronus, highest of all who rule,  
 if it pleases the blessed gods now  
 that wise Odysseus should come home,  
 then let us send Hermes, the guide, the slayer of Argus,  
@@ -108,8 +108,8 @@ so that he calls the long-haired Achaeans to an assembly
 and speaks out against all the suitors, who keep  
 slaughtering his crowding sheep and his shambling, curve-horned cattle.  
 And I will send him to Sparta and to sandy Pylos  
-to ask about his dear father's return, in case he hears something,  
-and so that a good name may be his among men."  
+to ask about his dear father’s return, in case he hears something,  
+and so that a good name may be his among men.”  
 
 With that she tied on her feet her beautiful sandals,  
 immortal and golden, which carried her over the water  
@@ -140,8 +140,8 @@ that a stranger should be left standing long at the doors. He stood close,
 took her right hand, received her bronze spear,  
 and spoke to her, and his words had wings:  
 
-"Welcome, stranger! You will be treated kindly here. Then,  
-once you have eaten, you will tell us what you need."  
+“Welcome, stranger! You will be treated kindly here. Then,  
+once you have eaten, you will tell us what you need.”  
 
 With that he led the way, and Pallas Athena followed.  
 When they were inside the high house,  
@@ -178,9 +178,9 @@ He struck up on the lyre and began a lovely song.
 But Telemachus spoke to grey-eyed Athena,  
 holding his head close, so that the others would not hear:  
 
-"Dear stranger, will you be offended at what I say?  
+“Dear stranger, will you be offended at what I say?  
 These men care only for this, the lyre and song,  
-easily, since they eat another man's livelihood and pay nothing,  
+easily, since they eat another man’s livelihood and pay nothing,  
 a man whose white bones are rotting somewhere in the rain,  
 lying on the mainland, or the waves roll them in the sea.  
 If they ever saw him come home to Ithaca,  
@@ -196,12 +196,12 @@ bring you to Ithaca? Who did they say they were?
 For I do not think you got here on foot.  
 And tell me this truly, so that I know it well:  
 are you new here, or are you a guest-friend  
-of my father's? For many other men used to come  
-to our house, since he too went about among men."  
+of my father’s? For many other men used to come  
+to our house, since he too went about among men.”  
 
 Then the goddess, grey-eyed Athena, answered him:  
 
-"Then I will tell you all of this truly.  
+“Then I will tell you all of this truly.  
 
 I am Mentes, and I claim to be the son of wise Anchialus,  
 and I rule the Taphians, who love their oars.  
@@ -210,7 +210,7 @@ sailing over the wine-dark sea to men of foreign speech,
 to Temese for copper, and I carry shining iron.  
 My ship is moored over there, out in the country away from the town,  
 in the harbor of Rheithron, under wooded Neion.  
-We say that we are guest-friends of each other's families  
+We say that we are guest-friends of each other’s families  
 from long ago. Go and ask the old man,  
 the hero Laertes, who they say no longer comes  
 into town, but suffers his troubles far off in the country  
@@ -235,32 +235,32 @@ You are strikingly like him, about the head and the fine eyes,
 for we often used to meet each other  
 before he set out for Troy, where the other  
 best men of the Argives went in their hollow ships.  
-Since then I have not seen Odysseus, and he has not seen me."  
+Since then I have not seen Odysseus, and he has not seen me.”  
 
 Then thoughtful Telemachus answered her:  
 
-"Then I will tell you, stranger, all of this truly.  
+“Then I will tell you, stranger, all of this truly.  
 My mother says I am his son, but I myself  
 do not know, for no one has ever known his own father by himself.  
 I wish I had been the son of some fortunate man  
 whom old age overtook among his own possessions.  
 But as it is, the most ill-fated of mortal men,  
-he is the one they say I come from, since you ask me this."  
+he is the one they say I come from, since you ask me this.”  
 
 Then the goddess, grey-eyed Athena, answered him:  
 
-"The gods have not made your family nameless in time to come,  
+“The gods have not made your family nameless in time to come,  
 since Penelope gave birth to such a son as you.  
 But come, tell me this, and tell it truly:  
 what feast is this, what crowd is this? What need do you have of it?  
 A banquet, or a wedding? This is surely no meal where each brings his share,  
 so outrageously and arrogantly do they seem to me  
 to feast in this house. Any man would be angry  
-to see so many shameful things, any man of sense who came here."  
+to see so many shameful things, any man of sense who came here.”  
 
 Then thoughtful Telemachus answered her:  
 
-"Stranger, since you ask me about this and want to know,  
+“Stranger, since you ask me about this and want to know,  
 this house was once meant to be rich and  
 well ordered, as long as that man was still at home.  
 But now the gods have willed it otherwise, plotting evil,  
@@ -280,11 +280,11 @@ and all who are lords in rocky Ithaca,
 all of them are courting my mother and wearing out my house.  
 She neither refuses the marriage she hates nor can she bring it  
 to an end, and they eat away  
-my house. Soon they will tear me to pieces too."  
+my house. Soon they will tear me to pieces too.”  
 
 Then Pallas Athena, grieved and angry, said to him:  
 
-"Oh no! How badly you need Odysseus, who is gone,  
+“Oh no! How badly you need Odysseus, who is gone,  
 to lay his hands on these shameless suitors.  
 If only he would come now and stand at the outer doors  
 of the house, with helmet and shield and two spears,  
@@ -330,30 +330,30 @@ how you can kill the suitors in your halls,
 by a trick or in the open. You must not  
 keep on with childish ways, since you are no longer that age.  
 Have you not heard what fame noble Orestes won  
-among all men when he killed his father's murderer,  
+among all men when he killed his father’s murderer,  
 cunning Aegisthus, who had killed his famous father?  
 You too, my friend, for I see you are tall and handsome,  
 be brave, so that people yet to be born may speak well of you.  
 But now I will go down to my swift ship  
 and my companions, who must be very impatient waiting for me.  
-Take care of this yourself, and pay attention to what I have said."  
+Take care of this yourself, and pay attention to what I have said.”  
 
 Then thoughtful Telemachus answered her:  
 
-"Stranger, you speak to me with kindness,  
+“Stranger, you speak to me with kindness,  
 like a father to his son, and I will never forget it.  
 But come, stay a while, though you are eager to be on your way,  
 so that you can bathe and refresh your heart,  
 and then go to your ship glad at heart, carrying a gift,  
 something precious and very beautiful, which will be a keepsake  
-from me, the kind of gift dear guest-friends give each other."  
+from me, the kind of gift dear guest-friends give each other.”  
 
 Then the goddess, grey-eyed Athena, answered him:  
 
-"Do not keep me any longer, for I am eager to be on my way.  
+“Do not keep me any longer, for I am eager to be on my way.  
 Whatever gift your heart tells you to give me,  
 give it to me when I come back again, to take home,  
-and choose a very beautiful one. It will earn you a worthy gift in return."  
+and choose a very beautiful one. It will earn you a worthy gift in return.”  
 
 So grey-eyed Athena spoke and went away;  
 like a bird she flew up and out of sight. In his heart  
@@ -363,7 +363,7 @@ and was amazed in his heart, for he thought it was a god.
 At once the godlike man went over to the suitors.  
 
 The famous singer was singing to them, and they sat  
-listening in silence. He sang of the Achaeans' bitter  
+listening in silence. He sang of the Achaeans’ bitter  
 homecoming from Troy, which Pallas Athena laid upon them.  
 
 From her upper room, the daughter of Icarius,  
@@ -376,22 +376,22 @@ holding her shining veil in front of her cheeks,
 and a trusted maid stood on either side of her.  
 Then, in tears, she spoke to the godlike singer:  
 
-"Phemius, you know many other songs that enchant mortals,  
+“Phemius, you know many other songs that enchant mortals,  
 deeds of men and gods, which singers make famous.  
 Sit and sing them one of those, and let them drink their wine  
 in silence. But stop this song,  
 this bitter song, which always wears away the heart  
 in my breast, for a grief that cannot be forgotten has come to me above all others.  
 Such is the man I long for, always remembering him,  
-my husband, whose fame is wide through Hellas and the heart of Argos."  
+my husband, whose fame is wide through Hellas and the heart of Argos.”  
 
 Then thoughtful Telemachus answered her:  
 
-"Mother, why do you begrudge the faithful singer  
+“Mother, why do you begrudge the faithful singer  
 giving pleasure in whatever way his mind moves him? Singers are not  
 to blame. Zeus is to blame, who gives  
 to men who work for their bread whatever he wishes, to each one.  
-There is no shame in this man singing of the Danaans' evil fate,  
+There is no shame in this man singing of the Danaans’ evil fate,  
 for people praise most highly the song  
 that is newest to those who hear it.  
 Let your heart and spirit bear to listen.  
@@ -400,10 +400,10 @@ at Troy. Many other men died too.
 Go to your room and see to your own work,  
 the loom and the spindle, and tell your maids  
 to get on with their work. Speaking is for men,  
-for all of them, and most of all for me, for mine is the power in this house."  
+for all of them, and most of all for me, for mine is the power in this house.”  
 
 She was amazed, and went back to her room,  
-for she took her son's sensible words to heart.  
+for she took her son’s sensible words to heart.  
 She went up to her upper room with her maids  
 and wept then for Odysseus, her dear husband, until  
 grey-eyed Athena cast sweet sleep upon her eyelids.  
@@ -412,46 +412,46 @@ But the suitors broke into uproar throughout the shadowy hall,
 and every one of them prayed to lie beside her in bed.  
 Thoughtful Telemachus began to speak among them:  
 
-"Suitors of my mother, you whose arrogance has no limit,  
+“Suitors of my mother, you whose arrogance has no limit,  
 let us feast and enjoy ourselves for now, and let there be  
 no shouting, since it is a fine thing to listen to a singer  
-like this one, whose voice is like the gods'.  
+like this one, whose voice is like the gods’.  
 But in the morning let us all go and sit  
 in the assembly, so that I can tell you plainly  
 to get out of my halls. Find other feasts,  
 eating your own goods, taking turns from house to house.  
 But if you think it better and more profitable  
-to ruin one man's livelihood and pay nothing,  
+to ruin one man’s livelihood and pay nothing,  
 go on, eat it up. But I will call on the gods who live forever,  
 in the hope that Zeus will one day grant that there be payback for these deeds.  
-Then you would die inside this house, and there would be no payment for you."  
+Then you would die inside this house, and there would be no payment for you.”  
 
 So he spoke, and they all bit their lips  
 and were amazed at Telemachus, because he spoke so boldly.  
 
 Then Antinous, son of Eupeithes, said to him:  
 
-"Telemachus, the gods themselves must be teaching you  
+“Telemachus, the gods themselves must be teaching you  
 to be a big talker and to speak so boldly.  
 May the son of Cronus never make you king  
-in sea-girt Ithaca, though it is yours by birth from your father."  
+in sea-girt Ithaca, though it is yours by birth from your father.”  
 
 Then thoughtful Telemachus answered him:  
 
-"Antinous, even if you are offended by what I say,  
+“Antinous, even if you are offended by what I say,  
 I would gladly take that too, if Zeus gave it.  
 Do you think that is the worst thing that can happen to a man?  
-It is not a bad thing to be king. A king's house  
+It is not a bad thing to be king. A king’s house  
 quickly grows rich, and he himself is more honored.  
 But there are many other Achaean lords  
 in sea-girt Ithaca, young and old.  
 One of them may have this, since noble Odysseus is dead.  
 But I will be master of our own house  
-and of the slaves noble Odysseus won for me in raids."  
+and of the slaves noble Odysseus won for me in raids.”  
 
 Then Eurymachus, son of Polybus, answered him:  
 
-"Telemachus, this lies on the knees of the gods,  
+“Telemachus, this lies on the knees of the gods,  
 which of the Achaeans will be king in sea-girt Ithaca.  
 But may you keep your possessions and rule your own house.  
 May no man ever come who would take your possessions  
@@ -459,20 +459,20 @@ from you by force, against your will, while people still live in Ithaca.
 But I want to ask you, my good friend, about that stranger.  
 Where does this man come from? What land does he claim  
 to come from? Where are his family and his native fields?  
-Does he bring some news of your father's return,  
+Does he bring some news of your father’s return,  
 or did he come here on some business of his own?  
 How suddenly he jumped up and was gone, and did not wait  
-to be known. He did not look like a common man."  
+to be known. He did not look like a common man.”  
 
 Then thoughtful Telemachus answered him:  
 
-"Eurymachus, my father's homecoming is lost.  
+“Eurymachus, my father’s homecoming is lost.  
 I no longer trust any news, wherever it might come from,  
 and I pay no attention to any prophecy, when my mother  
 calls a prophet into the hall and questions him.  
-That stranger is a guest-friend of my father's, from Taphos.  
+That stranger is a guest-friend of my father’s, from Taphos.  
 He says he is Mentes, the son of wise Anchialus,  
-and he rules the Taphians, who love their oars."  
+and he rules the Taphians, who love their oars.”  
 
 So spoke Telemachus, but in his heart he knew the immortal goddess.  
 They turned to dancing and lovely song  
@@ -488,12 +488,12 @@ Eurycleia, daughter of Ops, son of Peisenor,
 whom Laertes had once bought with his own wealth  
 when she was still in her first youth, and paid twenty oxen for her,  
 and honored her in his halls as much as his loyal wife,  
-but he never slept with her, for he wanted to avoid his wife's anger.  
+but he never slept with her, for he wanted to avoid his wife’s anger.  
 She carried the blazing torches for him, and she loved him  
 more than any of the slave women did, and had nursed him when he was little.  
 He opened the doors of his well-built room,  
 sat down on the bed and took off his soft tunic,  
-and put it into the wise old woman's hands.  
+and put it into the wise old woman’s hands.  
 She folded the tunic and smoothed it,  
 hung it on a peg beside the corded bed,  
 and went out of the room. She pulled the door shut by its silver  

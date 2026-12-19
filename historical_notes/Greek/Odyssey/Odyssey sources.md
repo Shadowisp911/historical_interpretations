@@ -42,13 +42,40 @@ The British Library manuscripts were digitised, but the BL catalogue currently s
 
 - **T. W. Allen, Oxford Classical Text (chosen base text).** The standard scholarly edition: first edition 1908, second edition 1917–19, public domain. Scans on the Internet Archive: [Volume III, Books 1–12](https://archive.org/details/homerioperarecog03homeuoft) · [Volume IV, Books 13–24](https://archive.org/details/homerioperarecog04homeuoft). Its footnotes list where the manuscripts disagree.
   - No clean digital copy of Allen exists (the Internet Archive's own transcription of the Greek is garbled), so the vault's Greek notes are built by taking Murray's digital text and correcting it line by line against Allen's scanned pages.
-  - **Converted so far: Book 1.** Each converted book has a companion note listing where Allen and Murray differ, for example [[Odyssey 01 (Allen vs Murray)]]. Books not yet converted still hold Murray's text and say so in their properties.
+  - **Converted so far: Books 1–24.** Each converted book has a companion note listing where Allen and Murray differ, for example [[Odyssey 01 (Allen vs Murray)]]. Books not yet converted still hold Murray's text and say so in their properties.
 - **A. T. Murray, Loeb edition, 1919** (public domain). The starting digital text, from the [Perseus Digital Library's TEI file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml), whose encoding is CC BY-SA 4.0, so credit Perseus if the text is shared.
 - Read online with word-by-word help: [Perseus catalogue entry](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0012.tlg002) (clicking a word gives its dictionary entry and grammar).
 
 ## Our translation
 
-A plain English translation made directly from Allen's Greek, with no scholarly notes. Done so far: Book 1, as [[Odyssey 01 (English, reading)|a reading version]] and [[Odyssey 01 (English)|a line-numbered version]] that matches the Greek line for line.
+A plain English translation made directly from Allen's Greek, with no scholarly notes. Each book comes as a reading version and a line-numbered version that matches the Greek line for line.
+
+<!-- books -->
+- Book 1: [[Odyssey 01 (English, reading)|reading version]] · [[Odyssey 01 (English)|line-numbered]]
+- Book 2: [[Odyssey 02 (English, reading)|reading version]] · [[Odyssey 02 (English)|line-numbered]]
+- Book 3: [[Odyssey 03 (English, reading)|reading version]] · [[Odyssey 03 (English)|line-numbered]]
+- Book 4: [[Odyssey 04 (English, reading)|reading version]] · [[Odyssey 04 (English)|line-numbered]]
+- Book 5: [[Odyssey 05 (English, reading)|reading version]] · [[Odyssey 05 (English)|line-numbered]]
+- Book 6: [[Odyssey 06 (English, reading)|reading version]] · [[Odyssey 06 (English)|line-numbered]]
+- Book 7: [[Odyssey 07 (English, reading)|reading version]] · [[Odyssey 07 (English)|line-numbered]]
+- Book 8: [[Odyssey 08 (English, reading)|reading version]] · [[Odyssey 08 (English)|line-numbered]]
+- Book 9: [[Odyssey 09 (English, reading)|reading version]] · [[Odyssey 09 (English)|line-numbered]]
+- Book 10: [[Odyssey 10 (English, reading)|reading version]] · [[Odyssey 10 (English)|line-numbered]]
+- Book 11: [[Odyssey 11 (English, reading)|reading version]] · [[Odyssey 11 (English)|line-numbered]]
+- Book 12: [[Odyssey 12 (English, reading)|reading version]] · [[Odyssey 12 (English)|line-numbered]]
+- Book 13: [[Odyssey 13 (English, reading)|reading version]] · [[Odyssey 13 (English)|line-numbered]]
+- Book 14: [[Odyssey 14 (English, reading)|reading version]] · [[Odyssey 14 (English)|line-numbered]]
+- Book 15: [[Odyssey 15 (English, reading)|reading version]] · [[Odyssey 15 (English)|line-numbered]]
+- Book 16: [[Odyssey 16 (English, reading)|reading version]] · [[Odyssey 16 (English)|line-numbered]]
+- Book 17: [[Odyssey 17 (English, reading)|reading version]] · [[Odyssey 17 (English)|line-numbered]]
+- Book 18: [[Odyssey 18 (English, reading)|reading version]] · [[Odyssey 18 (English)|line-numbered]]
+- Book 19: [[Odyssey 19 (English, reading)|reading version]] · [[Odyssey 19 (English)|line-numbered]]
+- Book 20: [[Odyssey 20 (English, reading)|reading version]] · [[Odyssey 20 (English)|line-numbered]]
+- Book 21: [[Odyssey 21 (English, reading)|reading version]] · [[Odyssey 21 (English)|line-numbered]]
+- Book 22: [[Odyssey 22 (English, reading)|reading version]] · [[Odyssey 22 (English)|line-numbered]]
+- Book 23: [[Odyssey 23 (English, reading)|reading version]] · [[Odyssey 23 (English)|line-numbered]]
+- Book 24: [[Odyssey 24 (English, reading)|reading version]] · [[Odyssey 24 (English)|line-numbered]]
+<!-- /books -->
 
 ## Suggested workflow
 

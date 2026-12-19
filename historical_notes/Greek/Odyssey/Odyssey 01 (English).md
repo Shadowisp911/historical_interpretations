@@ -38,22 +38,22 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `27` were gathered together in the halls of Olympian Zeus. ^l27
 `28` The father of men and gods began to speak among them, ^l28
 `29` for he was thinking in his heart of noble Aegisthus, ^l29
-`30` whom Agamemnon's son, far-famed Orestes, had killed. ^l30
+`30` whom Agamemnon’s son, far-famed Orestes, had killed. ^l30
 `31` Remembering him, he spoke these words among the immortals: ^l31
-`32` "Look how mortals blame the gods! ^l32
+`32` “Look how mortals blame the gods! ^l32
 `33` They say their troubles come from us, but they themselves, ^l33
 `34` by their own reckless folly, have pains beyond what is fated. ^l34
 `35` Just so Aegisthus, beyond what was fated, married ^l35
-`36` the wedded wife of Atreus' son and killed him when he came home, ^l36
+`36` the wedded wife of Atreus’ son and killed him when he came home, ^l36
 `37` knowing it meant sheer destruction, since we told him beforehand, ^l37
 `38` sending Hermes, the sharp-eyed slayer of Argus, ^l38
 `39` not to kill the man and not to court his wife: ^l39
-`40` 'For vengeance will come from Orestes for the son of Atreus, ^l40
-`41` once he grows up and longs for his own land.' ^l41
+`40` ‘For vengeance will come from Orestes for the son of Atreus, ^l40
+`41` once he grows up and longs for his own land.’ ^l41
 `42` So Hermes told him, but for all his good intent he could not ^l42
-`43` persuade the mind of Aegisthus. And now he has paid for it all at once." ^l43
+`43` persuade the mind of Aegisthus. And now he has paid for it all at once.” ^l43
 `44` Then the goddess, grey-eyed Athena, answered him: ^l44
-`45` "Our father, son of Cronus, highest of all who rule, ^l45
+`45` “Our father, son of Cronus, highest of all who rule, ^l45
 `46` that man surely lies in a death he deserved. ^l46
 `47` So may anyone else die who does such things! ^l47
 `48` But my heart is torn for wise Odysseus, ^l48
@@ -70,9 +70,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `59` from his own land, wishes he could die. And yet your heart, ^l59
 `60` Olympian, is not moved at all. Did Odysseus not ^l60
 `61` please you with sacrifices beside the Argive ships ^l61
-`62` in wide Troy? Why are you so angry with him, Zeus?" ^l62
+`62` in wide Troy? Why are you so angry with him, Zeus?” ^l62
 `63` Zeus the cloud-gatherer answered her: ^l63
-`64` "My child, what a word has escaped the fence of your teeth! ^l64
+`64` “My child, what a word has escaped the fence of your teeth! ^l64
 `65` How could I forget godlike Odysseus, ^l65
 `66` who is beyond all mortals in mind, and beyond them in the offerings ^l66
 `67` he has given the immortal gods who hold wide heaven? ^l67
@@ -87,9 +87,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `76` Come, let all of us here think about ^l76
 `77` his homecoming, how he may get there. Poseidon will let go ^l77
 `78` of his anger, for he cannot fight on alone ^l78
-`79` against all the immortal gods, against their will." ^l79
+`79` against all the immortal gods, against their will.” ^l79
 `80` Then the goddess, grey-eyed Athena, answered him: ^l80
-`81` "Our father, son of Cronus, highest of all who rule, ^l81
+`81` “Our father, son of Cronus, highest of all who rule, ^l81
 `82` if it pleases the blessed gods now ^l82
 `83` that wise Odysseus should come home, ^l83
 `84` then let us send Hermes, the guide, the slayer of Argus, ^l84
@@ -102,8 +102,8 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `91` and speaks out against all the suitors, who keep ^l91
 `92` slaughtering his crowding sheep and his shambling, curve-horned cattle. ^l92
 `93` And I will send him to Sparta and to sandy Pylos ^l93
-`94` to ask about his dear father's return, in case he hears something, ^l94
-`95` and so that a good name may be his among men." ^l95
+`94` to ask about his dear father’s return, in case he hears something, ^l94
+`95` and so that a good name may be his among men.” ^l95
 `96` With that she tied on her feet her beautiful sandals, ^l96
 `97` immortal and golden, which carried her over the water ^l97
 `98` and over the boundless earth as swift as the wind. ^l98
@@ -131,8 +131,8 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `120` that a stranger should be left standing long at the doors. He stood close, ^l120
 `121` took her right hand, received her bronze spear, ^l121
 `122` and spoke to her, and his words had wings: ^l122
-`123` "Welcome, stranger! You will be treated kindly here. Then, ^l123
-`124` once you have eaten, you will tell us what you need." ^l124
+`123` “Welcome, stranger! You will be treated kindly here. Then, ^l123
+`124` once you have eaten, you will tell us what you need.” ^l124
 `125` With that he led the way, and Pallas Athena followed. ^l125
 `126` When they were inside the high house, ^l126
 `127` he carried her spear and stood it against a tall pillar ^l127
@@ -166,9 +166,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `155` He struck up on the lyre and began a lovely song. ^l155
 `156` But Telemachus spoke to grey-eyed Athena, ^l156
 `157` holding his head close, so that the others would not hear: ^l157
-`158` "Dear stranger, will you be offended at what I say? ^l158
+`158` “Dear stranger, will you be offended at what I say? ^l158
 `159` These men care only for this, the lyre and song, ^l159
-`160` easily, since they eat another man's livelihood and pay nothing, ^l160
+`160` easily, since they eat another man’s livelihood and pay nothing, ^l160
 `161` a man whose white bones are rotting somewhere in the rain, ^l161
 `162` lying on the mainland, or the waves roll them in the sea. ^l162
 `163` If they ever saw him come home to Ithaca, ^l163
@@ -184,10 +184,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `173` For I do not think you got here on foot. ^l173
 `174` And tell me this truly, so that I know it well: ^l174
 `175` are you new here, or are you a guest-friend ^l175
-`176` of my father's? For many other men used to come ^l176
-`177` to our house, since he too went about among men." ^l177
+`176` of my father’s? For many other men used to come ^l176
+`177` to our house, since he too went about among men.” ^l177
 `178` Then the goddess, grey-eyed Athena, answered him: ^l178
-`179` "Then I will tell you all of this truly. ^l179
+`179` “Then I will tell you all of this truly. ^l179
 `180` I am Mentes, and I claim to be the son of wise Anchialus, ^l180
 `181` and I rule the Taphians, who love their oars. ^l181
 `182` I have just put in here, as you see, with my ship and companions, ^l182
@@ -195,7 +195,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `184` to Temese for copper, and I carry shining iron. ^l184
 `185` My ship is moored over there, out in the country away from the town, ^l185
 `186` in the harbor of Rheithron, under wooded Neion. ^l186
-`187` We say that we are guest-friends of each other's families ^l187
+`187` We say that we are guest-friends of each other’s families ^l187
 `188` from long ago. Go and ask the old man, ^l188
 `189` the hero Laertes, who they say no longer comes ^l189
 `190` into town, but suffers his troubles far off in the country ^l190
@@ -220,26 +220,26 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `209` for we often used to meet each other ^l209
 `210` before he set out for Troy, where the other ^l210
 `211` best men of the Argives went in their hollow ships. ^l211
-`212` Since then I have not seen Odysseus, and he has not seen me." ^l212
+`212` Since then I have not seen Odysseus, and he has not seen me.” ^l212
 `213` Then thoughtful Telemachus answered her: ^l213
-`214` "Then I will tell you, stranger, all of this truly. ^l214
+`214` “Then I will tell you, stranger, all of this truly. ^l214
 `215` My mother says I am his son, but I myself ^l215
 `216` do not know, for no one has ever known his own father by himself. ^l216
 `217` I wish I had been the son of some fortunate man ^l217
 `218` whom old age overtook among his own possessions. ^l218
 `219` But as it is, the most ill-fated of mortal men, ^l219
-`220` he is the one they say I come from, since you ask me this." ^l220
+`220` he is the one they say I come from, since you ask me this.” ^l220
 `221` Then the goddess, grey-eyed Athena, answered him: ^l221
-`222` "The gods have not made your family nameless in time to come, ^l222
+`222` “The gods have not made your family nameless in time to come, ^l222
 `223` since Penelope gave birth to such a son as you. ^l223
 `224` But come, tell me this, and tell it truly: ^l224
 `225` what feast is this, what crowd is this? What need do you have of it? ^l225
 `226` A banquet, or a wedding? This is surely no meal where each brings his share, ^l226
 `227` so outrageously and arrogantly do they seem to me ^l227
 `228` to feast in this house. Any man would be angry ^l228
-`229` to see so many shameful things, any man of sense who came here." ^l229
+`229` to see so many shameful things, any man of sense who came here.” ^l229
 `230` Then thoughtful Telemachus answered her: ^l230
-`231` "Stranger, since you ask me about this and want to know, ^l231
+`231` “Stranger, since you ask me about this and want to know, ^l231
 `232` this house was once meant to be rich and ^l232
 `233` well ordered, as long as that man was still at home. ^l233
 `234` But now the gods have willed it otherwise, plotting evil, ^l234
@@ -259,9 +259,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `248` all of them are courting my mother and wearing out my house. ^l248
 `249` She neither refuses the marriage she hates nor can she bring it ^l249
 `250` to an end, and they eat away ^l250
-`251` my house. Soon they will tear me to pieces too." ^l251
+`251` my house. Soon they will tear me to pieces too.” ^l251
 `252` Then Pallas Athena, grieved and angry, said to him: ^l252
-`253` "Oh no! How badly you need Odysseus, who is gone, ^l253
+`253` “Oh no! How badly you need Odysseus, who is gone, ^l253
 `254` to lay his hands on these shameless suitors. ^l254
 `255` If only he would come now and stand at the outer doors ^l255
 `256` of the house, with helmet and shield and two spears, ^l256
@@ -307,26 +307,26 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `296` by a trick or in the open. You must not ^l296
 `297` keep on with childish ways, since you are no longer that age. ^l297
 `298` Have you not heard what fame noble Orestes won ^l298
-`299` among all men when he killed his father's murderer, ^l299
+`299` among all men when he killed his father’s murderer, ^l299
 `300` cunning Aegisthus, who had killed his famous father? ^l300
 `301` You too, my friend, for I see you are tall and handsome, ^l301
 `302` be brave, so that people yet to be born may speak well of you. ^l302
 `303` But now I will go down to my swift ship ^l303
 `304` and my companions, who must be very impatient waiting for me. ^l304
-`305` Take care of this yourself, and pay attention to what I have said." ^l305
+`305` Take care of this yourself, and pay attention to what I have said.” ^l305
 `306` Then thoughtful Telemachus answered her: ^l306
-`307` "Stranger, you speak to me with kindness, ^l307
+`307` “Stranger, you speak to me with kindness, ^l307
 `308` like a father to his son, and I will never forget it. ^l308
 `309` But come, stay a while, though you are eager to be on your way, ^l309
 `310` so that you can bathe and refresh your heart, ^l310
 `311` and then go to your ship glad at heart, carrying a gift, ^l311
 `312` something precious and very beautiful, which will be a keepsake ^l312
-`313` from me, the kind of gift dear guest-friends give each other." ^l313
+`313` from me, the kind of gift dear guest-friends give each other.” ^l313
 `314` Then the goddess, grey-eyed Athena, answered him: ^l314
-`315` "Do not keep me any longer, for I am eager to be on my way. ^l315
+`315` “Do not keep me any longer, for I am eager to be on my way. ^l315
 `316` Whatever gift your heart tells you to give me, ^l316
 `317` give it to me when I come back again, to take home, ^l317
-`318` and choose a very beautiful one. It will earn you a worthy gift in return." ^l318
+`318` and choose a very beautiful one. It will earn you a worthy gift in return.” ^l318
 `319` So grey-eyed Athena spoke and went away; ^l319
 `320` like a bird she flew up and out of sight. In his heart ^l320
 `321` she put strength and courage, and made him think of his father ^l321
@@ -334,7 +334,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `323` and was amazed in his heart, for he thought it was a god. ^l323
 `324` At once the godlike man went over to the suitors. ^l324
 `325` The famous singer was singing to them, and they sat ^l325
-`326` listening in silence. He sang of the Achaeans' bitter ^l326
+`326` listening in silence. He sang of the Achaeans’ bitter ^l326
 `327` homecoming from Troy, which Pallas Athena laid upon them. ^l327
 `328` From her upper room, the daughter of Icarius, ^l328
 `329` wise Penelope, took the inspired song to heart, ^l329
@@ -345,20 +345,20 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `334` holding her shining veil in front of her cheeks, ^l334
 `335` and a trusted maid stood on either side of her. ^l335
 `336` Then, in tears, she spoke to the godlike singer: ^l336
-`337` "Phemius, you know many other songs that enchant mortals, ^l337
+`337` “Phemius, you know many other songs that enchant mortals, ^l337
 `338` deeds of men and gods, which singers make famous. ^l338
 `339` Sit and sing them one of those, and let them drink their wine ^l339
 `340` in silence. But stop this song, ^l340
 `341` this bitter song, which always wears away the heart ^l341
 `342` in my breast, for a grief that cannot be forgotten has come to me above all others. ^l342
 `343` Such is the man I long for, always remembering him, ^l343
-`344` my husband, whose fame is wide through Hellas and the heart of Argos." ^l344
+`344` my husband, whose fame is wide through Hellas and the heart of Argos.” ^l344
 `345` Then thoughtful Telemachus answered her: ^l345
-`346` "Mother, why do you begrudge the faithful singer ^l346
+`346` “Mother, why do you begrudge the faithful singer ^l346
 `347` giving pleasure in whatever way his mind moves him? Singers are not ^l347
 `348` to blame. Zeus is to blame, who gives ^l348
 `349` to men who work for their bread whatever he wishes, to each one. ^l349
-`350` There is no shame in this man singing of the Danaans' evil fate, ^l350
+`350` There is no shame in this man singing of the Danaans’ evil fate, ^l350
 `351` for people praise most highly the song ^l351
 `352` that is newest to those who hear it. ^l352
 `353` Let your heart and spirit bear to listen. ^l353
@@ -367,48 +367,48 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `356` Go to your room and see to your own work, ^l356
 `357` the loom and the spindle, and tell your maids ^l357
 `358` to get on with their work. Speaking is for men, ^l358
-`359` for all of them, and most of all for me, for mine is the power in this house." ^l359
+`359` for all of them, and most of all for me, for mine is the power in this house.” ^l359
 `360` She was amazed, and went back to her room, ^l360
-`361` for she took her son's sensible words to heart. ^l361
+`361` for she took her son’s sensible words to heart. ^l361
 `362` She went up to her upper room with her maids ^l362
 `363` and wept then for Odysseus, her dear husband, until ^l363
 `364` grey-eyed Athena cast sweet sleep upon her eyelids. ^l364
 `365` But the suitors broke into uproar throughout the shadowy hall, ^l365
 `366` and every one of them prayed to lie beside her in bed. ^l366
 `367` Thoughtful Telemachus began to speak among them: ^l367
-`368` "Suitors of my mother, you whose arrogance has no limit, ^l368
+`368` “Suitors of my mother, you whose arrogance has no limit, ^l368
 `369` let us feast and enjoy ourselves for now, and let there be ^l369
 `370` no shouting, since it is a fine thing to listen to a singer ^l370
-`371` like this one, whose voice is like the gods'. ^l371
+`371` like this one, whose voice is like the gods’. ^l371
 `372` But in the morning let us all go and sit ^l372
 `373` in the assembly, so that I can tell you plainly ^l373
 `374` to get out of my halls. Find other feasts, ^l374
 `375` eating your own goods, taking turns from house to house. ^l375
 `376` But if you think it better and more profitable ^l376
-`377` to ruin one man's livelihood and pay nothing, ^l377
+`377` to ruin one man’s livelihood and pay nothing, ^l377
 `378` go on, eat it up. But I will call on the gods who live forever, ^l378
 `379` in the hope that Zeus will one day grant that there be payback for these deeds. ^l379
-`380` Then you would die inside this house, and there would be no payment for you." ^l380
+`380` Then you would die inside this house, and there would be no payment for you.” ^l380
 `381` So he spoke, and they all bit their lips ^l381
 `382` and were amazed at Telemachus, because he spoke so boldly. ^l382
 `383` Then Antinous, son of Eupeithes, said to him: ^l383
-`384` "Telemachus, the gods themselves must be teaching you ^l384
+`384` “Telemachus, the gods themselves must be teaching you ^l384
 `385` to be a big talker and to speak so boldly. ^l385
 `386` May the son of Cronus never make you king ^l386
-`387` in sea-girt Ithaca, though it is yours by birth from your father." ^l387
+`387` in sea-girt Ithaca, though it is yours by birth from your father.” ^l387
 `388` Then thoughtful Telemachus answered him: ^l388
-`389` "Antinous, even if you are offended by what I say, ^l389
+`389` “Antinous, even if you are offended by what I say, ^l389
 `390` I would gladly take that too, if Zeus gave it. ^l390
 `391` Do you think that is the worst thing that can happen to a man? ^l391
-`392` It is not a bad thing to be king. A king's house ^l392
+`392` It is not a bad thing to be king. A king’s house ^l392
 `393` quickly grows rich, and he himself is more honored. ^l393
 `394` But there are many other Achaean lords ^l394
 `395` in sea-girt Ithaca, young and old. ^l395
 `396` One of them may have this, since noble Odysseus is dead. ^l396
 `397` But I will be master of our own house ^l397
-`398` and of the slaves noble Odysseus won for me in raids." ^l398
+`398` and of the slaves noble Odysseus won for me in raids.” ^l398
 `399` Then Eurymachus, son of Polybus, answered him: ^l399
-`400` "Telemachus, this lies on the knees of the gods, ^l400
+`400` “Telemachus, this lies on the knees of the gods, ^l400
 `401` which of the Achaeans will be king in sea-girt Ithaca. ^l401
 `402` But may you keep your possessions and rule your own house. ^l402
 `403` May no man ever come who would take your possessions ^l403
@@ -416,18 +416,18 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `405` But I want to ask you, my good friend, about that stranger. ^l405
 `406` Where does this man come from? What land does he claim ^l406
 `407` to come from? Where are his family and his native fields? ^l407
-`408` Does he bring some news of your father's return, ^l408
+`408` Does he bring some news of your father’s return, ^l408
 `409` or did he come here on some business of his own? ^l409
 `410` How suddenly he jumped up and was gone, and did not wait ^l410
-`411` to be known. He did not look like a common man." ^l411
+`411` to be known. He did not look like a common man.” ^l411
 `412` Then thoughtful Telemachus answered him: ^l412
-`413` "Eurymachus, my father's homecoming is lost. ^l413
+`413` “Eurymachus, my father’s homecoming is lost. ^l413
 `414` I no longer trust any news, wherever it might come from, ^l414
 `415` and I pay no attention to any prophecy, when my mother ^l415
 `416` calls a prophet into the hall and questions him. ^l416
-`417` That stranger is a guest-friend of my father's, from Taphos. ^l417
+`417` That stranger is a guest-friend of my father’s, from Taphos. ^l417
 `418` He says he is Mentes, the son of wise Anchialus, ^l418
-`419` and he rules the Taphians, who love their oars." ^l419
+`419` and he rules the Taphians, who love their oars.” ^l419
 `420` So spoke Telemachus, but in his heart he knew the immortal goddess. ^l420
 `421` They turned to dancing and lovely song ^l421
 `422` and enjoyed themselves, and waited for evening to come. ^l422
@@ -441,12 +441,12 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 01 (Gr
 `430` whom Laertes had once bought with his own wealth ^l430
 `431` when she was still in her first youth, and paid twenty oxen for her, ^l431
 `432` and honored her in his halls as much as his loyal wife, ^l432
-`433` but he never slept with her, for he wanted to avoid his wife's anger. ^l433
+`433` but he never slept with her, for he wanted to avoid his wife’s anger. ^l433
 `434` She carried the blazing torches for him, and she loved him ^l434
 `435` more than any of the slave women did, and had nursed him when he was little. ^l435
 `436` He opened the doors of his well-built room, ^l436
 `437` sat down on the bed and took off his soft tunic, ^l437
-`438` and put it into the wise old woman's hands. ^l438
+`438` and put it into the wise old woman’s hands. ^l438
 `439` She folded the tunic and smoothed it, ^l439
 `440` hung it on a peg beside the corded bed, ^l440
 `441` and went out of the room. She pulled the door shut by its silver ^l441
