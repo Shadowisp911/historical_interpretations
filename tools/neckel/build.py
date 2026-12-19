@@ -122,7 +122,6 @@ def build(code, outdir):
     for s in stanzas:
         if s[1] in eng and len(eng[s[1]]) != len(s[2]):
             print(code, 'stanza', s[1], 'line count', len(s[2]), 'vs English', len(eng[s[1]]))
-    _, eitems = parse(epath)
     head = ['---', f'poem: "{name}"', f'number: {n}',
             f'translated_from: "Neckel\'s Old Norse text (1914), {stem} (Old Norse)"',
             'translator: "Claude, for this project"', '---', '']
@@ -131,15 +130,19 @@ def build(code, outdir):
                 "stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.", '']
     B = head[:3] + ['---', '', f'# {name} ({meta["english"]})', '',
                     f'*Reading version. The same translation as [[{stem} (English)]], without stanza numbers.*', '']
-    for it in eitems:
+    pi = 0
+    for it in items:   # follow the Old Norse layout: rules, prose and stanzas
         if it[0] == 'rule':
             A += ['<center>———</center>', '']; B += ['<center>———</center>', '']
         elif it[0] == 'prose':
-            A += [it[1], '']; B += [it[1], '']
+            text = eprose[pi] if pi < len(eprose) else '[prose not yet translated]'; pi += 1
+            A += [text, '']; B += [text, '']
         elif it[0] == 'stanza':
-            lines = [l.replace(' | ', ' ') for l in it[2]]
+            lines = [l.replace(' | ', ' ') for l in eng.get(it[1], ['[not yet translated]'])]
             A.append(f'**{it[1]}** ' + '  \n'.join(lines) + f' ^s{it[1]}'); A.append('')
             B.append('  \n'.join(lines)); B.append('')
+    if pi != len(eprose):
+        print(code, 'prose paragraphs: Old Norse', pi, 'English', len(eprose))
     open(os.path.join(outdir, stem + ' (English).md'), 'w', encoding='utf-8').write('\n'.join(A).rstrip() + '\n')
     open(os.path.join(outdir, stem + ' (English, reading).md'), 'w', encoding='utf-8').write('\n'.join(B).rstrip() + '\n')
 
@@ -149,3 +152,14 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(out, 'Old Norse text'), exist_ok=True)
     for code in sys.argv[2:]:
         build(code, out)
+    # refresh the poem list in the sources note
+    src = os.path.join(out, 'Poetic Edda sources.md')
+    if os.path.exists(src):
+        s = open(src, encoding='utf-8').read()
+        head = s[:s.index('<!-- poems -->') + len('<!-- poems -->')]
+        rows = []
+        for code, m in sorted(META.items(), key=lambda kv: kv[1]['n']):
+            stem = f"{m['n']:02d} {m['name']}"
+            if os.path.exists(os.path.join(out, stem + ' (English).md')):
+                rows.append(f"- {m['n']} {m['name']} ({m['english']}): [[{stem} (English, reading)|reading version]] · [[{stem} (English)|numbered]] · [[{stem} (Old Norse)|Old Norse]]")
+        open(src, 'w', encoding='utf-8').write(head + '\n' + '\n'.join(rows) + '\n')

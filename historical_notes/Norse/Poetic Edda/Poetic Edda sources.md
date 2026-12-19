@@ -40,3 +40,4 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 
 <!-- poems -->
 - 1 Völuspá (The Seeress's Prophecy): [[01 Völuspá (English, reading)|reading version]] · [[01 Völuspá (English)|numbered]] · [[01 Völuspá (Old Norse)|Old Norse]]
+- 2 Hávamál (The Sayings of the High One): [[02 Hávamál (English, reading)|reading version]] · [[02 Hávamál (English)|numbered]] · [[02 Hávamál (Old Norse)|Old Norse]]

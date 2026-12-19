@@ -49,6 +49,8 @@ they lacked nothing made of gold,
 until three came, giant maidens,  
 mighty and fearsome, out of Giantland.
 
+<center>———</center>
+
 Then all the powers went to their judgement seats,  
 the most holy gods, and took counsel about this:  
 who should shape the host of dwarfs  
@@ -69,10 +71,14 @@ Thekk and Thorin, Thror, Vit and Lit,
 Nar and Nyrad; now I have told the dwarfs  
 (Regin and Radsvid) rightly.
 
+<center>———</center>
+
 Fili, Kili, Fundin, Nali,  
 Hepti, Vili, Hanar, Sviur,  
 Frar, Hornbori, Fraeg and Loni,  
 Aurvang, Iari, Eikinskialdi.
+
+<center>———</center>
 
 It is time to count the dwarfs in Dvalin's band  
 for the kindreds of men, back to Lofar,  
@@ -88,6 +94,8 @@ Fialar and Frosti, Finn and Ginnar;
 that will be remembered as long as men live,  
 the long count of Lofar's forebears.
 
+<center>———</center>
+
 Until three came out of that band,  
 mighty and loving Aesir, to a house;  
 they found on the land, with little strength,  
@@ -97,6 +105,8 @@ Breath they had not, spirit they had not,
 no blood nor voice nor good colour:  
 breath gave Odin, spirit gave Hoenir,  
 blood gave Lodur, and good colour.
+
+<center>———</center>
 
 I know an ash that stands, it is called Yggdrasil,  
 a tall tree, drenched with white clay;  
@@ -109,6 +119,8 @@ Urd they called one, the second Verdandi
 (they carved on slips of wood), Skuld the third;  
 they laid down laws, they chose lives  
 for the children of men, the fates of men.
+
+<center>———</center>
 
 She remembers the first war in the world,  
 when they propped up Gullveig with spears  
@@ -140,6 +152,8 @@ Thor alone struck there, swollen with rage
 (he seldom sits still when he hears of such things):  
 oaths were broken, words and vows,  
 all the mighty agreements that had passed between them.
+
+<center>———</center>
 
 She knows that Heimdall's hearing is hidden  
 under the bright, holy tree;  
