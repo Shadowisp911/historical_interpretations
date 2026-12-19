@@ -2,6 +2,7 @@
 book: 22
 lines: 501
 source: "A. T. Murray (ed.), Homer: The Odyssey, Loeb, 1919. Digital text: Perseus Digital Library, tlg0012.tlg002.perseus-grc2"
+edition: "A. T. Murray, Loeb 1919 (not yet converted to Allen)"
 licence: "Greek text public domain; Perseus encoding CC BY-SA 4.0"
 ---
 

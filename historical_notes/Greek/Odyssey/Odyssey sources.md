@@ -15,7 +15,7 @@ There is no author's original. The Odyssey was composed orally, probably in the 
 3. **The first printed edition**, Florence 1488, made from manuscripts like these.
 4. **Modern critical editions**, which compare all of the above and print the most likely reading, with variants in footnotes.
 
-So the practical way to make our own translation is to translate from a public-domain critical text (below), and check passages against the manuscript and papyrus scans when something looks uncertain or interesting.
+So the practical way to make our own translation is to translate from a public-domain critical text (Allen's, below), and check passages against the manuscript and papyrus scans when something looks uncertain or interesting.
 
 ## Medieval manuscripts (complete copies)
 
@@ -40,12 +40,14 @@ The British Library manuscripts were digitised, but the BL catalogue currently s
 
 ## Greek text to translate from
 
-- **A. T. Murray, Loeb edition, 1919** (public domain). Its Greek text is in this vault, one note per book, in [[Odyssey 01 (Greek)|Greek text]]. Converted from the [Perseus Digital Library's TEI file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml), whose encoding is CC BY-SA 4.0, so credit Perseus if the text is shared. 12,107 lines across 24 books.
-- **T. W. Allen, Oxford Classical Text** (the standard scholarly edition, first edition 1908, revised 1917–19). Scans on the Internet Archive: [Volume III, Books 1–12](https://archive.org/download/homerioperarecog03homeuoft/homerioperarecog03homeuoft.pdf) · [Volume IV, Books 13–24](https://archive.org/details/homerioperarecog04homeuoft). Its footnotes list where the manuscripts disagree.
+- **T. W. Allen, Oxford Classical Text (chosen base text).** The standard scholarly edition: first edition 1908, second edition 1917–19, public domain. Scans on the Internet Archive: [Volume III, Books 1–12](https://archive.org/details/homerioperarecog03homeuoft) · [Volume IV, Books 13–24](https://archive.org/details/homerioperarecog04homeuoft). Its footnotes list where the manuscripts disagree.
+  - No clean digital copy of Allen exists (the Internet Archive's own transcription of the Greek is garbled), so the vault's Greek notes are built by taking Murray's digital text and correcting it line by line against Allen's scanned pages.
+  - **Converted so far: Book 1.** Each converted book has a companion note listing where Allen and Murray differ, for example [[Odyssey 01 (Allen vs Murray)]]. Books not yet converted still hold Murray's text and say so in their properties.
+- **A. T. Murray, Loeb edition, 1919** (public domain). The starting digital text, from the [Perseus Digital Library's TEI file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml), whose encoding is CC BY-SA 4.0, so credit Perseus if the text is shared.
 - Read online with word-by-word help: [Perseus catalogue entry](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0012.tlg002) (clicking a word gives its dictionary entry and grammar).
 
 ## Suggested workflow
 
 1. Translate a book at a time from the Greek notes, linking each translation line to its Greek line with the block ids (for example `[[Odyssey 01 (Greek)#^l1]]`).
-2. When a line is hard or seems to have variants, check Allen's footnotes, then look at the same line in Laurentianus 32.24.
+2. When a line is hard or seems to have variants, follow the page marker in the Greek note to Allen's footnotes, then look at the same line in Laurentianus 32.24.
 3. Compile the finished books into the combined Greek mythology document.
