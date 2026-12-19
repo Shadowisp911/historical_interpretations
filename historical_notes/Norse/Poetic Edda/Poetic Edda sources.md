@@ -45,3 +45,6 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 4 Grímnismál (The Lay of Grimnir): [[04 Grímnismál (English, reading)|reading version]] · [[04 Grímnismál (English)|numbered]] · [[04 Grímnismál (Old Norse)|Old Norse]]
 - 5 Skírnismál (Skirnir's Journey): [[05 Skírnismál (English, reading)|reading version]] · [[05 Skírnismál (English)|numbered]] · [[05 Skírnismál (Old Norse)|Old Norse]]
 - 6 Hárbarðsljóð (The Song of Harbard): [[06 Hárbarðsljóð (English, reading)|reading version]] · [[06 Hárbarðsljóð (English)|numbered]] · [[06 Hárbarðsljóð (Old Norse)|Old Norse]]
+- 7 Hymiskviða (The Poem of Hymir): [[07 Hymiskviða (English, reading)|reading version]] · [[07 Hymiskviða (English)|numbered]] · [[07 Hymiskviða (Old Norse)|Old Norse]]
+- 8 Lokasenna (Loki's Quarrel): [[08 Lokasenna (English, reading)|reading version]] · [[08 Lokasenna (English)|numbered]] · [[08 Lokasenna (Old Norse)|Old Norse]]
+- 9 Þrymskviða (The Poem of Thrym): [[09 Þrymskviða (English, reading)|reading version]] · [[09 Þrymskviða (English)|numbered]] · [[09 Þrymskviða (Old Norse)|Old Norse]]
