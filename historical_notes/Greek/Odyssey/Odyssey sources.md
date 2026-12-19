@@ -42,7 +42,7 @@ The British Library manuscripts were digitised, but the BL catalogue currently s
 
 - **T. W. Allen, Oxford Classical Text (chosen base text).** The standard scholarly edition: first edition 1908, second edition 1917–19, public domain. Scans on the Internet Archive: [Volume III, Books 1–12](https://archive.org/details/homerioperarecog03homeuoft) · [Volume IV, Books 13–24](https://archive.org/details/homerioperarecog04homeuoft). Its footnotes list where the manuscripts disagree.
   - No clean digital copy of Allen exists (the Internet Archive's own transcription of the Greek is garbled), so the vault's Greek notes are built by taking Murray's digital text and correcting it line by line against Allen's scanned pages.
-  - **Converted so far: Books 1–18.** Each converted book has a companion note listing where Allen and Murray differ, for example [[Odyssey 01 (Allen vs Murray)]]. Books not yet converted still hold Murray's text and say so in their properties.
+  - **Converted so far: Books 1–19.** Each converted book has a companion note listing where Allen and Murray differ, for example [[Odyssey 01 (Allen vs Murray)]]. Books not yet converted still hold Murray's text and say so in their properties.
 - **A. T. Murray, Loeb edition, 1919** (public domain). The starting digital text, from the [Perseus Digital Library's TEI file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml), whose encoding is CC BY-SA 4.0, so credit Perseus if the text is shared.
 - Read online with word-by-word help: [Perseus catalogue entry](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0012.tlg002) (clicking a word gives its dictionary entry and grammar).
 
@@ -69,6 +69,7 @@ A plain English translation made directly from Allen's Greek, with no scholarly 
 - Book 16: [[Odyssey 16 (English, reading)|reading version]] · [[Odyssey 16 (English)|line-numbered]]
 - Book 17: [[Odyssey 17 (English, reading)|reading version]] · [[Odyssey 17 (English)|line-numbered]]
 - Book 18: [[Odyssey 18 (English, reading)|reading version]] · [[Odyssey 18 (English)|line-numbered]]
+- Book 19: [[Odyssey 19 (English, reading)|reading version]] · [[Odyssey 19 (English)|line-numbered]]
 <!-- /books -->
 
 ## Suggested workflow
