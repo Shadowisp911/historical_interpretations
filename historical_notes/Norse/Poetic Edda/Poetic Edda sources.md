@@ -70,3 +70,7 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 29 Atlamál in grœnlenzku (The Greenlandic Lay of Atli): [[29 Atlamál in grœnlenzku (English, reading)|reading version]] · [[29 Atlamál in grœnlenzku (English)|numbered]] · [[29 Atlamál in grœnlenzku (Old Norse)|Old Norse]]
 - 30 Guðrúnarhvöt (Gudrun's Inciting): [[30 Guðrúnarhvöt (English, reading)|reading version]] · [[30 Guðrúnarhvöt (English)|numbered]] · [[30 Guðrúnarhvöt (Old Norse)|Old Norse]]
 - 31 Hamðismál (The Lay of Hamdir): [[31 Hamðismál (English, reading)|reading version]] · [[31 Hamðismál (English)|numbered]] · [[31 Hamðismál (Old Norse)|Old Norse]]
+- 32 Baldrs draumar (Baldr's Dreams): [[32 Baldrs draumar (English, reading)|reading version]] · [[32 Baldrs draumar (English)|numbered]] · [[32 Baldrs draumar (Old Norse)|Old Norse]]
+- 33 Rígsþula (The List of Rig): [[33 Rígsþula (English, reading)|reading version]] · [[33 Rígsþula (English)|numbered]] · [[33 Rígsþula (Old Norse)|Old Norse]]
+- 34 Hyndluljóð (The Song of Hyndla): [[34 Hyndluljóð (English, reading)|reading version]] · [[34 Hyndluljóð (English)|numbered]] · [[34 Hyndluljóð (Old Norse)|Old Norse]]
+- 35 Grottasöngr (The Song of Grotti): [[35 Grottasöngr (English, reading)|reading version]] · [[35 Grottasöngr (English)|numbered]] · [[35 Grottasöngr (Old Norse)|Old Norse]]
