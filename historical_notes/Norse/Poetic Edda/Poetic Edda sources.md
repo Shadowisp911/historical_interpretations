@@ -66,3 +66,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 25 Guðrúnarkviða II (The Second Poem of Gudrun): [[25 Guðrúnarkviða II (English, reading)|reading version]] · [[25 Guðrúnarkviða II (English)|numbered]] · [[25 Guðrúnarkviða II (Old Norse)|Old Norse]]
 - 26 Guðrúnarkviða III (The Third Poem of Gudrun): [[26 Guðrúnarkviða III (English, reading)|reading version]] · [[26 Guðrúnarkviða III (English)|numbered]] · [[26 Guðrúnarkviða III (Old Norse)|Old Norse]]
 - 27 Oddrúnargrátr (Oddrun's Lament): [[27 Oddrúnargrátr (English, reading)|reading version]] · [[27 Oddrúnargrátr (English)|numbered]] · [[27 Oddrúnargrátr (Old Norse)|Old Norse]]
+- 28 Atlakviða (The Poem of Atli): [[28 Atlakviða (English, reading)|reading version]] · [[28 Atlakviða (English)|numbered]] · [[28 Atlakviða (Old Norse)|Old Norse]]
+- 29 Atlamál in grœnlenzku (The Greenlandic Lay of Atli): [[29 Atlamál in grœnlenzku (English, reading)|reading version]] · [[29 Atlamál in grœnlenzku (English)|numbered]] · [[29 Atlamál in grœnlenzku (Old Norse)|Old Norse]]
