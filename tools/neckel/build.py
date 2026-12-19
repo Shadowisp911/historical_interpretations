@@ -1,0 +1,151 @@
+"""Build the Poetic Edda notes from the transcriptions in text/ and english/.
+
+Usage: python3 build.py OUT_DIR CODE [CODE ...]   (CODE = file stem, e.g. 01_vsp)
+
+text/CODE.txt: Neckel's Old Norse, typed from the scans.
+  ## Title          poem title as Neckel prints it
+  @p N             Neckel page N starts here
+  12 a | b         stanza 12 starts; ' | ' separates the two half-lines
+  a | b            a long line;  a line without ' | ' is a full line
+  @LODD            the Loddfáfnir refrain of Hávamál (three lines)
+  > text           prose (one paragraph per line)
+  ---              Neckel's section rule
+  blank line       ends a stanza
+english/CODE.txt: the translation, same layout without the ' | ' and @p,
+  one English line per Old Norse line, stanza numbers matching.
+"""
+import os, re, sys, json
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ARCHIVE = '16324390938888bsb-11023168'
+OFF = 19
+LODD = ['Ráðomk þér, Loddfáfnir, | en þú ráð nemir —',
+        'nióta mundo, ef þú nemr,',
+        'þér muno góð, ef þú getr —:']
+EM = '\u2003\u2003'
+META = json.load(open(os.path.join(HERE, 'poems.json'), encoding='utf-8'))
+
+
+def parse(path):
+    """Return (title, items): ('page', n) | ('stanza', num, lines, {line_index: page}) | ('prose', text) | ('rule',)"""
+    title, items, cur = None, [], None
+    def close():
+        nonlocal cur
+        if cur:
+            num, lines, breaks = cur
+            inner = {k: p for k, p in breaks if k < len(lines)}
+            items.append(('stanza', num, lines, inner))
+            items.extend(('page', p) for k, p in breaks if k >= len(lines))
+        cur = None
+    for raw in open(path, encoding='utf-8'):
+        line = raw.rstrip('\n').rstrip()
+        if line.startswith('## '):
+            title = line[3:]; continue
+        if not line:
+            close(); continue
+        if line.startswith('@p '):
+            if cur: cur[2].append((len(cur[1]), int(line[3:])))
+            else: items.append(('page', int(line[3:])))
+            continue
+        if line == '---':
+            close(); items.append(('rule',)); continue
+        if line.startswith('> '):
+            close(); items.append(('prose', line[2:])); continue
+        m = re.match(r'^(\d+[a-z]?) (.*)$', line)
+        if m:
+            close(); cur = [m.group(1), [], []]; line = m.group(2)
+        if cur is None:
+            cur = ['', [], []]
+        if line == '@LODD':
+            cur[1].extend(LODD)
+        else:
+            cur[1].append(line)
+    close()
+    return title, items
+
+
+def page_link(p):
+    return f'[Neckel p. {p}](https://archive.org/details/{ARCHIVE}/page/n{p+OFF}/mode/1up)'
+
+
+def fmt_norse(line):
+    return EM.join(h.strip() for h in line.split(' | '))
+
+
+def build(code, outdir):
+    meta = META[code]
+    title, items = parse(os.path.join(HERE, 'text', code + '.txt'))
+    epath = os.path.join(HERE, 'english', code + '.txt')
+    eng = None
+    if os.path.exists(epath):
+        _, eitems = parse(epath)
+        eng = {it[1]: it[2] for it in eitems if it[0] == 'stanza'}
+        eprose = [it[1] for it in eitems if it[0] == 'prose']
+    n = meta['n']; name = meta['name']
+    stem = f'{n:02d} {name}'
+    pages = [it[1] for it in items if it[0] == 'page'] + [p for it in items if it[0] == 'stanza' for p in it[3].values()]
+    stanzas = [it for it in items if it[0] == 'stanza']
+    # Old Norse note
+    L = ['---', f'poem: "{name}"', f'neckel_title: "{title}"', f'number: {n}',
+         'base_text: "Gustav Neckel, Edda (Heidelberg, 1914), vol. I"',
+         f'neckel_pages: "{min(pages)}–{max(pages)}"', f'stanzas: {len(stanzas)}', '---', '',
+         f'# {name}: Old Norse text', '',
+         f"Neckel's text of *{title}* as printed in his 1914 edition, typed from the scans and checked against them page by page. "
+         "Stanza numbers are Neckel's (he leaves out or moves a few stanzas of the manuscript, so some numbers are missing or out of order). "
+         "Half-lines are separated by a wide space. Square brackets are Neckel's marks for lines he thought were later additions; dots mark gaps in the manuscript. "
+         f'English: [[{stem} (English)]].', '']
+    pi = 0
+    for it in items:
+        if it[0] == 'page':
+            L += [f'*{page_link(it[1])}*', '']
+        elif it[0] == 'rule':
+            L += ['<center>———</center>', '']
+        elif it[0] == 'prose':
+            L += [it[1], '']
+        elif it[0] == 'stanza':
+            num, lines = it[1], it[2]
+            breaks = it[3]
+            out = []
+            for k, ln in enumerate(lines):
+                if k in breaks:
+                    out.append(f'*{page_link(breaks[k])}*')
+                out.append(fmt_norse(ln))
+            out[0] = f'**{num}** ' + out[0]
+            L.append('  \n'.join(out) + f' ^s{num}'); L.append('')
+    open(os.path.join(outdir, 'Old Norse text', stem + ' (Old Norse).md'), 'w', encoding='utf-8').write('\n'.join(L).rstrip() + '\n')
+    if eng is None:
+        return
+    # English notes
+    missing = [s[1] for s in stanzas if s[1] not in eng]
+    if missing:
+        print(code, 'English missing stanzas', missing)
+    for s in stanzas:
+        if s[1] in eng and len(eng[s[1]]) != len(s[2]):
+            print(code, 'stanza', s[1], 'line count', len(s[2]), 'vs English', len(eng[s[1]]))
+    _, eitems = parse(epath)
+    head = ['---', f'poem: "{name}"', f'number: {n}',
+            f'translated_from: "Neckel\'s Old Norse text (1914), {stem} (Old Norse)"',
+            'translator: "Claude, for this project"', '---', '']
+    A = head + [f'# {name} ({meta["english"]})', '',
+                f"A plain English translation made directly from Neckel's Old Norse in [[{stem} (Old Norse)]], "
+                "stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.", '']
+    B = head[:3] + ['---', '', f'# {name} ({meta["english"]})', '',
+                    f'*Reading version. The same translation as [[{stem} (English)]], without stanza numbers.*', '']
+    for it in eitems:
+        if it[0] == 'rule':
+            A += ['<center>———</center>', '']; B += ['<center>———</center>', '']
+        elif it[0] == 'prose':
+            A += [it[1], '']; B += [it[1], '']
+        elif it[0] == 'stanza':
+            lines = [l.replace(' | ', ' ') for l in it[2]]
+            A.append(f'**{it[1]}** ' + '  \n'.join(lines) + f' ^s{it[1]}'); A.append('')
+            B.append('  \n'.join(lines)); B.append('')
+    open(os.path.join(outdir, stem + ' (English).md'), 'w', encoding='utf-8').write('\n'.join(A).rstrip() + '\n')
+    open(os.path.join(outdir, stem + ' (English, reading).md'), 'w', encoding='utf-8').write('\n'.join(B).rstrip() + '\n')
+
+
+if __name__ == '__main__':
+    out = sys.argv[1]
+    os.makedirs(os.path.join(out, 'Old Norse text'), exist_ok=True)
+    for code in sys.argv[2:]:
+        build(code, out)

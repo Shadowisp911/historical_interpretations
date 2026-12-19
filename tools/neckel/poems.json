@@ -1,0 +1,5 @@
+{
+  "01_vsp": {"n": 1, "name": "Völuspá", "english": "The Seeress's Prophecy"},
+  "02_hav": {"n": 2, "name": "Hávamál", "english": "The Sayings of the High One"},
+  "03_vm": {"n": 3, "name": "Vafþrúðnismál", "english": "The Lay of Vafthrudnir"}
+}

@@ -1,0 +1,42 @@
+---
+tradition: Norse
+text: Poetic Edda
+status: Translating
+---
+
+# Poetic Edda: original sources
+
+## What "the original" means for the Poetic Edda
+
+The Poetic Edda is a collection of anonymous Old Norse poems about the gods and the old heroes. The poems were composed orally, some perhaps as early as the 9th or 10th century, and written down in Iceland in the 13th century. What survives is:
+
+1. **The Codex Regius** (Royal Book), GKS 2365 4to, written in Iceland around 1270. This one small manuscript of 45 leaves is the only source for most of the poems. It has a gap: a gathering of eight leaves was lost, and with it the middle of the Sigurd story.
+2. **A few other medieval manuscripts** that hold some of the same poems or related ones: AM 748 I a 4to (around 1300, the only medieval copy of *Baldrs draumar*), *Hauksbók* (a second version of *Völuspá*), *Codex Wormianus* (*Rígsþula*) and *Flateyjarbók* (*Hyndluljóð*). Snorri Sturluson's *Prose Edda* also quotes many stanzas.
+3. **Modern editions**, which print the manuscript text in normalised spelling, number the stanzas, and correct obvious copying errors.
+
+So the practical way to make our own translation is to translate from a public-domain edition (Neckel's, below) and check the manuscript when something looks uncertain.
+
+## Manuscripts
+
+| Manuscript | Date | Library | Scans |
+| --- | --- | --- | --- |
+| **Codex Regius, GKS 2365 4to** | c. 1270 | Árni Magnússon Institute, Reykjavík (returned from Copenhagen in 1971) | Catalogue and images on [handrit.is](https://handrit.is/manuscript/view/is/GKS04-2365). A full photographic facsimile with a letter-by-letter transcription was printed by L. F. A. Wimmer and Finnur Jónsson in 1891: [Internet Archive](https://archive.org/details/handskriftetnr2300kben). |
+| AM 748 I a 4to | c. 1300 | Árni Magnússon Institute, Reykjavík | [handrit.is](https://handrit.is/manuscript/view/is/AM04-0748-I-a) |
+
+## Old Norse text to translate from
+
+- **Gustav Neckel, *Edda: Die Lieder des Codex Regius nebst verwandten Denkmälern*, vol. I, Text (Heidelberg, 1914). Chosen base text.** Public domain. Scans: [Internet Archive](https://archive.org/details/16324390938888bsb-11023168) (from the Bavarian State Library). Neckel prints the Codex Regius poems in manuscript order, followed by an appendix of related poems from other manuscripts. His footnotes record the manuscript readings and other scholars' corrections. Later revised by Hans Kuhn (1962), whose revision is the standard scholarly text today but is still in copyright.
+  - No clean digital copy of Neckel's 1914 text exists, so the notes in `Old Norse text/` are typed from the scans and checked against them page by page. Every page has a link to its scan.
+  - Neckel's own glossary to the poems (vol. II, 1927) is also on the Internet Archive: [Kommentierendes Glossar](https://archive.org/details/16325136488888bsb-11023169).
+- Other public-domain editions, for comparison: Sophus Bugge, *Norrœn fornkvæði* (Christiania, 1867), very close to the manuscript, [Internet Archive](https://archive.org/details/bub_gb_ytYFAAAAQAAJ); Finnur Jónsson, *De gamle Eddadigte* (Copenhagen, 1932), which cuts and reorders stanzas he thought were later additions, [Internet Archive](https://archive.org/details/de-gamle-eddadigte).
+
+## Names in the translation
+
+Names are given in a plain English spelling of the Old Norse: þ becomes th, ð becomes d, ǫ and ø become o, and accents are dropped (Óðinn becomes Odin, Þórr becomes Thor, Iðavǫllr becomes Idavoll). Names are kept rather than translated, as in the Odyssey.
+
+## Our translation
+
+A plain English translation made directly from Neckel's Old Norse, with no scholarly notes. Each poem comes as a reading version and a numbered version that matches Neckel's stanzas line for line.
+
+<!-- poems -->
+- 1 Völuspá (The Seeress's Prophecy): [[01 Völuspá (English, reading)|reading version]] · [[01 Völuspá (English)|numbered]] · [[01 Völuspá (Old Norse)|Old Norse]]

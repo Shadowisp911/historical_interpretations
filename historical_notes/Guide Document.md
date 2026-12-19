@@ -21,7 +21,7 @@ The goal is to read ancient myths first-hand to understand human storytelling an
 
 ## Tracker
 
-Greek is under way, with the Odyssey complete; the other 12 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
+Greek is under way, with the Odyssey complete. Norse is under way with the Poetic Edda. The other 11 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
 
 | Tradition | Status | Original language(s) | Approx. date of texts | Public-domain English |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Greek is under way, with the Odyssey complete; the other 12 are candidates. Edit
 | Egyptian | Not chosen | Egyptian (Old, Middle, Late) | c. 2400 BCE–100 CE | Plenty |
 | Greek | Translating | Ancient Greek | c. 750 BCE–200 CE | Plenty |
 | Roman | Not chosen | Latin | 1st c. BCE–1st c. CE | Plenty |
-| Norse | Not chosen | Old Norse | written c. 1220–1270 CE | Plenty |
+| Norse | Translating | Old Norse | written c. 1220–1270 CE | Plenty |
 | Celtic (Irish, Welsh) | Not chosen | Old and Middle Irish, Middle Welsh | written c. 1100–1400 CE | Plenty |
 | Hindu / Vedic | Not chosen | Vedic and Classical Sanskrit | c. 1500 BCE–1000 CE | Plenty |
 | Persian | Not chosen | Avestan, Middle Persian, New Persian | c. 1500 BCE–1010 CE | Plenty |
@@ -50,6 +50,14 @@ The Greek tradition has several core texts. The Greek row above stays at Transla
 | Hesiod, *Theogony* and *Works and Days* | Not started | |
 | Homeric Hymns | Not started | |
 | Apollodorus, *Library* | Not started | |
+
+### Norse texts
+
+| Text | Status | Notes |
+| --- | --- | --- |
+| *Poetic Edda* | **Translating** (started Dec 19, 2026) | Translated from Gustav Neckel's Old Norse edition (1914), poem by poem in manuscript order. Sources and poem list: [[Poetic Edda sources]]. |
+| Snorri Sturluson, *Prose Edda* | Not started | |
+| *Völsunga saga* | Not started | |
 
 ## Key texts and translations
 
