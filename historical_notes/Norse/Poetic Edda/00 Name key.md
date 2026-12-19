@@ -33,7 +33,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Askr | Ask | 1 |
 | Ásmundr | Asmund | 4 |
 | Ásviðr | Asvid | 2 |
-| Atli | Atli | 12, 13, 16, 20, 21, 22, 24, 25, 26, 27, 28, 29 |
+| Atli | Atli | 12, 13, 16, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31 |
 | Atríðr | Atridr | 4 |
 | Auða | Auda | 19, 23 |
 | Aurgelmir | Aurgelmir | 3 |
@@ -45,7 +45,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Bera | Bera | 29 |
 | Bergelmir | Bergelmir | 3 |
 | Bestla | Bestla | 2 |
-| Bikki | Bikki | 22, 28 |
+| Bikki | Bikki | 22, 28, 30 |
 | Billingr | Billing | 2 |
 | Bilröst | Bifrost | 4, 18 |
 | Bilskírnir | Bilskirnir | 4 |
@@ -82,11 +82,11 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Egill | Egil | 7, 10 |
 | Eikþyrnir | Eikthyrnir | 4 |
 | Einherjar | Einheriar | 3, 4, 12 |
-| Eitill | Eitil | 24, 28 |
+| Eitill | Eitil | 24, 28, 31 |
 | Eldhrímnir | Eldhrimnir | 4 |
 | Élivágar | Elivagar | 3, 7 |
 | Embla | Embla | 1 |
-| Erpr | Erp | 24, 28 |
+| Erpr | Erp | 24, 28, 30, 31 |
 | Eyjólfr | Eyjolfr | 12, 14 |
 | Eylimi | Eylimi | 13, 15, 16, 17 |
 | Eymóðr | Eymod | 25 |
@@ -138,7 +138,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Gjaflaug | Giaflaug | 21 |
 | Gjallarhorn | Giallarhorn | 1 |
 | Gjöll | Gjoll | 4 |
-| Gjúki | Giuki | 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 |
+| Gjúki | Giuki | 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 |
 | Gjúkungar | Giukungs | 22, 24 |
 | Glaðr | Gladr | 4 |
 | Glaðsheimr | Gladsheim | 4 |
@@ -155,6 +155,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Göndlir | Gondlir | 4 |
 | Göndul | Gondul | 1 |
 | Göpul | Gopul | 4 |
+| Goths | Goths | 4, 20, 23, 28, 30, 31 |
 | Grábakr | Grabakr | 4 |
 | Gráð | Grad | 4 |
 | Grafvitnir | Grafvitnir | 4 |
@@ -167,12 +168,12 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Grímr | Grimr | 4 |
 | Grípir | Gripir | 16 |
 | Guðmundr | Gudmund | 12, 14 |
-| Guðrún | Gudrun | 16, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 |
+| Guðrún | Gudrun | 16, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 |
 | Gullinkambi | Gullinkambi | 1 |
 | Gullrönd | Gullrond | 21 |
 | Gullveig | Gullveig | 1 |
 | Gungnir | Gungnir | 19 |
-| Gunnarr | Gunnar | 16, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29 |
+| Gunnarr | Gunnar | 16, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 |
 | Gunnlöð | Gunnlod | 2 |
 | Gunnr | Gunn | 1, 14 |
 | Gunnþorin | Gunnthorin | 4 |
@@ -184,6 +185,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Hákon | Hakon | 21, 25 |
 | Hálfdan | Halfdan | 14 |
 | Hálfr | Half | 25 |
+| Hamðir | Hamdir | 30, 31 |
 | Hámundr | Hamundr | 15 |
 | Hár | Har | 1, 4 |
 | Hárbarðr | Harbard | 4, 6 |
@@ -199,7 +201,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Heiðrún | Heidrun | 4 |
 | Heimdallr | Heimdall | 1, 4, 8, 9 |
 | Heimir | Heimir | 16 |
-| Hel | Hel | 1, 3, 4, 5, 6, 8, 11, 17, 18, 23, 29 |
+| Hel | Hel | 1, 3, 4, 5, 6, 8, 11, 17, 18, 23, 29, 30 |
 | Helgi | Helgi | 12, 13, 14, 15, 16 |
 | Herborg | Herborg | 21 |
 | Herfjötur | Herfjotur | 4 |
@@ -235,7 +237,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Hlökk | Hlokk | 4 |
 | Hlórriði | Hlorridi | 7, 8, 9 |
 | Hlymdalir | Hlymdale | 23 |
-| Hniflungar | Niflungs | 12 |
+| Hniflungar | Niflungs | 12, 30 |
 | Hniflungr | Hniflung | 29 |
 | Hnikarr | Hnikar | 4, 17 |
 | Hnikuðr | Hnikudr | 4 |
@@ -244,7 +246,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Hoddrofnir | Hoddrofnir | 19 |
 | Höðr | Hod | 1 |
 | Hœnir | Hoenir | 1, 17 |
-| Högni | Hogni | 12, 14, 16, 20, 22, 24, 25, 26, 27, 28, 29 |
+| Högni | Hogni | 12, 14, 16, 20, 22, 24, 25, 26, 27, 28, 29, 30, 31 |
 | Höll | Holl | 4 |
 | Hræsvelgr | Hraesvelg | 3 |
 | Hrauðungr | Hraudung | 4 |
@@ -259,6 +261,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Hringstöð | Hringstod | 12 |
 | Hróðmarr | Hrodmarr | 13 |
 | Hróðr | Hrodr | 7 |
+| Hróðrglöð | Hrodrglod | 31 |
 | Hróðrsvitnir | Hrodrsvitnir | 8 |
 | Hróðvitnir | Hrodvitnir | 4 |
 | Hrönn | Hronn | 4 |
@@ -285,8 +288,8 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Jarizkárr | Iariskar | 25 |
 | Jarizleifr | Iarisleif | 25 |
 | Járnviðr | Iarnvid | 1 |
-| Jónakr | Ionakr | 22 |
-| Jörmunrekkr | Iormunrek | 22 |
+| Jónakr | Ionakr | 22, 30, 31 |
+| Jörmunrekkr | Iormunrek | 22, 30, 31 |
 | Jöruvellir | Ioruvellir | 1 |
 | Jötunheimar | Giantland | 5, 9 |
 | Kára | Kara | 14 |
@@ -347,7 +350,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Niflhel | Niflhel | 3 |
 | Niflungar | Niflungs | 20, 28, 29 |
 | Njárar | Njars | 10 |
-| Njörðr | Niord | 3, 4, 5, 8, 9 |
+| Njörðr | Niord | 3, 4, 5, 8, 9, 30 |
 | Nóatún | Noatun | 4, 9 |
 | Nönn | Nonn | 4 |
 | Norðri | Nordri | 1 |
@@ -376,6 +379,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Rævill | Raevill | 17 |
 | Rán | Ran | 12, 13, 17 |
 | Randgríð | Randgrid | 4 |
+| Randvér | Randver | 30 |
 | Ratatoskr | Ratatosk | 4 |
 | Reginn | Regin | 1, 16, 17, 18 |
 | Riðill | Ridil | 18 |
@@ -406,7 +410,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Sigrún | Sigrun | 12, 14 |
 | Sigtýr | Sigtyr | 28 |
 | Sigurðarkviðu | Sigurdarkvidu | 20 |
-| Sigurðr | Sigurd | 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 29 |
+| Sigurðr | Sigurd | 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 29, 30, 31 |
 | Sigyn | Sigyn | 1, 8 |
 | Sindri | Sindri | 1 |
 | Sinfjötla | Sinfjotla | 15 |
@@ -436,6 +440,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Sólarr | Solar | 24, 29 |
 | Sólfjöll | Solfjoll | 12 |
 | Sólheimar | Solheimar | 12 |
+| Sörli | Sorli | 30, 31 |
 | Sparinsheiðr | Sparinsheidr | 12 |
 | Starkaðr | Starkadr | 14 |
 | Strönd | Strond | 4 |
@@ -445,7 +450,7 @@ The translation keeps the Old Norse names in their standard dictionary form. Thi
 | Sváfaland | Svafaland | 13 |
 | Sváfnir | Svafnir | 4, 13 |
 | Svalinn | Svalin | 4 |
-| Svanhildr | Svanhild | 22, 24 |
+| Svanhildr | Svanhild | 22, 24, 30, 31 |
 | Svárangr | Svarangr | 6 |
 | Svásuðr | Svasud | 3 |
 | Sváva | Svava | 13, 14 |
