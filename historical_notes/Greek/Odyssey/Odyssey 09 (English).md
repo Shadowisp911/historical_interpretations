@@ -365,7 +365,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `354` as he drank the sweet drink, and asked me for it a second time: ^l354
 `355` ‘Give me more, kindly, and tell me your name ^l355
 `356` straight away, so that I may give you a gift of friendship that will please you. ^l356
-`357` For the grain-giving land of the Cyclops bears ^l357
+`357` For the grain-giving land of the Cyclopes bears ^l357
 `358` wine from great clusters too, and the rain of Zeus makes it grow for them; ^l358
 `359` but this is a drop of ambrosia and nectar.’ ^l359
 `360` So he spoke; and I gave him the sparkling wine again. ^l360

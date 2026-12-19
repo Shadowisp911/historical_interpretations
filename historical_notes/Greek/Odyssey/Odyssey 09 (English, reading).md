@@ -377,7 +377,7 @@ So I spoke, and he took it and drank it off; and he was hugely delighted
 as he drank the sweet drink, and asked me for it a second time:  
 ‘Give me more, kindly, and tell me your name  
 straight away, so that I may give you a gift of friendship that will please you.  
-For the grain-giving land of the Cyclops bears  
+For the grain-giving land of the Cyclopes bears  
 wine from great clusters too, and the rain of Zeus makes it grow for them;  
 but this is a drop of ambrosia and nectar.’  
 So he spoke; and I gave him the sparkling wine again.  
