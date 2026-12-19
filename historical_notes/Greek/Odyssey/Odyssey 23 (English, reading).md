@@ -41,7 +41,7 @@ Odysseus has come and is home, as I tell you,
 that stranger whom everyone dishonoured in the halls.  
 
 Telemachus knew long ago that he was in the house,  
-but in his good sense he hid his father's plans,  
+but in his good sense he hid his father’s plans,  
 so that he might punish the violence of the arrogant men.”  
 
 So she spoke, and Penelope was glad, and sprang from the bed  
@@ -244,7 +244,7 @@ inlaying it with gold and silver and ivory;
 and I stretched across it a thong of oxhide, bright with purple.  
 So I tell you this sign; but I do not know,  
 woman, whether my bed is still firm in its place, or whether  
-some man has already moved it elsewhere, cutting under the olive's stump.”  
+some man has already moved it elsewhere, cutting under the olive’s stump.”  
 
 So he spoke, and her knees and her dear heart went slack where she sat,  
 as she recognized the sure signs that Odysseus had told her;  

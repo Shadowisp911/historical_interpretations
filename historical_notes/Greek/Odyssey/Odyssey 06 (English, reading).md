@@ -25,7 +25,7 @@ was sleeping, like the immortals in build and in looks,
 Nausicaa, the daughter of great-hearted Alcinous;  
 and beside her two handmaids, with beauty from the Graces,  
 slept on either side of the doorposts; and the shining doors were shut.  
-Like a breath of wind she sped to the girl's bed,  
+Like a breath of wind she sped to the girl’s bed,  
 and stood above her head, and spoke to her,  
 taking the likeness of the daughter of Dymas, famous for his ships,  
 who was the same age as she was, and dear to her heart.  
@@ -66,7 +66,7 @@ she met at the door as he was going out to join the famous kings
 at the council, where the proud Phaeacians had called him.  
 She stood close to her dear father and said:  
 
-“Dear papa, won't you have them harness the wagon for me,  
+“Dear papa, won’t you have them harness the wagon for me,  
 the high one with good wheels, so that I can take our fine clothes  
 to the river to wash them, for they are lying dirty?  
 And it is right for you too, when you are among the leading men  
@@ -324,10 +324,10 @@ So, stranger, listen to me quickly, so that you may soon
 get an escort and a homecoming from my father.  
 You will find a splendid grove of Athena near the road,  
 of poplars; and a spring flows in it, and there is a meadow around it.  
-There is my father's estate and his flourishing orchard,  
-as far from the city as a man's shout carries.  
+There is my father’s estate and his flourishing orchard,  
+as far from the city as a man’s shout carries.  
 Sit down there and wait for a while, until we  
-have gone into the city and reached my father's house.  
+have gone into the city and reached my father’s house.  
 But when you think we have reached the house,  
 then go into the city of the Phaeacians and ask  
 for the house of my father, great-hearted Alcinous.  
@@ -339,9 +339,9 @@ go very quickly through the hall until you come
 to my mother; she sits at the hearth in the light of the fire,  
 spinning yarn dyed with sea purple, a wonder to see,  
 leaning against a pillar; and her maids sit behind her.  
-And there my father's chair leans against the same pillar,  
+And there my father’s chair leans against the same pillar,  
 and he sits in it drinking his wine like an immortal.  
-Go past him, and throw your arms around my mother's knees,  
+Go past him, and throw your arms around my mother’s knees,  
 so that you may see the day of your return  
 with joy and quickly, even if you come from very far away.  
 If she is kindly disposed to you in her heart,  
@@ -364,5 +364,5 @@ Grant that I come among the Phaeacians as a friend and an object of pity.”
 
 So he spoke in prayer, and Pallas Athena heard him.  
 But she did not yet appear to him face to face; for she respected  
-her father's brother; and he raged furiously  
+her father’s brother; and he raged furiously  
 against godlike Odysseus until he reached his own land.  

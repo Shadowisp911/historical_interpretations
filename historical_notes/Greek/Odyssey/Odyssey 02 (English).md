@@ -22,7 +22,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `11` not alone: his swift-footed dogs went along with him. ^l11
 `12` And Athena poured a wondrous grace over him, ^l12
 `13` so that all the people gazed at him as he came. ^l13
-`14` He sat down in his father's seat, and the elders made way. ^l14
+`14` He sat down in his father’s seat, and the elders made way. ^l14
 `15` Then among them the hero Aegyptius began to speak, ^l15
 `16` a man bent with age, who knew countless things. ^l16
 `17` For his own dear son had gone with godlike Odysseus ^l17
@@ -30,7 +30,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `19` Antiphus the spearman. But the savage Cyclops had killed him ^l19
 `20` in his hollow cave and made him the last of his meals. ^l20
 `21` He had three other sons: one, Eurynomus, kept company ^l21
-`22` with the suitors, and two always tended their father's farm. ^l22
+`22` with the suitors, and two always tended their father’s farm. ^l22
 `23` But even so he could not forget the lost one, mourning and grieving. ^l23
 `24` Shedding tears for him, he spoke out to them: ^l24
 `25` “Listen now to me, men of Ithaca, to what I say. ^l25
@@ -129,7 +129,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `118` and cunning, such as we have never heard of even in the women of old, ^l118
 `119` the Achaean women with lovely hair who lived long ago, ^l119
 `120` Tyro and Alcmene and Mycene with her fine crown, ^l120
-`121` none of whom had a mind like Penelope's, ^l121
+`121` none of whom had a mind like Penelope’s, ^l121
 `122` yet this one thing she has not devised rightly. ^l122
 `123` For they will go on eating up your livelihood and your possessions ^l123
 `124` as long as she keeps to this purpose, which the gods ^l124
@@ -150,7 +150,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `139` go out of my halls, and prepare other feasts, ^l139
 `140` eating your own goods, taking turns from house to house. ^l140
 `141` But if it seems to you better and more fitting ^l141
-`142` for one man's livelihood to be ruined without payment, ^l142
+`142` for one man’s livelihood to be ruined without payment, ^l142
 `143` then waste it. But I will call on the gods who live forever, ^l143
 `144` in the hope that Zeus may grant that deeds be paid back in return. ^l144
 `145` Then you would die inside this house, with no payment for you.” ^l145
@@ -161,7 +161,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `150` But when they came above the middle of the noisy assembly, ^l150
 `151` there they wheeled about and shook their thick feathers, ^l151
 `152` and swooped over the heads of all, and their look foretold death. ^l152
-`153` They tore at each other's cheeks and necks with their talons ^l153
+`153` They tore at each other’s cheeks and necks with their talons ^l153
 `154` and darted away to the right, over the houses and the city. ^l154
 `155` The people were amazed at the birds when they saw them with their eyes, ^l155
 `156` and they wondered in their hearts what was going to come about. ^l156
@@ -203,7 +203,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `192` and on you, old man, we will lay a penalty that will grieve ^l192
 `193` your heart to pay, and your pain will be hard to bear. ^l193
 `194` And I myself will give this advice to Telemachus before them all: ^l194
-`195` let him tell his mother to go back to her father's house. ^l195
+`195` let him tell his mother to go back to her father’s house. ^l195
 `196` There they will arrange the marriage and prepare the wedding gifts, ^l196
 `197` very many, as many as should go with a dear daughter. ^l197
 `198` For I do not think the sons of the Achaeans will stop ^l198
@@ -262,7 +262,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `251` if he fought against more men than he. What you said was not right. ^l251
 `252` But come, you people, scatter, each man to his work. ^l252
 `253` Mentor and Halitherses will speed this man on his journey, ^l253
-`254` for they were his father's companions from the beginning. ^l254
+`254` for they were his father’s companions from the beginning. ^l254
 `255` But I think he will sit here a long time, and hear ^l255
 `256` his news in Ithaca, and never make this journey.” ^l256
 `257` So he spoke, and quickly broke up the assembly. ^l257
@@ -279,10 +279,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `268` in the likeness of Mentor, both in body and in voice, ^l268
 `269` and she spoke to him and said these winged words: ^l269
 `270` “Telemachus, you will not be a coward or a fool from now on, ^l270
-`271` if your father's fine courage has been instilled in you, ^l271
+`271` if your father’s fine courage has been instilled in you, ^l271
 `272` such a man as he was for getting deeds and words done. ^l272
 `273` Then this journey of yours will not be in vain or come to nothing. ^l273
-`274` But if you were not his son and Penelope's, ^l274
+`274` But if you were not his son and Penelope’s, ^l274
 `275` then I would have no hope that you would achieve what you long for. ^l275
 `276` For few sons are like their fathers: ^l276
 `277` most are worse, and few are better than their fathers. ^l277
@@ -294,7 +294,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `283` and they know nothing of the death and black doom ^l283
 `284` that is already close to them, that they will all perish in one day. ^l284
 `285` The journey you long for will not be far off for you, ^l285
-`286` since I am such a companion to you, your father's friend, ^l286
+`286` since I am such a companion to you, your father’s friend, ^l286
 `287` that I will fit out a swift ship for you and go with you myself. ^l287
 `288` Now you go to the house and join the suitors, ^l288
 `289` and get provisions ready and pack them all in vessels, ^l289
@@ -345,7 +345,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `334` Then he would make even more work for us, ^l334
 `335` for we would have to divide up all his possessions, and give the house ^l335
 `336` to his mother to keep, and to whoever married her.” ^l336
-`337` So they spoke. But he went down into his father's high-roofed storeroom, ^l337
+`337` So they spoke. But he went down into his father’s high-roofed storeroom, ^l337
 `338` a wide room, where gold and bronze lay piled, ^l338
 `339` and clothing in chests, and plenty of fragrant oil. ^l339
 `340` In it stood jars of old wine, sweet to drink, ^l340
@@ -368,7 +368,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 02 (Gr
 `357` for I will pick it up in the evening, when ^l357
 `358` my mother has gone up to her room and is thinking of sleep. ^l358
 `359` For I am going to Sparta and to sandy Pylos, ^l359
-`360` to ask about my dear father's homecoming, in case I hear something.” ^l360
+`360` to ask about my dear father’s homecoming, in case I hear something.” ^l360
 `361` So he spoke, and his dear nurse Eurycleia cried out, ^l361
 `362` and lamenting she spoke to him these winged words: ^l362
 `363` “Why, dear child, has this idea come into your mind? ^l363

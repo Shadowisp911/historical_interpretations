@@ -81,9 +81,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `70` how can I welcome this stranger into my house? ^l70
 `71` I am young myself, and do not yet trust my hands ^l71
 `72` to defend me against a man who attacks first; ^l72
-`73` and my mother's heart is divided in her breast, ^l73
+`73` and my mother’s heart is divided in her breast, ^l73
 `74` whether to stay here with me and look after the house, ^l74
-`75` respecting her husband's bed and the voice of the people, ^l75
+`75` respecting her husband’s bed and the voice of the people, ^l75
 `76` or to go off now with whoever is the best of the Achaeans ^l76
 `77` who courts her in the halls and offers the most gifts. ^l77
 `78` But as for this stranger, since he has come to your house, ^l78
@@ -157,7 +157,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `146` Then thoughtful Telemachus answered him: ^l146
 `147` “It is sadder, but still we will leave him, grieved as we are; ^l147
 `148` for if mortals could have everything for the choosing, ^l148
-`149` we would choose first the day of my father's homecoming. ^l149
+`149` we would choose first the day of my father’s homecoming. ^l149
 `150` No, give your message and come back, and do not wander through the fields ^l150
 `151` after him; but tell my mother ^l151
 `152` to send the housekeeper, her maid, as quickly as she can, ^l152
@@ -312,7 +312,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `301` let no one hear that Odysseus is home, ^l301
 `302` let Laertes not know it, nor the swineherd, ^l302
 `303` nor anyone of the household, nor Penelope herself, ^l303
-`304` but let you and me alone find out the women's attitude; ^l304
+`304` but let you and me alone find out the women’s attitude; ^l304
 `305` and we might also test some of the serving men, ^l305
 `306` to see who honors us and fears us in his heart, ^l306
 `307` and who cares nothing and slights you, such a man as you are.” ^l307
@@ -396,7 +396,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `385` dividing them fairly among us, and the house ^l385
 `386` we can give to his mother to keep, and to whoever marries her. ^l386
 `387` But if this plan does not please you, and you would rather ^l387
-`388` he lived and kept all his father's goods, ^l388
+`388` he lived and kept all his father’s goods, ^l388
 `389` then let us not gather here any longer and devour ^l389
 `390` his abundant, heart-pleasing wealth, but let each man from his own hall ^l390
 `391` court her and seek her with bride-gifts; and then she ^l391
@@ -485,8 +485,8 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 16 (Gr
 `474` and it was loaded with shields and two-edged spears; ^l474
 `475` and I thought it was them, but I do not know.” ^l475
 `476` So he spoke, and the strong and holy Telemachus smiled, ^l476
-`477` glancing at his father, but he kept out of the swineherd's sight. ^l477
+`477` glancing at his father, but he kept out of the swineherd’s sight. ^l477
 `478` When they had finished the work and prepared the meal, ^l478
-`479` they feasted, and no one's heart lacked a fair share of the feast. ^l479
+`479` they feasted, and no one’s heart lacked a fair share of the feast. ^l479
 `480` But when they had put away the desire for drink and food, ^l480
 `481` they thought of rest and took the gift of sleep. ^l481

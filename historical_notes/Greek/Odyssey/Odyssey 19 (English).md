@@ -10,7 +10,7 @@ translator: "Claude, for this project"
 A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Greek)]], line for line, so that line 1 here is line 1 there. It keeps Homer's repeated epithets ("grey-eyed Athena", "thoughtful Telemachus") because they are part of how the poem was made. There are no notes.
 
 `1` But bright Odysseus stayed behind in the hall, ^l1
-`2` planning death for the suitors with Athena's help; ^l2
+`2` planning death for the suitors with Athena’s help; ^l2
 `3` and at once he spoke winged words to Telemachus: ^l3
 `4` “Telemachus, we must put the weapons of war away inside, ^l4
 `5` every one of them; and when the suitors miss them and ask you about them, ^l5
@@ -25,7 +25,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `14` So he spoke, and Telemachus obeyed his dear father, ^l14
 `15` and he called out the nurse Eurycleia and said to her: ^l15
 `16` “Nurse, come, keep the women in their rooms for me, ^l16
-`17` while I put away in the storeroom my father's beautiful weapons, ^l17
+`17` while I put away in the storeroom my father’s beautiful weapons, ^l17
 `18` which the smoke is spoiling here in the house, with no one to care for them, ^l18
 `19` since my father went away; I was still a child. ^l19
 `20` Now I want to put them away, where the breath of the fire will not reach them.” ^l20
@@ -60,7 +60,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `49` where he used to sleep, whenever sweet sleep came over him; ^l49
 `50` there he lay down this time too, and waited for bright Dawn. ^l50
 `51` But bright Odysseus stayed behind in the hall, ^l51
-`52` planning death for the suitors with Athena's help. ^l52
+`52` planning death for the suitors with Athena’s help. ^l52
 `53` Then wise Penelope came out of her chamber, ^l53
 `54` like Artemis or golden Aphrodite. ^l54
 `55` They set a chair for her by the fire, where she used to sit, ^l55
@@ -127,7 +127,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `116` but do not ask about my family and my native land, ^l116
 `117` or you will fill my heart even more with pain ^l117
 `118` as I remember; I am a man of many sorrows; and it is not right for me ^l118
-`119` to sit weeping and wailing in another's house, ^l119
+`119` to sit weeping and wailing in another’s house, ^l119
 `120` since it is worse to grieve without end, always; ^l120
 `121` or one of your maids, or you yourself, may be offended with me, ^l121
 `122` and say that I am swimming in tears because my mind is heavy with wine.” ^l122
@@ -278,13 +278,13 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `267` even if he is a different man from Odysseus, who they say is like the gods. ^l267
 `268` But stop your weeping and listen to what I say; ^l268
 `269` for I will tell you truly and keep nothing back, ^l269
-`270` how I have heard of Odysseus' return, ^l270
+`270` how I have heard of Odysseus’ return, ^l270
 `271` close by, in the rich land of the Thesprotians, ^l271
 `272` alive; and he is bringing many fine treasures home, ^l272
 `273` which he begged for among the people. But his trusty companions ^l273
 `274` and his hollow ship he lost on the wine-dark sea, ^l274
 `275` coming from the island of Thrinacia; for Zeus and Helios ^l275
-`276` were angry with him; for his companions had killed the Sun's cattle. ^l276
+`276` were angry with him; for his companions had killed the Sun’s cattle. ^l276
 `277` They all perished in the surging sea; ^l277
 `278` but the wave threw him, on the keel of his ship, onto the shore, ^l278
 `279` onto the land of the Phaeacians, who are close kin to the gods, ^l279
@@ -303,7 +303,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `292` happened to be going to Dulichium, rich in wheat. ^l292
 `293` And he showed me all the wealth that Odysseus had gathered; ^l293
 `294` it would feed another man and his descendants to the tenth generation, ^l294
-`295` so many treasures lay stored for him in the king's halls. ^l295
+`295` so many treasures lay stored for him in the king’s halls. ^l295
 `296` He said Odysseus had gone to Dodona, to hear the will of Zeus ^l296
 `297` from the high-leafed oak of the god, ^l297
 `298` how he should return to his dear native land ^l298
@@ -379,12 +379,12 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `368` a sleek old age and raise your glorious son; ^l368
 `369` but now from you alone he has taken away the day of homecoming altogether. ^l369
 `370` So perhaps the women mocked him too, ^l370
-`371` in the house of strangers far away, when he came to someone's famous house, ^l371
+`371` in the house of strangers far away, when he came to someone’s famous house, ^l371
 `372` as these bitches here all mock you, ^l372
 `373` and it is to avoid their insults and their many shameful words ^l373
 `374` that you will not let them wash you; but me, not unwilling, she has told to do it, ^l374
 `375` the daughter of Icarius, wise Penelope. ^l375
-`376` So I will wash your feet, both for Penelope's own sake ^l376
+`376` So I will wash your feet, both for Penelope’s own sake ^l376
 `377` and for yours, since the heart within me is stirred ^l377
 `378` with sorrows. But come now, mark the word I shall speak: ^l378
 `379` many much-suffering strangers have come here, ^l379
@@ -403,28 +403,28 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `392` She came near and began to wash her master; and at once she knew ^l392
 `393` the scar, which a boar had once dealt him with its white tusk ^l393
 `394` when he went to Parnassus to Autolycus and his sons, ^l394
-`395` his mother's noble father, who excelled all men ^l395
+`395` his mother’s noble father, who excelled all men ^l395
 `396` in thievery and in oaths. A god himself had given him this, ^l396
 `397` Hermes; for he used to burn pleasing thigh-bones to him ^l397
 `398` of lambs and kids, and the god went with him gladly. ^l398
 `399` Autolycus, coming to the rich land of Ithaca, ^l399
-`400` had found his daughter's child newly born; ^l400
+`400` had found his daughter’s child newly born; ^l400
 `401` Eurycleia set the child on his knees ^l401
 `402` as he was finishing his supper, and spoke a word and called him by name: ^l402
 `403` “Autolycus, find now yourself a name to give ^l403
-`404` to your child's dear child; he is much prayed for.” ^l404
+`404` to your child’s dear child; he is much prayed for.” ^l404
 `405` Then Autolycus answered her and said: ^l405
 `406` “My son-in-law and daughter, give him the name I tell you. ^l406
 `407` Since I have come here angry with many, ^l407
 `408` men and women over the much-nourishing earth, ^l408
 `409` let his name be Odysseus, Man of Wrath. And I, ^l409
-`410` when he has grown to manhood and comes to the great house of his mother's family ^l410
+`410` when he has grown to manhood and comes to the great house of his mother’s family ^l410
 `411` at Parnassus, where my possessions are, ^l411
 `412` will give him some of them and send him away rejoicing.” ^l412
 `413` For these Odysseus had come, so that he might give him splendid gifts. ^l413
 `414` Autolycus and the sons of Autolycus ^l414
 `415` welcomed him with their hands and with gentle words; ^l415
-`416` and his mother's mother Amphithea embraced Odysseus ^l416
+`416` and his mother’s mother Amphithea embraced Odysseus ^l416
 `417` and kissed his head and both his beautiful eyes. ^l417
 `418` Autolycus called to his glorious sons ^l418
 `419` to make ready a meal; and they heard his urging, ^l419
@@ -459,14 +459,14 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `448` rushed on, holding up his long spear in his stout hand, ^l448
 `449` eager to strike; but the boar was quicker and struck him ^l449
 `450` above the knee, and tore much flesh with his tusk, ^l450
-`451` charging sideways, but did not reach the man's bone. ^l451
+`451` charging sideways, but did not reach the man’s bone. ^l451
 `452` Odysseus struck him and hit him on the right shoulder, ^l452
 `453` and the point of the shining spear went right through; ^l453
 `454` and he fell in the dust with a cry, and his spirit flew away. ^l454
 `455` The dear sons of Autolycus busied themselves with it, ^l455
 `456` and the wound of blameless, godlike Odysseus ^l456
 `457` they bound up skilfully, and with a charm they stopped ^l457
-`458` the dark blood, and quickly came to their dear father's house. ^l458
+`458` the dark blood, and quickly came to their dear father’s house. ^l458
 `459` Autolycus and the sons of Autolycus ^l459
 `460` healed him well and gave him splendid gifts, ^l460
 `461` and quickly sent him home rejoicing to his dear native land, ^l461
@@ -535,11 +535,11 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `524` so my heart too is stirred, divided this way and that, ^l524
 `525` whether I should stay beside my son and keep all things safe, ^l525
 `526` my possessions, my servants, and the great high-roofed house, ^l526
-`527` respecting my husband's bed and the voice of the people, ^l527
+`527` respecting my husband’s bed and the voice of the people, ^l527
 `528` or now go with whoever is the best of the Achaeans ^l528
 `529` who woos me in the halls, offering countless bride-gifts. ^l529
 `530` My son, while he was still a child and thoughtless, ^l530
-`531` would not let me marry and leave my husband's house; ^l531
+`531` would not let me marry and leave my husband’s house; ^l531
 `532` but now that he is grown and has reached the measure of youth, ^l532
 `533` he even prays that I go back from the hall, ^l533
 `534` vexed for his property, which the Achaeans eat up. ^l534
@@ -582,7 +582,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 19 (Gr
 `571` this coming dawn will be an evil-named one, which will cut me off ^l571
 `572` from the house of Odysseus. For now I will set a contest, ^l572
 `573` the axes, which he used to set up in his halls ^l573
-`574` in a row, like the props of a ship's keel, twelve in all; ^l574
+`574` in a row, like the props of a ship’s keel, twelve in all; ^l574
 `575` and he would stand far off and shoot an arrow through them. ^l575
 `576` And now I will set this contest for the suitors: ^l576
 `577` whoever most easily strings the bow in his hands ^l577

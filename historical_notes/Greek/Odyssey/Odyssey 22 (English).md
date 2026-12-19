@@ -26,7 +26,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 22 (Gr
 `15` But Odysseus aimed at him and struck him with an arrow in the throat, ^l15
 `16` and the point went straight through his soft neck. ^l16
 `17` He sank to one side, and the cup fell from his hand ^l17
-`18` as he was struck, and at once a thick jet of man's blood ^l18
+`18` as he was struck, and at once a thick jet of man’s blood ^l18
 `19` came up through his nostrils; and quickly he pushed the table ^l19
 `20` away from him with a kick of his foot, and spilled the food on the ground; ^l20
 `21` the bread and roast meat were fouled. And the suitors raised an uproar ^l21
@@ -69,7 +69,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 22 (Gr
 `58` and we will pay you back in bronze and gold, until your heart ^l58
 `59` is warmed; but before that no one can blame you for being angry.” ^l59
 `60` Glaring at him from under his brows, resourceful Odysseus said: ^l60
-`61` “Eurymachus, not even if you gave me all your fathers' wealth, ^l61
+`61` “Eurymachus, not even if you gave me all your fathers’ wealth, ^l61
 `62` all that you have now, and added more from elsewhere, ^l62
 `63` not even so would I hold back my hands from slaughter ^l63
 `64` until the suitors had paid for all their insolence. ^l64
@@ -287,7 +287,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 22 (Gr
 `276` and the ash spear of another, heavy with bronze, fell on the wall. ^l276
 `277` But Amphimedon struck Telemachus on the hand at the wrist, ^l277
 `278` a grazing blow, and the bronze tore the surface of the skin. ^l278
-`279` And Ctesippus with his long spear grazed Eumaeus' shoulder ^l279
+`279` And Ctesippus with his long spear grazed Eumaeus’ shoulder ^l279
 `280` above his shield; and the spear flew over and fell to the ground. ^l280
 `281` And again those around wise and crafty Odysseus ^l281
 `282` threw their sharp spears into the throng of the suitors. ^l282

@@ -98,7 +98,7 @@ by those who live now and those who will be hereafter.
 And your mother asked the gods for very beautiful prizes  
 and set them in the middle of the field for the best of the Achaeans.  
 You have been present before at the funerals of many heroes,  
-when, at a king's death,  
+when, at a king’s death,  
 the young men gird themselves and make ready for the games;  
 but you would have marvelled most in your heart to see those,  
 such beautiful prizes as the goddess set out in your honour,  
@@ -202,7 +202,7 @@ they killed men on every side, and an ugly groaning rose
 as heads were struck, and the whole floor ran with blood.  
 So we perished, Agamemnon, and even now  
 our bodies lie uncared for in the halls of Odysseus;  
-for the families in each man's home do not yet know,  
+for the families in each man’s home do not yet know,  
 who would wash the black blood from our wounds  
 and lay us out and mourn us; for that is the honour due to the dead.”  
 
@@ -323,7 +323,7 @@ And tell me this truly, so that I may know it well:
 Who are you among men, and where from? Where is your city, and your parents?  
 Where is the swift ship moored that brought you here,  
 and your godlike companions? Or did you come as a passenger  
-on someone else's ship, and they put you ashore and went on?”  
+on someone else’s ship, and they put you ashore and went on?”  
 
 Then resourceful Odysseus answered him and said:  
 
@@ -343,7 +343,7 @@ that we would meet as host and guest, and give each other splendid gifts.”
 So he spoke, and a black cloud of grief covered the old man;  
 with both hands he took up the sooty dust  
 and poured it over his grey head, groaning deeply.  
-And Odysseus' heart was stirred, and up through his nostrils  
+And Odysseus’ heart was stirred, and up through his nostrils  
 a sharp pang shot as he looked at his dear father.  
 He leapt at him, threw his arms around him and kissed him, and said:  
 
@@ -364,7 +364,7 @@ Then resourceful Odysseus answered him and said:
 “First see with your eyes this scar,  
 which a boar gave me with its white tusk on Parnassus  
 when I went there; you and my lady mother sent me  
-to Autolycus, my mother's dear father, so that I might get  
+to Autolycus, my mother’s dear father, so that I might get  
 the gifts he promised and agreed to give me when he came here.  
 And come, let me tell you the trees in the well-kept orchard  
 which you once gave me, when I asked you about each one,  
@@ -376,7 +376,7 @@ rows of vines, just as you named them, each one ripening
 at a different time; and there are clusters of all kinds on them,  
 whenever the seasons of Zeus weigh them down from above.”  
 
-So he spoke, and the old man's knees and dear heart gave way  
+So he spoke, and the old man’s knees and dear heart gave way  
 as he recognized the sure signs that Odysseus had shown him;  
 he threw his arms around his dear son, and he, fainting,  
 was caught and held close by much-enduring bright Odysseus.  
@@ -427,7 +427,7 @@ So they spoke to one another of such things.
 And when the others had finished their work and prepared the meal,  
 they sat down in order on the chairs and seats.  
 They were just putting their hands to the meal, when near them  
-came old Dolius, and with him the old man's sons,  
+came old Dolius, and with him the old man’s sons,  
 tired from their work, for their mother had gone out and called them,  
 the old Sicilian woman, who raised them and looked after  
 the old man with care, now that old age had taken hold of him.  
@@ -440,7 +440,7 @@ for we have been waiting long in the hall, eager
 to put our hands to the food, always expecting you.”  
 
 So he spoke, and Dolius went straight to him with both arms  
-outstretched, and took Odysseus' hand and kissed it at the wrist,  
+outstretched, and took Odysseus’ hand and kissed it at the wrist,  
 and he spoke to him with winged words:  
 
 “Dear master, since you have come back to us, who longed for you greatly  

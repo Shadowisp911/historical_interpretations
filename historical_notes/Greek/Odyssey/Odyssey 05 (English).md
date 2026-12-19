@@ -14,7 +14,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `3` and the gods sat down in assembly, and among them ^l3
 `4` Zeus who thunders on high, whose power is greatest. ^l4
 `5` And Athena told them of the many sorrows of Odysseus, ^l5
-`6` calling them to mind; for it troubled her that he was in the nymph's house: ^l6
+`6` calling them to mind; for it troubled her that he was in the nymph’s house: ^l6
 `7` “Father Zeus, and you other blessed gods who live for ever, ^l7
 `8` let no one any longer be kind and gentle and mild with all his heart, ^l8
 `9` no sceptred king, nor have justice in his mind, ^l9
@@ -408,7 +408,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `397` and then, to their joy, the gods free him from his trouble, ^l397
 `398` so welcome did the land and the woods seem to Odysseus, ^l398
 `399` and he swam on, eager to set his feet on the land. ^l399
-`400` But when he was as far off as a man's shout carries, ^l400
+`400` But when he was as far off as a man’s shout carries, ^l400
 `401` he heard the thunder of the sea against the reefs; ^l401
 `402` for the great wave roared against the dry land, ^l402
 `403` belching terribly, and everything was wrapped in the foam of the sea; ^l403
@@ -461,7 +461,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 05 (Gr
 `450` Have pity, lord; I declare myself your suppliant.” ^l450
 `451` So he spoke, and at once the river stopped his current, and held back the wave, ^l451
 `452` and made a calm before him, and brought him safe ^l452
-`453` to the river's mouth. And he let both his knees bend, ^l453
+`453` to the river’s mouth. And he let both his knees bend, ^l453
 `454` and his strong arms; for his heart was broken by the sea. ^l454
 `455` All his flesh was swollen, and the sea water gushed in streams ^l455
 `456` up through his mouth and nostrils; and he lay breathless and speechless, ^l456

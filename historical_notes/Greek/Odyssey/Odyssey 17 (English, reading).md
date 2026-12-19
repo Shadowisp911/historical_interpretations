@@ -85,7 +85,7 @@ The proud suitors gathered around him,
 speaking fine words, but plotting evil deep in their hearts.  
 But he avoided the great crowd of them,  
 and where Mentor sat, and Antiphus and Halitherses,  
-who had been his father's companions from the beginning,  
+who had been his father’s companions from the beginning,  
 there he went and sat down; and they questioned him about everything.  
 Then Peiraeus, famed for his spear, came up close to them,  
 leading the stranger through the city to the place of assembly; and Telemachus  
@@ -99,7 +99,7 @@ Then thoughtful Telemachus answered him in turn:
 
 “Peiraeus, we do not know how these things will turn out.  
 If the proud suitors kill me in secret  
-in the halls and divide all my father's goods among them,  
+in the halls and divide all my father’s goods among them,  
 I would rather you kept them and enjoyed them yourself than any of these men;  
 but if I sow death and doom for them,  
 then bring them to me at my house, gladly to a glad man.”  
@@ -127,7 +127,7 @@ and lie down on my bed, which has become a bed of sorrow to me,
 always wet with my tears, since the day Odysseus  
 went off with the sons of Atreus to Ilium; and you could not bring yourself,  
 before the proud suitors came into this house,  
-to tell me plainly about your father's return, if you heard anything.”  
+to tell me plainly about your father’s return, if you heard anything.”  
 
 Then thoughtful Telemachus answered her in turn:  
 
@@ -205,7 +205,7 @@ they liked best, and he used to join them at the feast:
 
 “Young men, now that you have all delighted your hearts with games,  
 come to the house, so that we may make ready a meal;  
-for it is no bad thing to take one's dinner in good season.”  
+for it is no bad thing to take one’s dinner in good season.”  
 
 So he spoke, and they rose and went, and obeyed his word.  
 And when they came to the well-built house,  
@@ -268,7 +268,7 @@ to go to work, but would rather go cringing through the land
 begging, to feed his insatiable belly.  
 But I tell you this, and it will be fulfilled:  
 if he comes to the house of godlike Odysseus,  
-many footstools hurled at his head from men's hands  
+many footstools hurled at his head from men’s hands  
 will be broken on his ribs, as he is pelted all through the house.”  
 
 So he spoke, and as he passed by, in his folly he kicked him  
@@ -297,7 +297,7 @@ today in the halls, or that he might be killed by the suitors,
 as surely as the day of return is lost for Odysseus far away.”  
 
 So saying, he left them there, walking slowly,  
-and he went on, and very quickly reached his master's house.  
+and he went on, and very quickly reached his master’s house.  
 At once he went inside and sat down among the suitors,  
 opposite Eurymachus; for he liked him best.  
 Those who were serving set a portion of meat beside him,  
@@ -358,7 +358,7 @@ easily hiding it from Eumaeus, and at once he asked him:
 “Eumaeus, it is surely a wonder that this dog lies here in the dung.  
 He is fine in build, but I do not know clearly  
 whether he was also swift in running, to go with these looks,  
-or just such as men's table dogs  
+or just such as men’s table dogs  
 are, which masters keep for show.”  
 
 Then you answered him, swineherd Eumaeus:  
@@ -373,7 +373,7 @@ But now he is in a bad way, and his master has perished
 far from his native land, and the careless women do not look after him.  
 And servants, when their masters are no longer in control,  
 no longer want to do their proper work;  
-for far-seeing Zeus takes away half a man's worth  
+for far-seeing Zeus takes away half a man’s worth  
 on the day that slavery comes upon him.”  
 
 So saying, he went into the well-built house,  
@@ -387,7 +387,7 @@ the swineherd coming through the house, and at once
 he nodded and called him to his side; and he looked around and took a stool  
 that lay there, where the carver used to sit when he carved  
 plenty of meat for the suitors as they feasted in the house;  
-he carried it and set it down at Telemachus' table,  
+he carried it and set it down at Telemachus’ table,  
 opposite him, and sat down on it himself; and the herald  
 took a portion and set it before him, and lifted bread from the basket.  
 
@@ -444,7 +444,7 @@ So he spoke, and Antinous rebuked the swineherd with these words:
 to the city? Do we not have enough vagabonds already,  
 tiresome beggars, lickers of dishes at feasts?  
 Do you think it a small thing that they gather here and eat up  
-your master's livelihood, that you have invited this one too?”  
+your master’s livelihood, that you have invited this one too?”  
 
 Then you answered him, swineherd Eumaeus:  
 
@@ -488,7 +488,7 @@ So he spoke, and he seized the footstool that lay under the table
 and showed it, the one on which he rested his shining feet as he feasted.  
 But all the others gave, and they filled his pouch  
 with bread and meat; and soon Odysseus was about  
-to go back to the threshold and enjoy the Achaeans' gifts for free;  
+to go back to the threshold and enjoy the Achaeans’ gifts for free;  
 but he stopped beside Antinous and spoke to him:  
 
 “Give, friend; you do not seem to me the worst of the Achaeans,  
@@ -536,7 +536,7 @@ Then resourceful Odysseus drew back and said to him:
 
 “Oh! So you do not have the sense to match your looks.  
 You would not give even a grain of salt from your own house to one who came to you,  
-you who now, sitting at another man's table, could not bring yourself  
+you who now, sitting at another man’s table, could not bring yourself  
 to take some bread and give it to me; and there is plenty here.”  
 
 So he spoke, and Antinous grew even angrier in his heart,  
@@ -554,7 +554,7 @@ well filled, and he spoke among the suitors:
 
 “Listen to me, suitors of the glorious queen,  
 so that I may say what the heart in my breast commands me.  
-There is no pain in a man's mind and no grief,  
+There is no pain in a man’s mind and no grief,  
 when a man is struck while fighting for his own possessions,  
 whether for his cattle or his white sheep;  
 but Antinous struck me for the sake of my wretched belly,  
@@ -679,7 +679,7 @@ though I had done nothing wrong, and caused me pain,
 neither Telemachus nor anyone else protected me from it.  
 So now tell Penelope to wait in the halls,  
 eager though she is, until the sun goes down;  
-and then let her ask me about her husband's day of return,  
+and then let her ask me about her husband’s day of return,  
 seating me closer to the fire; for the clothes I have  
 are wretched; you know it yourself, since I came to you first for help.”  
 
@@ -719,7 +719,7 @@ Then thoughtful Telemachus answered him in turn:
 
 “It will be so, old friend; go when you have had your evening meal;  
 and come in the morning and bring fine animals for sacrifice;  
-all these things here will be my care, and the immortals'.”  
+all these things here will be my care, and the immortals’.”  
 
 So he spoke, and he sat down again on the well-polished stool,  
 and when he had satisfied his heart with food and drink  

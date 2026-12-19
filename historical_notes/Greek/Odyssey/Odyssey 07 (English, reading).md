@@ -321,7 +321,7 @@ around me; and a god poured endless sleep on me.
 There among the leaves, sick at heart,  
 I slept all night and through the dawn and midday;  
 the sun was going down when sweet sleep let me go.  
-Then I saw your daughter's maids on the shore  
+Then I saw your daughter’s maids on the shore  
 playing, and she among them was like a goddess.  
 I begged her for help; and she did not fail in good sense,  
 as you would not expect one so young to act  

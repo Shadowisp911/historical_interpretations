@@ -77,7 +77,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `66` speaking fine words, but plotting evil deep in their hearts. ^l66
 `67` But he avoided the great crowd of them, ^l67
 `68` and where Mentor sat, and Antiphus and Halitherses, ^l68
-`69` who had been his father's companions from the beginning, ^l69
+`69` who had been his father’s companions from the beginning, ^l69
 `70` there he went and sat down; and they questioned him about everything. ^l70
 `71` Then Peiraeus, famed for his spear, came up close to them, ^l71
 `72` leading the stranger through the city to the place of assembly; and Telemachus ^l72
@@ -88,7 +88,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `77` Then thoughtful Telemachus answered him in turn: ^l77
 `78` “Peiraeus, we do not know how these things will turn out. ^l78
 `79` If the proud suitors kill me in secret ^l79
-`80` in the halls and divide all my father's goods among them, ^l80
+`80` in the halls and divide all my father’s goods among them, ^l80
 `81` I would rather you kept them and enjoyed them yourself than any of these men; ^l81
 `82` but if I sow death and doom for them, ^l82
 `83` then bring them to me at my house, gladly to a glad man.” ^l83
@@ -114,7 +114,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `103` always wet with my tears, since the day Odysseus ^l103
 `104` went off with the sons of Atreus to Ilium; and you could not bring yourself, ^l104
 `105` before the proud suitors came into this house, ^l105
-`106` to tell me plainly about your father's return, if you heard anything.” ^l106
+`106` to tell me plainly about your father’s return, if you heard anything.” ^l106
 `107` Then thoughtful Telemachus answered her in turn: ^l107
 `108` “Then I will tell you the truth, mother. ^l108
 `109` We went to Pylos and to Nestor, shepherd of the people; ^l109
@@ -184,7 +184,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `173` they liked best, and he used to join them at the feast: ^l173
 `174` “Young men, now that you have all delighted your hearts with games, ^l174
 `175` come to the house, so that we may make ready a meal; ^l175
-`176` for it is no bad thing to take one's dinner in good season.” ^l176
+`176` for it is no bad thing to take one’s dinner in good season.” ^l176
 `177` So he spoke, and they rose and went, and obeyed his word. ^l177
 `178` And when they came to the well-built house, ^l178
 `179` they laid their cloaks on the chairs and seats, ^l179
@@ -239,7 +239,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `228` begging, to feed his insatiable belly. ^l228
 `229` But I tell you this, and it will be fulfilled: ^l229
 `230` if he comes to the house of godlike Odysseus, ^l230
-`231` many footstools hurled at his head from men's hands ^l231
+`231` many footstools hurled at his head from men’s hands ^l231
 `232` will be broken on his ribs, as he is pelted all through the house.” ^l232
 `233` So he spoke, and as he passed by, in his folly he kicked him ^l233
 `234` on the hip; but he did not push him off the path, ^l234
@@ -263,7 +263,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `252` today in the halls, or that he might be killed by the suitors, ^l252
 `253` as surely as the day of return is lost for Odysseus far away.” ^l253
 `254` So saying, he left them there, walking slowly, ^l254
-`255` and he went on, and very quickly reached his master's house. ^l255
+`255` and he went on, and very quickly reached his master’s house. ^l255
 `256` At once he went inside and sat down among the suitors, ^l256
 `257` opposite Eurymachus; for he liked him best. ^l257
 `258` Those who were serving set a portion of meat beside him, ^l258
@@ -317,7 +317,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `306` “Eumaeus, it is surely a wonder that this dog lies here in the dung. ^l306
 `307` He is fine in build, but I do not know clearly ^l307
 `308` whether he was also swift in running, to go with these looks, ^l308
-`309` or just such as men's table dogs ^l309
+`309` or just such as men’s table dogs ^l309
 `310` are, which masters keep for show.” ^l310
 `311` Then you answered him, swineherd Eumaeus: ^l311
 `312` “Yes, indeed, this is the dog of a man who has died far away. ^l312
@@ -330,7 +330,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `319` far from his native land, and the careless women do not look after him. ^l319
 `320` And servants, when their masters are no longer in control, ^l320
 `321` no longer want to do their proper work; ^l321
-`322` for far-seeing Zeus takes away half a man's worth ^l322
+`322` for far-seeing Zeus takes away half a man’s worth ^l322
 `323` on the day that slavery comes upon him.” ^l323
 `324` So saying, he went into the well-built house, ^l324
 `325` and went straight through the hall to the proud suitors. ^l325
@@ -341,7 +341,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `330` he nodded and called him to his side; and he looked around and took a stool ^l330
 `331` that lay there, where the carver used to sit when he carved ^l331
 `332` plenty of meat for the suitors as they feasted in the house; ^l332
-`333` he carried it and set it down at Telemachus' table, ^l333
+`333` he carried it and set it down at Telemachus’ table, ^l333
 `334` opposite him, and sat down on it himself; and the herald ^l334
 `335` took a portion and set it before him, and lifted bread from the basket. ^l335
 `336` Close behind him Odysseus entered the house, ^l336
@@ -387,7 +387,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `376` to the city? Do we not have enough vagabonds already, ^l376
 `377` tiresome beggars, lickers of dishes at feasts? ^l377
 `378` Do you think it a small thing that they gather here and eat up ^l378
-`379` your master's livelihood, that you have invited this one too?” ^l379
+`379` your master’s livelihood, that you have invited this one too?” ^l379
 `380` Then you answered him, swineherd Eumaeus: ^l380
 `381` “Antinous, you are well born, but what you say is not good. ^l381
 `382` For who goes out himself and invites a stranger from abroad, ^l382
@@ -421,7 +421,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `410` and showed it, the one on which he rested his shining feet as he feasted. ^l410
 `411` But all the others gave, and they filled his pouch ^l411
 `412` with bread and meat; and soon Odysseus was about ^l412
-`413` to go back to the threshold and enjoy the Achaeans' gifts for free; ^l413
+`413` to go back to the threshold and enjoy the Achaeans’ gifts for free; ^l413
 `414` but he stopped beside Antinous and spoke to him: ^l414
 `415` “Give, friend; you do not seem to me the worst of the Achaeans, ^l415
 `416` but the best, since you look like a king. ^l416
@@ -464,7 +464,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `453` Then resourceful Odysseus drew back and said to him: ^l453
 `454` “Oh! So you do not have the sense to match your looks. ^l454
 `455` You would not give even a grain of salt from your own house to one who came to you, ^l455
-`456` you who now, sitting at another man's table, could not bring yourself ^l456
+`456` you who now, sitting at another man’s table, could not bring yourself ^l456
 `457` to take some bread and give it to me; and there is plenty here.” ^l457
 `458` So he spoke, and Antinous grew even angrier in his heart, ^l458
 `459` and he glared at him from under his brows and spoke winged words: ^l459
@@ -478,7 +478,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `467` well filled, and he spoke among the suitors: ^l467
 `468` “Listen to me, suitors of the glorious queen, ^l468
 `469` so that I may say what the heart in my breast commands me. ^l469
-`470` There is no pain in a man's mind and no grief, ^l470
+`470` There is no pain in a man’s mind and no grief, ^l470
 `471` when a man is struck while fighting for his own possessions, ^l471
 `472` whether for his cattle or his white sheep; ^l472
 `473` but Antinous struck me for the sake of my wretched belly, ^l473
@@ -579,7 +579,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `568` neither Telemachus nor anyone else protected me from it. ^l568
 `569` So now tell Penelope to wait in the halls, ^l569
 `570` eager though she is, until the sun goes down; ^l570
-`571` and then let her ask me about her husband's day of return, ^l571
+`571` and then let her ask me about her husband’s day of return, ^l571
 `572` seating me closer to the fire; for the clothes I have ^l572
 `573` are wretched; you know it yourself, since I came to you first for help.” ^l573
 `574` So he spoke, and the swineherd went, when he heard his word. ^l574
@@ -609,7 +609,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 17 (Gr
 `598` Then thoughtful Telemachus answered him in turn: ^l598
 `599` “It will be so, old friend; go when you have had your evening meal; ^l599
 `600` and come in the morning and bring fine animals for sacrifice; ^l600
-`601` all these things here will be my care, and the immortals'.” ^l601
+`601` all these things here will be my care, and the immortals’.” ^l601
 `602` So he spoke, and he sat down again on the well-polished stool, ^l602
 `603` and when he had satisfied his heart with food and drink ^l603
 `604` he set off to go after his pigs, and left the courtyards and the hall ^l604

@@ -168,7 +168,7 @@ And when he thought of rest and sleep,
 she told the maids to spread a bed for him,  
 but he, like a man wholly wretched and ill-fated,  
 did not want to sleep in a bed and blankets,  
-but on an untanned ox-hide and sheep's fleeces  
+but on an untanned ox-hide and sheep’s fleeces  
 he slept in the forecourt; and we put a cloak over him.”  
 
 So she spoke, and Telemachus went out through the hall  
@@ -204,7 +204,7 @@ Then resourceful Odysseus answered him and said:
 
 “Ah, Eumaeus, if only the gods would avenge the outrage  
 which these men in their insolence are wickedly devising  
-in another man's house, and they have no share of shame.”  
+in another man’s house, and they have no share of shame.”  
 
 So they spoke such things to one another,  
 and near them came Melanthius, the goatherd,  
@@ -216,7 +216,7 @@ and himself spoke to Odysseus with mocking words:
 “Stranger, will you still be here even now, troubling the men  
 throughout the house with your begging, and not go out of doors?  
 Surely I think we two will not part  
-before we have tasted each other's fists, since you beg  
+before we have tasted each other’s fists, since you beg  
 in no decent way; there are other feasts of the Achaeans.”  
 
 So he spoke, but resourceful Odysseus said nothing to him,  
@@ -316,7 +316,7 @@ in a golden cup, and said to him:
 “Sit there now among the men, drinking your wine;  
 I myself will keep off from you the insults and the hands  
 of all the suitors, since this is no public  
-house, but Odysseus' own, and he acquired it for me.  
+house, but Odysseus’ own, and he acquired it for me.  
 And you suitors, hold back your hearts from abuse  
 and from blows, so that no strife or quarrel may arise.”  
 
@@ -399,14 +399,14 @@ if Odysseus had come back and returned to his house;
 but now this is plain, that he will never return.  
 So come, sit by your mother and tell her this:  
 to marry whoever is the best man and offers the most,  
-so that you may enjoy all your father's inheritance in gladness,  
-eating and drinking, and she may keep another man's house.”  
+so that you may enjoy all your father’s inheritance in gladness,  
+eating and drinking, and she may keep another man’s house.”  
 
 Then thoughtful Telemachus answered him in turn:  
 
 “No, by Zeus, Agelaus, and by the sufferings of my father,  
 who has perished somewhere far from Ithaca or is wandering,  
-I do not delay my mother's marriage, but I urge her  
+I do not delay my mother’s marriage, but I urge her  
 to marry whom she will, and I offer countless gifts besides.  
 But I am ashamed to drive her from the hall against her will  
 with a word of force; may the god not bring that about.”  

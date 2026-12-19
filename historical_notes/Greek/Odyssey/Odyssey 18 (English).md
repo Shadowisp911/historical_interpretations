@@ -19,7 +19,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `8` He came and tried to drive Odysseus out of his own house, ^l8
 `9` and abusing him he spoke winged words: ^l9
 `10` “Get away from the doorway, old man, before you are dragged off by the foot. ^l10
-`11` Don't you see that they are all winking at me ^l11
+`11` Don’t you see that they are all winking at me ^l11
 `12` and telling me to drag you out? But even so I am ashamed to. ^l12
 `13` So get up, before our quarrel comes to blows.” ^l13
 `14` Then resourceful Odysseus glared at him from under his brows and said: ^l14
@@ -52,7 +52,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `41` and gathered around the ragged beggars. ^l41
 `42` Then Antinous, son of Eupeithes, spoke among them: ^l42
 `43` “Listen to me, proud suitors, so that I may say something. ^l43
-`44` These goats' paunches are lying here on the fire, which we set aside ^l44
+`44` These goats’ paunches are lying here on the fire, which we set aside ^l44
 `45` for supper, after filling them with fat and blood. ^l45
 `46` Whichever of the two wins and proves the stronger, ^l46
 `47` let him stand up and take whichever of these he wants himself; ^l47
@@ -65,7 +65,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `54` that troublemaker, drives me to it, so that I may be beaten down with blows. ^l54
 `55` But come now, all of you swear me a strong oath, ^l55
 `56` that no one, to help Irus, will strike me with his heavy hand ^l56
-`57` in wanton violence, and overpower me by force for this man's sake.” ^l57
+`57` in wanton violence, and overpower me by force for this man’s sake.” ^l57
 `58` So he spoke, and they all swore as he asked. ^l58
 `59` And when they had sworn and finished the oath, ^l59
 `60` the strong and holy Telemachus spoke among them again: ^l60
@@ -170,7 +170,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `158` Then the goddess, grey-eyed Athena, put it into the mind ^l158
 `159` of the daughter of Icarius, wise Penelope, ^l159
 `160` to show herself to the suitors, so that she might flutter ^l160
-`161` the suitors' hearts as much as possible, and be more highly honoured ^l161
+`161` the suitors’ hearts as much as possible, and be more highly honoured ^l161
 `162` by her husband and her son than she had been before. ^l162
 `163` She gave an idle laugh, and spoke and called to her nurse: ^l163
 `164` “Eurynome, my heart desires, as it never did before, ^l164
@@ -288,8 +288,8 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 18 (Gr
 `276` when men wish to court a good woman, the daughter of a rich man, ^l276
 `277` and compete with one another for her; ^l277
 `278` they themselves bring cattle and fat sheep, ^l278
-`279` a feast for the bride's friends, and give splendid gifts; ^l279
-`280` they do not eat another's livelihood without paying for it.” ^l280
+`279` a feast for the bride’s friends, and give splendid gifts; ^l279
+`280` they do not eat another’s livelihood without paying for it.” ^l280
 `281` So she spoke, and much-enduring bright Odysseus was glad, ^l281
 `282` because she was drawing gifts out of them, and charming their hearts ^l282
 `283` with soothing words, while her mind was set on other things. ^l283

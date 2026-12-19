@@ -7,7 +7,7 @@ book: 19
 *Reading version. The same translation as [[Odyssey 19 (English)]], without line numbers. Breaks follow the paragraph and speech breaks in Allen's Greek.*
 
 But bright Odysseus stayed behind in the hall,  
-planning death for the suitors with Athena's help;  
+planning death for the suitors with Athena’s help;  
 and at once he spoke winged words to Telemachus:  
 
 “Telemachus, we must put the weapons of war away inside,  
@@ -25,7 +25,7 @@ So he spoke, and Telemachus obeyed his dear father,
 and he called out the nurse Eurycleia and said to her:  
 
 “Nurse, come, keep the women in their rooms for me,  
-while I put away in the storeroom my father's beautiful weapons,  
+while I put away in the storeroom my father’s beautiful weapons,  
 which the smoke is spoiling here in the house, with no one to care for them,  
 since my father went away; I was still a child.  
 Now I want to put them away, where the breath of the fire will not reach them.”  
@@ -69,7 +69,7 @@ by the light of blazing torches, to go to his chamber
 where he used to sleep, whenever sweet sleep came over him;  
 there he lay down this time too, and waited for bright Dawn.  
 But bright Odysseus stayed behind in the hall,  
-planning death for the suitors with Athena's help.  
+planning death for the suitors with Athena’s help.  
 
 Then wise Penelope came out of her chamber,  
 like Artemis or golden Aphrodite.  
@@ -148,7 +148,7 @@ So now ask me about other things in your house,
 but do not ask about my family and my native land,  
 or you will fill my heart even more with pain  
 as I remember; I am a man of many sorrows; and it is not right for me  
-to sit weeping and wailing in another's house,  
+to sit weeping and wailing in another’s house,  
 since it is worse to grieve without end, always;  
 or one of your maids, or you yourself, may be offended with me,  
 and say that I am swimming in tears because my mind is heavy with wine.”  
@@ -313,13 +313,13 @@ to whom she has borne children after lying with him in love,
 even if he is a different man from Odysseus, who they say is like the gods.  
 But stop your weeping and listen to what I say;  
 for I will tell you truly and keep nothing back,  
-how I have heard of Odysseus' return,  
+how I have heard of Odysseus’ return,  
 close by, in the rich land of the Thesprotians,  
 alive; and he is bringing many fine treasures home,  
 which he begged for among the people. But his trusty companions  
 and his hollow ship he lost on the wine-dark sea,  
 coming from the island of Thrinacia; for Zeus and Helios  
-were angry with him; for his companions had killed the Sun's cattle.  
+were angry with him; for his companions had killed the Sun’s cattle.  
 They all perished in the surging sea;  
 but the wave threw him, on the keel of his ship, onto the shore,  
 onto the land of the Phaeacians, who are close kin to the gods,  
@@ -338,7 +338,7 @@ But he sent me off first; for a ship of Thesprotian men
 happened to be going to Dulichium, rich in wheat.  
 And he showed me all the wealth that Odysseus had gathered;  
 it would feed another man and his descendants to the tenth generation,  
-so many treasures lay stored for him in the king's halls.  
+so many treasures lay stored for him in the king’s halls.  
 He said Odysseus had gone to Dodona, to hear the will of Zeus  
 from the high-leafed oak of the god,  
 how he should return to his dear native land  
@@ -422,12 +422,12 @@ as you gave him, praying that you might reach
 a sleek old age and raise your glorious son;  
 but now from you alone he has taken away the day of homecoming altogether.  
 So perhaps the women mocked him too,  
-in the house of strangers far away, when he came to someone's famous house,  
+in the house of strangers far away, when he came to someone’s famous house,  
 as these bitches here all mock you,  
 and it is to avoid their insults and their many shameful words  
 that you will not let them wash you; but me, not unwilling, she has told to do it,  
 the daughter of Icarius, wise Penelope.  
-So I will wash your feet, both for Penelope's own sake  
+So I will wash your feet, both for Penelope’s own sake  
 and for yours, since the heart within me is stirred  
 with sorrows. But come now, mark the word I shall speak:  
 many much-suffering strangers have come here,  
@@ -449,18 +449,18 @@ she might notice the scar, and the matter would come to light.
 She came near and began to wash her master; and at once she knew  
 the scar, which a boar had once dealt him with its white tusk  
 when he went to Parnassus to Autolycus and his sons,  
-his mother's noble father, who excelled all men  
+his mother’s noble father, who excelled all men  
 in thievery and in oaths. A god himself had given him this,  
 Hermes; for he used to burn pleasing thigh-bones to him  
 of lambs and kids, and the god went with him gladly.  
 
 Autolycus, coming to the rich land of Ithaca,  
-had found his daughter's child newly born;  
+had found his daughter’s child newly born;  
 Eurycleia set the child on his knees  
 as he was finishing his supper, and spoke a word and called him by name:  
 
 “Autolycus, find now yourself a name to give  
-to your child's dear child; he is much prayed for.”  
+to your child’s dear child; he is much prayed for.”  
 
 Then Autolycus answered her and said:  
 
@@ -468,14 +468,14 @@ Then Autolycus answered her and said:
 Since I have come here angry with many,  
 men and women over the much-nourishing earth,  
 let his name be Odysseus, Man of Wrath. And I,  
-when he has grown to manhood and comes to the great house of his mother's family  
+when he has grown to manhood and comes to the great house of his mother’s family  
 at Parnassus, where my possessions are,  
 will give him some of them and send him away rejoicing.”  
 
 For these Odysseus had come, so that he might give him splendid gifts.  
 Autolycus and the sons of Autolycus  
 welcomed him with their hands and with gentle words;  
-and his mother's mother Amphithea embraced Odysseus  
+and his mother’s mother Amphithea embraced Odysseus  
 and kissed his head and both his beautiful eyes.  
 
 Autolycus called to his glorious sons  
@@ -513,14 +513,14 @@ stood close before them. And Odysseus first of all
 rushed on, holding up his long spear in his stout hand,  
 eager to strike; but the boar was quicker and struck him  
 above the knee, and tore much flesh with his tusk,  
-charging sideways, but did not reach the man's bone.  
+charging sideways, but did not reach the man’s bone.  
 Odysseus struck him and hit him on the right shoulder,  
 and the point of the shining spear went right through;  
 and he fell in the dust with a cry, and his spirit flew away.  
 The dear sons of Autolycus busied themselves with it,  
 and the wound of blameless, godlike Odysseus  
 they bound up skilfully, and with a charm they stopped  
-the dark blood, and quickly came to their dear father's house.  
+the dark blood, and quickly came to their dear father’s house.  
 Autolycus and the sons of Autolycus  
 healed him well and gave him splendid gifts,  
 and quickly sent him home rejoicing to his dear native land,  
@@ -599,11 +599,11 @@ she killed in her folly, the son of lord Zethus;
 so my heart too is stirred, divided this way and that,  
 whether I should stay beside my son and keep all things safe,  
 my possessions, my servants, and the great high-roofed house,  
-respecting my husband's bed and the voice of the people,  
+respecting my husband’s bed and the voice of the people,  
 or now go with whoever is the best of the Achaeans  
 who woos me in the halls, offering countless bride-gifts.  
 My son, while he was still a child and thoughtless,  
-would not let me marry and leave my husband's house;  
+would not let me marry and leave my husband’s house;  
 but now that he is grown and has reached the measure of youth,  
 he even prays that I go back from the hall,  
 vexed for his property, which the Achaeans eat up.  
@@ -650,7 +650,7 @@ And I will tell you something else, and you lay it to heart:
 this coming dawn will be an evil-named one, which will cut me off  
 from the house of Odysseus. For now I will set a contest,  
 the axes, which he used to set up in his halls  
-in a row, like the props of a ship's keel, twelve in all;  
+in a row, like the props of a ship’s keel, twelve in all;  
 and he would stand far off and shoot an arrow through them.  
 And now I will set this contest for the suitors:  
 whoever most easily strings the bow in his hands  

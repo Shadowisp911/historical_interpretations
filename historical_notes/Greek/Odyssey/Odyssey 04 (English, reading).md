@@ -45,13 +45,13 @@ Then, deeply troubled, fair-haired Menelaus said to him:
 but now you talk nonsense like a child.  
 We two ate much hospitality from other men  
 before we came here, hoping that Zeus might some day  
-give us rest from misery. Go, unyoke the strangers'  
+give us rest from misery. Go, unyoke the strangers’  
 horses, and lead the men in to feast.”  
 
 So he spoke, and Eteoneus hurried through the hall and called the other  
 busy squires to follow along with him.  
 They loosed the sweating horses from under the yoke  
-and tied them up at the horses' mangers,  
+and tied them up at the horses’ mangers,  
 and threw spelt before them and mixed in white barley,  
 and leaned the chariots against the gleaming walls of the gateway,  
 and led the men into the godlike house. And when they saw it  
@@ -74,7 +74,7 @@ Then fair-haired Menelaus greeted the two and said:
 
 “Take some food and enjoy it. And afterwards,  
 when you have eaten your meal, we will ask who you are  
-among men; for in you two your parents' line has not been lost,  
+among men; for in you two your parents’ line has not been lost,  
 but you are of the race of men who are kings fostered by Zeus,  
 who hold the sceptre, since low men could not father such as you.”  
 
@@ -182,10 +182,10 @@ holding up his purple cloak before his eyes.”
 Then Pisistratus, son of Nestor, answered him:  
 
 “Menelaus, son of Atreus, fostered by Zeus, leader of the people,  
-this is truly that man's son, as you say.  
+this is truly that man’s son, as you say.  
 But he is modest, and in his heart he feels it would be wrong,  
 coming here for the first time, to make a show of rash talk  
-before you, whose voice we both delight in as if it were a god's.  
+before you, whose voice we both delight in as if it were a god’s.  
 And Nestor, the Gerenian horseman, sent me out  
 to go with him as his guide; for he longed to see you,  
 so that you might advise him with some word or some deed.  
@@ -457,7 +457,7 @@ breathing out the bitter smell of the deep sea.
 There I will lead you at the first light of dawn  
 and lay you down in a row; and you choose well three  
 companions, the best you have beside your well-benched ships.  
-And I will tell you all the old man's tricks.  
+And I will tell you all the old man’s tricks.  
 First he will count the seals and go over them;  
 and when he has counted them all by fives and looked them over,  
 he will lie down in their midst, like a shepherd among his flocks of sheep.  
@@ -493,7 +493,7 @@ That would have been a most dreadful ambush; for the deadly stench
 of the sea-bred seals oppressed us terribly.  
 For who would lie down beside a beast of the sea?  
 But she herself saved us and thought of a great help:  
-she brought ambrosia and put it under each man's nose,  
+she brought ambrosia and put it under each man’s nose,  
 breathing very sweetly, and it killed the stench of the beast.  
 All morning we waited with enduring hearts,  
 and the seals came out of the sea in crowds. Then they  
@@ -588,7 +588,7 @@ the shepherd of the people, with shameful thoughts in his mind.
 He brought him up, not knowing his doom, and killed him  
 after feasting him, as a man kills an ox at the manger.  
 Not one of the companions of the son of Atreus who followed him was left,  
-nor one of Aegisthus' men, but they were killed in the halls.’  
+nor one of Aegisthus’ men, but they were killed in the halls.’  
 So he spoke, and my heart was broken,  
 and I wept, sitting on the sand, and my heart  
 no longer wanted to live and see the light of the sun.  
@@ -620,7 +620,7 @@ where life is easiest for men;
 no snow is there, nor heavy winter, nor ever rain,  
 but Ocean always sends up the breezes of the West Wind,  
 blowing clear, to cool men;  
-because you have Helen, and in the gods' eyes you are the son-in-law of Zeus.’  
+because you have Helen, and in the gods’ eyes you are the son-in-law of Zeus.’  
 So he spoke, and dived under the surging sea,  
 and I went to the ships with my godlike companions,  
 and my heart was deeply troubled as I went.  
@@ -721,7 +721,7 @@ Mentor, or a god, who was like him in every way.
 But this I wonder at: I saw noble Mentor here  
 yesterday at dawn; yet then he went on board the ship for Pylos.”  
 
-So he spoke and went off to his father's house,  
+So he spoke and went off to his father’s house,  
 and the proud hearts of both the men were angered.  
 They made the suitors sit down together and stopped their games.  
 And Antinous, son of Eupeithes, spoke among them,  
@@ -789,7 +789,7 @@ Then Medon, who had a wise mind, answered her:
 
 “I do not know whether some god stirred him, or whether his own  
 heart moved him to go to Pylos, to learn  
-of his father's return, or what fate he has met.”  
+of his father’s return, or what fate he has met.”  
 
 So he spoke and went away through the house of Odysseus.  
 And heart-destroying grief poured over her, and she could no longer bear  

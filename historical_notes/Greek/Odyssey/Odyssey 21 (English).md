@@ -64,13 +64,13 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `53` Reaching up from there, she took the bow from its peg, ^l53
 `54` with the case that held it, which shone around it. ^l54
 `55` And she sat down there, laying it on her knees, ^l55
-`56` and wept aloud, and took out her lord's bow. ^l56
+`56` and wept aloud, and took out her lord’s bow. ^l56
 `57` And when she had had her fill of tearful lament, ^l57
 `58` she went to the hall among the proud suitors, ^l58
 `59` holding in her hand the back-bent bow and the quiver ^l59
 `60` that held the arrows; and many grievous arrows were in it. ^l60
 `61` With her the handmaids carried a chest, in which lay ^l61
-`62` much iron and bronze, the prizes of their lord's contests. ^l62
+`62` much iron and bronze, the prizes of their lord’s contests. ^l62
 `63` And when the bright lady came to the suitors, ^l63
 `64` she stood by the pillar of the strongly built roof, ^l64
 `65` holding her shining veil before her cheeks; ^l65
@@ -91,11 +91,11 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `80` So she spoke, and told Eumaeus, the bright swineherd, ^l80
 `81` to set the bow and the grey iron before the suitors. ^l81
 `82` And Eumaeus took it, weeping, and laid it down; ^l82
-`83` and the cowherd wept elsewhere, when he saw his lord's bow. ^l83
+`83` and the cowherd wept elsewhere, when he saw his lord’s bow. ^l83
 `84` But Antinous rebuked them, and spoke and called them by name: ^l84
 `85` “Foolish rustics, whose thoughts go no further than the day, ^l85
 `86` wretched pair, why do you shed tears and stir ^l86
-`87` the heart in the lady's breast? Her heart lies ^l87
+`87` the heart in the lady’s breast? Her heart lies ^l87
 `88` in pain enough already, since she has lost her dear husband. ^l88
 `89` Sit and eat in silence, or else go out of doors ^l89
 `90` and weep there, and leave the bow here, ^l90
@@ -125,7 +125,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `114` if I string it and shoot an arrow through the iron, ^l114
 `115` my lady mother would not, to my grief, leave this house ^l115
 `116` and go with another, while I was left behind, ^l116
-`117` able now to take up my father's beautiful prizes.” ^l117
+`117` able now to take up my father’s beautiful prizes.” ^l117
 `118` He spoke, and took the purple cloak from his shoulders, ^l118
 `119` springing up straight, and took the sharp sword from his shoulders. ^l119
 `120` First he set up the axes, digging a trench, ^l120
@@ -363,7 +363,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 21 (Gr
 `352` to go about their work; the bow shall be the concern of men, ^l352
 `353` of all, and of me most of all; for mine is the power in the house.” ^l353
 `354` She went back to her room in amazement; ^l354
-`355` for she laid her son's wise words to heart. ^l355
+`355` for she laid her son’s wise words to heart. ^l355
 `356` And going up to the upper room with her serving women ^l356
 `357` she wept then for Odysseus, her dear husband, until ^l357
 `358` grey-eyed Athena cast sweet sleep on her eyelids. ^l358

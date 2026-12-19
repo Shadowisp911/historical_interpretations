@@ -290,7 +290,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 10 (Gr
 `279` with his first beard, when youth is most full of grace. ^l279
 `280` He clasped my hand, and spoke and called me by name: ^l280
 `281` ‘Where are you going now again, poor man, alone over the hills, ^l281
-`282` not knowing the country? Your companions are here in Circe's house, ^l282
+`282` not knowing the country? Your companions are here in Circe’s house, ^l282
 `283` penned like pigs in close-packed sties. ^l283
 `284` Have you come here to free them? I tell you, you will not ^l284
 `285` return yourself, but will stay where the others are. ^l285
@@ -445,7 +445,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 10 (Gr
 `434` so that we must guard her great house even against our will, ^l434
 `435` just as the Cyclops did, when our companions came ^l435
 `436` into his yard, and this reckless Odysseus went with them? ^l436
-`437` For it was by this man's folly that they too perished.’ ^l437
+`437` For it was by this man’s folly that they too perished.’ ^l437
 `438` So he spoke, and I pondered in my mind ^l438
 `439` whether to draw my long-edged sword from beside my stout thigh ^l439
 `440` and cut off his head and send it to the ground, ^l440

@@ -47,7 +47,7 @@ where Nestor sat with his sons, and around him his companions
 were preparing the feast, roasting meat and putting other pieces on spits.  
 When they saw the strangers they all came crowding up,  
 and greeted them with their hands, and invited them to sit.  
-First Nestor's son Peisistratus came near  
+First Nestor’s son Peisistratus came near  
 and took them both by the hand and seated them at the feast  
 on soft fleeces, on the sands of the sea,  
 beside his brother Thrasymedes and his father.  
@@ -65,7 +65,7 @@ But he is younger, about my own age,
 so I will give the golden cup to you first.”  
 
 So he spoke, and put the cup of sweet wine into her hand.  
-And Athena was glad at the man's good sense and fairness,  
+And Athena was glad at the man’s good sense and fairness,  
 because he had given the golden cup to her first,  
 and at once she prayed earnestly to lord Poseidon:  
 
@@ -101,7 +101,7 @@ and so that he would win a good name among men:
 “Nestor, son of Neleus, great glory of the Achaeans,  
 you ask where we are from, and I will tell you.  
 We have come from Ithaca, under Mount Neion.  
-The business I speak of is my own, not the people's.  
+The business I speak of is my own, not the people’s.  
 I am following the wide report of my father, in case I may hear something,  
 of noble Odysseus, the patient-hearted, who once, they say,  
 fought at your side and sacked the city of the Trojans.  
@@ -219,7 +219,7 @@ As for the son of Atreus, you have heard yourselves, though you live far away,
 how he came home, and how Aegisthus planned his bitter death.  
 But he paid for it miserably.  
 So it is a good thing for a man who dies to leave a son behind,  
-since that son too took vengeance on his father's killer,  
+since that son too took vengeance on his father’s killer,  
 crafty Aegisthus, who had killed his famous father.  
 And you, my friend, for I see that you are tall and handsome,  
 be brave, so that men to come may speak well of you too.”  
@@ -238,7 +238,7 @@ and for my father. Now I must simply endure.”
 Then Gerenian Nestor, the horseman, answered him:  
 
 “My friend, since you remind me of this and speak of it,  
-they say that many suitors, for your mother's sake,  
+they say that many suitors, for your mother’s sake,  
 are plotting evil in your halls against your will.  
 Tell me, do you submit to it willingly, or do the people  
 throughout the land hate you, following the voice of a god?  
@@ -341,7 +341,7 @@ Meanwhile Aegisthus planned these grim things at home.
 For seven years he ruled over Mycenae, rich in gold,  
 after killing the son of Atreus, and the people were kept down under him.  
 But in the eighth year, to his ruin, noble Orestes came back  
-from Athens and killed his father's murderer,  
+from Athens and killed his father’s murderer,  
 crafty Aegisthus, who had killed his famous father.  
 And when he had killed him, he gave the Argives a funeral feast  
 for his hateful mother and for the coward Aegisthus.  
@@ -474,7 +474,7 @@ as quickly as possible, and let the herdsman drive her here.
 Let one go to the black ship of great-hearted Telemachus  
 and bring all his companions, and leave only two.  
 And let another tell the goldsmith Laerces  
-to come here, to pour gold round the heifer's horns.  
+to come here, to pour gold round the heifer’s horns.  
 The rest of you stay here together, and tell the maids  
 inside to prepare a feast throughout the glorious house,  
 and bring seats and firewood, and fetch clear water.”  
@@ -487,7 +487,7 @@ anvil and hammer and well-made tongs,
 with which he worked the gold. And Athena came  
 to receive the sacrifice. The old horseman Nestor  
 gave the gold, and the smith worked it skilfully  
-and poured it round the heifer's horns, so that the goddess would be glad to see the offering.  
+and poured it round the heifer’s horns, so that the goddess would be glad to see the offering.  
 Stratius and noble Echephron led the heifer by the horns.  
 Aretus came from the storeroom bringing water for their hands  
 in a basin decorated with flowers, and in the other hand he held the barley grains  
@@ -499,10 +499,10 @@ began the rite with the washing water and the barley grains, and prayed earnestl
 to Athena as he began, throwing hairs from the head into the fire.  
 
 And when they had prayed and thrown the barley grains,  
-at once Nestor's son, high-spirited Thrasymedes,  
+at once Nestor’s son, high-spirited Thrasymedes,  
 stood close and struck. The axe cut through the sinews  
-of the neck and loosed the heifer's strength, and the women raised the sacred cry,  
-Nestor's daughters and his sons' wives and his revered wife,  
+of the neck and loosed the heifer’s strength, and the women raised the sacred cry,  
+Nestor’s daughters and his sons’ wives and his revered wife,  
 Eurydice, the eldest of the daughters of Clymenus.  
 Then the men lifted the heifer from the broad-wayed earth  
 and held her, and Peisistratus, leader of men, cut her throat.  
@@ -537,7 +537,7 @@ and quickly yoked the swift horses to the chariot.
 The housekeeper put in bread and wine  
 and other food, such as kings nurtured by Zeus eat.  
 Telemachus stepped up into the beautiful chariot,  
-and beside him Nestor's son Peisistratus, leader of men,  
+and beside him Nestor’s son Peisistratus, leader of men,  
 climbed into the chariot and took the reins in his hands.  
 He touched the horses with the whip to start them, and the pair flew willingly  
 into the plain, and left the steep city of Pylos behind.  

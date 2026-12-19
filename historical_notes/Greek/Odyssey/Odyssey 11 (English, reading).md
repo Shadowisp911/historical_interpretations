@@ -61,7 +61,7 @@ come near the blood before I had questioned Teiresias.
 
 The first to come was the spirit of my companion Elpenor;  
 for he had not yet been buried under the earth with its wide ways,  
-since we had left his body behind in Circe's hall,  
+since we had left his body behind in Circe’s hall,  
 unwept and unburied, because another task was pressing.  
 When I saw him I wept and pitied him in my heart,  
 and I spoke and addressed him with winged words:  
@@ -74,7 +74,7 @@ So I spoke, and with a groan he answered me:
 ‘Son of Laertes, sprung from Zeus, resourceful Odysseus,  
 an evil fate from some god was my ruin, and wine beyond measure;  
 
-I lay down to sleep in Circe's hall, and did not think  
+I lay down to sleep in Circe’s hall, and did not think  
 to come back down by going to the long ladder,  
 but fell headlong from the roof; and my neck  
 was broken from the spine, and my spirit went down to Hades.  
@@ -85,7 +85,7 @@ for I know that when you go from here, out of the house of Hades,
 you will put in with your well-built ship at the island of Aeaea.  
 There, my lord, I bid you remember me.  
 Do not go away and leave me behind unwept and unburied,  
-turning your back on me, so that I do not become a cause of the gods' anger against you;  
+turning your back on me, so that I do not become a cause of the gods’ anger against you;  
 but burn me with all the armour that is mine,  
 and heap up a mound for me on the shore of the grey sea,  
 the grave of an unlucky man, for men to come to hear of;  
@@ -125,7 +125,7 @@ but a god will make it hard for you; for I do not think
 you will escape the notice of the Earthshaker, who has laid up anger in his heart against you,  
 enraged because you blinded his dear son.  
 But even so you may still reach home, though you suffer evils,  
-if you are willing to restrain your own heart and your companions',  
+if you are willing to restrain your own heart and your companions’,  
 when you first bring your well-built ship  
 to the island of Thrinacia, escaping from the violet sea,  
 and find grazing there the cattle and fat sheep  
@@ -135,7 +135,7 @@ you may still reach Ithaca, though you suffer evils;
 but if you harm them, then I foretell destruction  
 for your ship and your companions. And even if you yourself escape,  
 you will come home late and in misery, having lost all your companions,  
-in another man's ship; and you will find troubles in your house,  
+in another man’s ship; and you will find troubles in your house,  
 arrogant men who are eating up your livelihood,  
 wooing your godlike wife and offering her bride gifts.  
 Yet surely you will take vengeance for their violence when you come.  
@@ -322,7 +322,7 @@ ruled over the Cadmeans through the deadly counsels of the gods;
 and she went down to the house of Hades, the strong keeper of the gates,  
 having tied a sheer noose from the high roof beam,  
 held fast by her grief; and to him she left behind sorrows  
-beyond number, all that a mother's Furies bring to pass.  
+beyond number, all that a mother’s Furies bring to pass.  
 
 And I saw beautiful Chloris, whom Neleus once  
 married for her beauty, when he had given countless bride gifts,  
@@ -486,7 +486,7 @@ killed in single combat or in the press of battle;
 but you would have grieved most in your heart to see that sight,  
 how we lay in the hall around the mixing bowl and the loaded tables,  
 and the whole floor smoked with blood.  
-And most pitiful of all I heard the voice of Priam's daughter,  
+And most pitiful of all I heard the voice of Priam’s daughter,  
 Cassandra, whom treacherous Clytemnestra killed  
 beside me; and I, lying on the ground, raised my hands  
 and clutched at the sword as I was dying; but the dog-faced woman  
@@ -505,7 +505,7 @@ So he spoke, and I answered him and said:
 
 ‘Ah, surely Zeus whose voice carries far has dreadfully hated  
 the race of Atreus from the beginning, through the counsels  
-of women; for Helen's sake many of us perished,  
+of women; for Helen’s sake many of us perished,  
 and Clytemnestra plotted treachery against you while you were far away.’  
 
 So I spoke, and at once he answered me and said:  
@@ -578,7 +578,7 @@ because old age binds his hands and feet.
 For I am not there to help him under the rays of the sun,  
 such as I was once in wide Troy,  
 when I killed the best of the people, defending the Argives.  
-If I could come like that, even for a little while, to my father's house,  
+If I could come like that, even for a little while, to my father’s house,  
 I would make my strength and my invincible hands hateful  
 to any of those who do him violence and keep him from his honour.’  
 
@@ -601,7 +601,7 @@ I could not tell of them all or name them all,
 all the people he killed defending the Argives,  
 but what a man was the son of Telephus whom he slew with the bronze,  
 the hero Eurypylus! And many of his companions around him,  
-the Ceteians, were killed because of a woman's gifts.  
+the Ceteians, were killed because of a woman’s gifts.  
 He was the handsomest man I saw, after noble Memnon.  
 And when we, the best of the Argives, were going down into the horse  
 that Epeius made, and everything was entrusted to me,  

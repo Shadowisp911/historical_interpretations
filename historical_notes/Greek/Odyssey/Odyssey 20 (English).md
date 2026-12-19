@@ -150,7 +150,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `139` she told the maids to spread a bed for him, ^l139
 `140` but he, like a man wholly wretched and ill-fated, ^l140
 `141` did not want to sleep in a bed and blankets, ^l141
-`142` but on an untanned ox-hide and sheep's fleeces ^l142
+`142` but on an untanned ox-hide and sheep’s fleeces ^l142
 `143` he slept in the forecourt; and we put a cloak over him.” ^l143
 `144` So she spoke, and Telemachus went out through the hall ^l144
 `145` holding his spear; and two swift dogs went with him. ^l145
@@ -179,7 +179,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `168` Then resourceful Odysseus answered him and said: ^l168
 `169` “Ah, Eumaeus, if only the gods would avenge the outrage ^l169
 `170` which these men in their insolence are wickedly devising ^l170
-`171` in another man's house, and they have no share of shame.” ^l171
+`171` in another man’s house, and they have no share of shame.” ^l171
 `172` So they spoke such things to one another, ^l172
 `173` and near them came Melanthius, the goatherd, ^l173
 `174` driving the goats that were the best of all the flocks, ^l174
@@ -189,7 +189,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `178` “Stranger, will you still be here even now, troubling the men ^l178
 `179` throughout the house with your begging, and not go out of doors? ^l179
 `180` Surely I think we two will not part ^l180
-`181` before we have tasted each other's fists, since you beg ^l181
+`181` before we have tasted each other’s fists, since you beg ^l181
 `182` in no decent way; there are other feasts of the Achaeans.” ^l182
 `183` So he spoke, but resourceful Odysseus said nothing to him, ^l183
 `184` but shook his head in silence, brooding on evil. ^l184
@@ -273,7 +273,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `262` “Sit there now among the men, drinking your wine; ^l262
 `263` I myself will keep off from you the insults and the hands ^l263
 `264` of all the suitors, since this is no public ^l264
-`265` house, but Odysseus' own, and he acquired it for me. ^l265
+`265` house, but Odysseus’ own, and he acquired it for me. ^l265
 `266` And you suitors, hold back your hearts from abuse ^l266
 `267` and from blows, so that no strife or quarrel may arise.” ^l267
 `268` So he spoke, and they all bit their lips ^l268
@@ -344,12 +344,12 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 20 (Gr
 `333` but now this is plain, that he will never return. ^l333
 `334` So come, sit by your mother and tell her this: ^l334
 `335` to marry whoever is the best man and offers the most, ^l335
-`336` so that you may enjoy all your father's inheritance in gladness, ^l336
-`337` eating and drinking, and she may keep another man's house.” ^l337
+`336` so that you may enjoy all your father’s inheritance in gladness, ^l336
+`337` eating and drinking, and she may keep another man’s house.” ^l337
 `338` Then thoughtful Telemachus answered him in turn: ^l338
 `339` “No, by Zeus, Agelaus, and by the sufferings of my father, ^l339
 `340` who has perished somewhere far from Ithaca or is wandering, ^l340
-`341` I do not delay my mother's marriage, but I urge her ^l341
+`341` I do not delay my mother’s marriage, but I urge her ^l341
 `342` to marry whom she will, and I offer countless gifts besides. ^l342
 `343` But I am ashamed to drive her from the hall against her will ^l343
 `344` with a word of force; may the god not bring that about.” ^l344

@@ -316,7 +316,7 @@ with his first beard, when youth is most full of grace.
 He clasped my hand, and spoke and called me by name:  
 
 ‘Where are you going now again, poor man, alone over the hills,  
-not knowing the country? Your companions are here in Circe's house,  
+not knowing the country? Your companions are here in Circe’s house,  
 penned like pigs in close-packed sties.  
 Have you come here to free them? I tell you, you will not  
 return yourself, but will stay where the others are.  
@@ -492,7 +492,7 @@ into pigs or wolves or lions,
 so that we must guard her great house even against our will,  
 just as the Cyclops did, when our companions came  
 into his yard, and this reckless Odysseus went with them?  
-For it was by this man's folly that they too perished.’  
+For it was by this man’s folly that they too perished.’  
 
 So he spoke, and I pondered in my mind  
 whether to draw my long-edged sword from beside my stout thigh  

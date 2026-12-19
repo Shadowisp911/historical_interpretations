@@ -18,7 +18,7 @@ He came and tried to drive Odysseus out of his own house,
 and abusing him he spoke winged words:  
 
 “Get away from the doorway, old man, before you are dragged off by the foot.  
-Don't you see that they are all winking at me  
+Don’t you see that they are all winking at me  
 and telling me to drag you out? But even so I am ashamed to.  
 So get up, before our quarrel comes to blows.”  
 
@@ -59,7 +59,7 @@ and gathered around the ragged beggars.
 Then Antinous, son of Eupeithes, spoke among them:  
 
 “Listen to me, proud suitors, so that I may say something.  
-These goats' paunches are lying here on the fire, which we set aside  
+These goats’ paunches are lying here on the fire, which we set aside  
 for supper, after filling them with fat and blood.  
 Whichever of the two wins and proves the stronger,  
 let him stand up and take whichever of these he wants himself;  
@@ -74,7 +74,7 @@ can fight a younger man; but my belly,
 that troublemaker, drives me to it, so that I may be beaten down with blows.  
 But come now, all of you swear me a strong oath,  
 that no one, to help Irus, will strike me with his heavy hand  
-in wanton violence, and overpower me by force for this man's sake.”  
+in wanton violence, and overpower me by force for this man’s sake.”  
 
 So he spoke, and they all swore as he asked.  
 And when they had sworn and finished the oath,  
@@ -197,7 +197,7 @@ He went back and sat down again on the chair from which he had risen.
 Then the goddess, grey-eyed Athena, put it into the mind  
 of the daughter of Icarius, wise Penelope,  
 to show herself to the suitors, so that she might flutter  
-the suitors' hearts as much as possible, and be more highly honoured  
+the suitors’ hearts as much as possible, and be more highly honoured  
 by her husband and her son than she had been before.  
 She gave an idle laugh, and spoke and called to her nurse:  
 
@@ -332,8 +332,8 @@ this was not the custom of suitors in the past,
 when men wish to court a good woman, the daughter of a rich man,  
 and compete with one another for her;  
 they themselves bring cattle and fat sheep,  
-a feast for the bride's friends, and give splendid gifts;  
-they do not eat another's livelihood without paying for it.”  
+a feast for the bride’s friends, and give splendid gifts;  
+they do not eat another’s livelihood without paying for it.”  
 
 So she spoke, and much-enduring bright Odysseus was glad,  
 because she was drawing gifts out of them, and charming their hearts  

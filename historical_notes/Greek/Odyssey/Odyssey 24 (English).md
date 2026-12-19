@@ -96,7 +96,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `85` And your mother asked the gods for very beautiful prizes ^l85
 `86` and set them in the middle of the field for the best of the Achaeans. ^l86
 `87` You have been present before at the funerals of many heroes, ^l87
-`88` when, at a king's death, ^l88
+`88` when, at a king’s death, ^l88
 `89` the young men gird themselves and make ready for the games; ^l89
 `90` but you would have marvelled most in your heart to see those, ^l90
 `91` such beautiful prizes as the goddess set out in your honour, ^l91
@@ -196,7 +196,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `185` as heads were struck, and the whole floor ran with blood. ^l185
 `186` So we perished, Agamemnon, and even now ^l186
 `187` our bodies lie uncared for in the halls of Odysseus; ^l187
-`188` for the families in each man's home do not yet know, ^l188
+`188` for the families in each man’s home do not yet know, ^l188
 `189` who would wash the black blood from our wounds ^l189
 `190` and lay us out and mourn us; for that is the honour due to the dead.” ^l190
 `191` Then the spirit of the son of Atreus spoke to him: ^l191
@@ -309,7 +309,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `298` Who are you among men, and where from? Where is your city, and your parents? ^l298
 `299` Where is the swift ship moored that brought you here, ^l299
 `300` and your godlike companions? Or did you come as a passenger ^l300
-`301` on someone else's ship, and they put you ashore and went on?” ^l301
+`301` on someone else’s ship, and they put you ashore and went on?” ^l301
 `302` Then resourceful Odysseus answered him and said: ^l302
 `303` “Well then, I will tell you all of it truly. ^l303
 `304` I am from Alybas, where I live in a famous house, ^l304
@@ -326,7 +326,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `315` So he spoke, and a black cloud of grief covered the old man; ^l315
 `316` with both hands he took up the sooty dust ^l316
 `317` and poured it over his grey head, groaning deeply. ^l317
-`318` And Odysseus' heart was stirred, and up through his nostrils ^l318
+`318` And Odysseus’ heart was stirred, and up through his nostrils ^l318
 `319` a sharp pang shot as he looked at his dear father. ^l319
 `320` He leapt at him, threw his arms around him and kissed him, and said: ^l320
 `321` “Father, I am the very man you ask about, ^l321
@@ -342,7 +342,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `331` “First see with your eyes this scar, ^l331
 `332` which a boar gave me with its white tusk on Parnassus ^l332
 `333` when I went there; you and my lady mother sent me ^l333
-`334` to Autolycus, my mother's dear father, so that I might get ^l334
+`334` to Autolycus, my mother’s dear father, so that I might get ^l334
 `335` the gifts he promised and agreed to give me when he came here. ^l335
 `336` And come, let me tell you the trees in the well-kept orchard ^l336
 `337` which you once gave me, when I asked you about each one, ^l337
@@ -353,7 +353,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `342` rows of vines, just as you named them, each one ripening ^l342
 `343` at a different time; and there are clusters of all kinds on them, ^l343
 `344` whenever the seasons of Zeus weigh them down from above.” ^l344
-`345` So he spoke, and the old man's knees and dear heart gave way ^l345
+`345` So he spoke, and the old man’s knees and dear heart gave way ^l345
 `346` as he recognized the sure signs that Odysseus had shown him; ^l346
 `347` he threw his arms around his dear son, and he, fainting, ^l347
 `348` was caught and held close by much-enduring bright Odysseus. ^l348
@@ -395,7 +395,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `384` And when the others had finished their work and prepared the meal, ^l384
 `385` they sat down in order on the chairs and seats. ^l385
 `386` They were just putting their hands to the meal, when near them ^l386
-`387` came old Dolius, and with him the old man's sons, ^l387
+`387` came old Dolius, and with him the old man’s sons, ^l387
 `388` tired from their work, for their mother had gone out and called them, ^l388
 `389` the old Sicilian woman, who raised them and looked after ^l389
 `390` the old man with care, now that old age had taken hold of him. ^l390
@@ -406,7 +406,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 24 (Gr
 `395` for we have been waiting long in the hall, eager ^l395
 `396` to put our hands to the food, always expecting you.” ^l396
 `397` So he spoke, and Dolius went straight to him with both arms ^l397
-`398` outstretched, and took Odysseus' hand and kissed it at the wrist, ^l398
+`398` outstretched, and took Odysseus’ hand and kissed it at the wrist, ^l398
 `399` and he spoke to him with winged words: ^l399
 `400` “Dear master, since you have come back to us, who longed for you greatly ^l400
 `401` but no longer thought to see you, and the gods themselves have brought you, ^l401

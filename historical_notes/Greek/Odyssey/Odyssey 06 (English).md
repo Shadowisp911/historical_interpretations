@@ -28,7 +28,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `17` Nausicaa, the daughter of great-hearted Alcinous; ^l17
 `18` and beside her two handmaids, with beauty from the Graces, ^l18
 `19` slept on either side of the doorposts; and the shining doors were shut. ^l19
-`20` Like a breath of wind she sped to the girl's bed, ^l20
+`20` Like a breath of wind she sped to the girl’s bed, ^l20
 `21` and stood above her head, and spoke to her, ^l21
 `22` taking the likeness of the daughter of Dymas, famous for his ships, ^l22
 `23` who was the same age as she was, and dear to her heart. ^l23
@@ -65,7 +65,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `54` she met at the door as he was going out to join the famous kings ^l54
 `55` at the council, where the proud Phaeacians had called him. ^l55
 `56` She stood close to her dear father and said: ^l56
-`57` “Dear papa, won't you have them harness the wagon for me, ^l57
+`57` “Dear papa, won’t you have them harness the wagon for me, ^l57
 `58` the high one with good wheels, so that I can take our fine clothes ^l58
 `59` to the river to wash them, for they are lying dirty? ^l59
 `60` And it is right for you too, when you are among the leading men ^l60
@@ -301,10 +301,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `290` get an escort and a homecoming from my father. ^l290
 `291` You will find a splendid grove of Athena near the road, ^l291
 `292` of poplars; and a spring flows in it, and there is a meadow around it. ^l292
-`293` There is my father's estate and his flourishing orchard, ^l293
-`294` as far from the city as a man's shout carries. ^l294
+`293` There is my father’s estate and his flourishing orchard, ^l293
+`294` as far from the city as a man’s shout carries. ^l294
 `295` Sit down there and wait for a while, until we ^l295
-`296` have gone into the city and reached my father's house. ^l296
+`296` have gone into the city and reached my father’s house. ^l296
 `297` But when you think we have reached the house, ^l297
 `298` then go into the city of the Phaeacians and ask ^l298
 `299` for the house of my father, great-hearted Alcinous. ^l299
@@ -316,9 +316,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `305` to my mother; she sits at the hearth in the light of the fire, ^l305
 `306` spinning yarn dyed with sea purple, a wonder to see, ^l306
 `307` leaning against a pillar; and her maids sit behind her. ^l307
-`308` And there my father's chair leans against the same pillar, ^l308
+`308` And there my father’s chair leans against the same pillar, ^l308
 `309` and he sits in it drinking his wine like an immortal. ^l309
-`310` Go past him, and throw your arms around my mother's knees, ^l310
+`310` Go past him, and throw your arms around my mother’s knees, ^l310
 `311` so that you may see the day of your return ^l311
 `312` with joy and quickly, even if you come from very far away. ^l312
 `313` If she is kindly disposed to you in her heart, ^l313
@@ -338,5 +338,5 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 06 (Gr
 `327` Grant that I come among the Phaeacians as a friend and an object of pity.” ^l327
 `328` So he spoke in prayer, and Pallas Athena heard him. ^l328
 `329` But she did not yet appear to him face to face; for she respected ^l329
-`330` her father's brother; and he raged furiously ^l330
+`330` her father’s brother; and he raged furiously ^l330
 `331` against godlike Odysseus until he reached his own land. ^l331

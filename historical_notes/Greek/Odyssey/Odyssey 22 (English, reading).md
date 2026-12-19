@@ -25,7 +25,7 @@ would bring on him evil death and black fate?
 But Odysseus aimed at him and struck him with an arrow in the throat,  
 and the point went straight through his soft neck.  
 He sank to one side, and the cup fell from his hand  
-as he was struck, and at once a thick jet of man's blood  
+as he was struck, and at once a thick jet of man’s blood  
 came up through his nostrils; and quickly he pushed the table  
 away from him with a kick of his foot, and spilled the food on the ground;  
 the bread and roast meat were fouled. And the suitors raised an uproar  
@@ -76,7 +76,7 @@ is warmed; but before that no one can blame you for being angry.”
 
 Glaring at him from under his brows, resourceful Odysseus said:  
 
-“Eurymachus, not even if you gave me all your fathers' wealth,  
+“Eurymachus, not even if you gave me all your fathers’ wealth,  
 all that you have now, and added more from elsewhere,  
 not even so would I hold back my hands from slaughter  
 until the suitors had paid for all their insolence.  
@@ -333,7 +333,7 @@ and the ash spear of another, heavy with bronze, fell on the wall.
 But Amphimedon struck Telemachus on the hand at the wrist,  
 a grazing blow, and the bronze tore the surface of the skin.  
 
-And Ctesippus with his long spear grazed Eumaeus' shoulder  
+And Ctesippus with his long spear grazed Eumaeus’ shoulder  
 above his shield; and the spear flew over and fell to the ground.  
 And again those around wise and crafty Odysseus  
 threw their sharp spears into the throng of the suitors.  

@@ -19,7 +19,7 @@ he went to the assembly with a bronze spear in his hand,
 not alone: his swift-footed dogs went along with him.  
 And Athena poured a wondrous grace over him,  
 so that all the people gazed at him as he came.  
-He sat down in his father's seat, and the elders made way.  
+He sat down in his father’s seat, and the elders made way.  
 Then among them the hero Aegyptius began to speak,  
 a man bent with age, who knew countless things.  
 For his own dear son had gone with godlike Odysseus  
@@ -27,7 +27,7 @@ in the hollow ships to Ilion of the fine horses:
 Antiphus the spearman. But the savage Cyclops had killed him  
 in his hollow cave and made him the last of his meals.  
 He had three other sons: one, Eurynomus, kept company  
-with the suitors, and two always tended their father's farm.  
+with the suitors, and two always tended their father’s farm.  
 But even so he could not forget the lost one, mourning and grieving.  
 Shedding tears for him, he spoke out to them:  
 
@@ -132,7 +132,7 @@ skill in beautiful handiwork, and good sense,
 and cunning, such as we have never heard of even in the women of old,  
 the Achaean women with lovely hair who lived long ago,  
 Tyro and Alcmene and Mycene with her fine crown,  
-none of whom had a mind like Penelope's,  
+none of whom had a mind like Penelope’s,  
 yet this one thing she has not devised rightly.  
 For they will go on eating up your livelihood and your possessions  
 as long as she keeps to this purpose, which the gods  
@@ -155,7 +155,7 @@ If your own hearts are offended by this,
 go out of my halls, and prepare other feasts,  
 eating your own goods, taking turns from house to house.  
 But if it seems to you better and more fitting  
-for one man's livelihood to be ruined without payment,  
+for one man’s livelihood to be ruined without payment,  
 then waste it. But I will call on the gods who live forever,  
 in the hope that Zeus may grant that deeds be paid back in return.  
 Then you would die inside this house, with no payment for you.”  
@@ -167,7 +167,7 @@ close beside each other, with their wings outstretched.
 But when they came above the middle of the noisy assembly,  
 there they wheeled about and shook their thick feathers,  
 and swooped over the heads of all, and their look foretold death.  
-They tore at each other's cheeks and necks with their talons  
+They tore at each other’s cheeks and necks with their talons  
 and darted away to the right, over the houses and the city.  
 The people were amazed at the birds when they saw them with their eyes,  
 and they wondered in their hearts what was going to come about.  
@@ -213,7 +213,7 @@ and on you, old man, we will lay a penalty that will grieve
 your heart to pay, and your pain will be hard to bear.  
 
 And I myself will give this advice to Telemachus before them all:  
-let him tell his mother to go back to her father's house.  
+let him tell his mother to go back to her father’s house.  
 There they will arrange the marriage and prepare the wedding gifts,  
 very many, as many as should go with a dear daughter.  
 For I do not think the sons of the Achaeans will stop  
@@ -278,7 +278,7 @@ she longs for him. Instead he would meet a shameful death right there,
 if he fought against more men than he. What you said was not right.  
 But come, you people, scatter, each man to his work.  
 Mentor and Halitherses will speed this man on his journey,  
-for they were his father's companions from the beginning.  
+for they were his father’s companions from the beginning.  
 But I think he will sit here a long time, and hear  
 his news in Ithaca, and never make this journey.”  
 
@@ -300,10 +300,10 @@ in the likeness of Mentor, both in body and in voice,
 and she spoke to him and said these winged words:  
 
 “Telemachus, you will not be a coward or a fool from now on,  
-if your father's fine courage has been instilled in you,  
+if your father’s fine courage has been instilled in you,  
 such a man as he was for getting deeds and words done.  
 Then this journey of yours will not be in vain or come to nothing.  
-But if you were not his son and Penelope's,  
+But if you were not his son and Penelope’s,  
 then I would have no hope that you would achieve what you long for.  
 For few sons are like their fathers:  
 most are worse, and few are better than their fathers.  
@@ -315,7 +315,7 @@ senseless as they are, since they are not wise or just at all,
 and they know nothing of the death and black doom  
 that is already close to them, that they will all perish in one day.  
 The journey you long for will not be far off for you,  
-since I am such a companion to you, your father's friend,  
+since I am such a companion to you, your father’s friend,  
 that I will fit out a swift ship for you and go with you myself.  
 Now you go to the house and join the suitors,  
 and get provisions ready and pack them all in vessels,  
@@ -376,7 +376,7 @@ Then he would make even more work for us,
 for we would have to divide up all his possessions, and give the house  
 to his mother to keep, and to whoever married her.”  
 
-So they spoke. But he went down into his father's high-roofed storeroom,  
+So they spoke. But he went down into his father’s high-roofed storeroom,  
 a wide room, where gold and bronze lay piled,  
 and clothing in chests, and plenty of fragrant oil.  
 In it stood jars of old wine, sweet to drink,  
@@ -400,7 +400,7 @@ Let only you know of it. Have it all put together,
 for I will pick it up in the evening, when  
 my mother has gone up to her room and is thinking of sleep.  
 For I am going to Sparta and to sandy Pylos,  
-to ask about my dear father's homecoming, in case I hear something.”  
+to ask about my dear father’s homecoming, in case I hear something.”  
 
 So he spoke, and his dear nurse Eurycleia cried out,  
 and lamenting she spoke to him these winged words:  

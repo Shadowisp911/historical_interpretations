@@ -298,7 +298,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 07 (Gr
 `287` There among the leaves, sick at heart, ^l287
 `288` I slept all night and through the dawn and midday; ^l288
 `289` the sun was going down when sweet sleep let me go. ^l289
-`290` Then I saw your daughter's maids on the shore ^l290
+`290` Then I saw your daughter’s maids on the shore ^l290
 `291` playing, and she among them was like a goddess. ^l291
 `292` I begged her for help; and she did not fail in good sense, ^l292
 `293` as you would not expect one so young to act ^l293

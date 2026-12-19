@@ -11,7 +11,7 @@ to bring light to the immortals and to mortals;
 and the gods sat down in assembly, and among them  
 Zeus who thunders on high, whose power is greatest.  
 And Athena told them of the many sorrows of Odysseus,  
-calling them to mind; for it troubled her that he was in the nymph's house:  
+calling them to mind; for it troubled her that he was in the nymph’s house:  
 
 “Father Zeus, and you other blessed gods who live for ever,  
 let no one any longer be kind and gentle and mild with all his heart,  
@@ -449,7 +449,7 @@ wasting away for a long time, and some hateful power has assailed him,
 and then, to their joy, the gods free him from his trouble,  
 so welcome did the land and the woods seem to Odysseus,  
 and he swam on, eager to set his feet on the land.  
-But when he was as far off as a man's shout carries,  
+But when he was as far off as a man’s shout carries,  
 he heard the thunder of the sea against the reefs;  
 for the great wave roared against the dry land,  
 belching terribly, and everything was wrapped in the foam of the sea;  
@@ -506,7 +506,7 @@ Have pity, lord; I declare myself your suppliant.”
 
 So he spoke, and at once the river stopped his current, and held back the wave,  
 and made a calm before him, and brought him safe  
-to the river's mouth. And he let both his knees bend,  
+to the river’s mouth. And he let both his knees bend,  
 and his strong arms; for his heart was broken by the sea.  
 All his flesh was swollen, and the sea water gushed in streams  
 up through his mouth and nostrils; and he lay breathless and speechless,  

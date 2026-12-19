@@ -253,7 +253,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `242` to some other hero, when you are feasting ^l242
 `243` in your halls with your wife and your children, ^l243
 `244` remembering our excellence, what kind of deeds ^l244
-`245` Zeus has given us too, continually from our fathers' time. ^l245
+`245` Zeus has given us too, continually from our fathers’ time. ^l245
 `246` For we are not excellent boxers or wrestlers, ^l246
 `247` but we run swiftly on our feet and are the best with ships, ^l247
 `248` and always dear to us are the feast and the lyre and dancing, ^l248
@@ -265,7 +265,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `254` And let someone go quickly and fetch the clear-toned lyre for Demodocus, ^l254
 `255` which is lying somewhere in our house.” ^l255
 `256` So godlike Alcinous spoke, and the herald rose ^l256
-`257` to bring the hollow lyre from the king's house. ^l257
+`257` to bring the hollow lyre from the king’s house. ^l257
 `258` Nine chosen umpires stood up, ^l258
 `259` officials of the people, who arranged everything well at the contests, ^l259
 `260` and they levelled a dancing-floor and laid out a fine wide space. ^l260
@@ -340,7 +340,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `329` “Bad deeds do not prosper; the slow man catches the swift, ^l329
 `330` as now Hephaestus, slow as he is, has caught Ares, ^l330
 `331` the swiftest of the gods who hold Olympus, ^l331
-`332` lame as he is, by his craft; so Ares owes the adulterer's fine.” ^l332
+`332` lame as he is, by his craft; so Ares owes the adulterer’s fine.” ^l332
 `333` So they spoke to one another; ^l333
 `334` and lord Apollo son of Zeus said to Hermes: ^l334
 `335` “Hermes, son of Zeus, guide, giver of good things, ^l335
@@ -501,7 +501,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 08 (Gr
 `490` all that the Achaeans did and suffered and toiled at, ^l490
 `491` as if you had been there yourself, or heard it from another. ^l491
 `492` But come now, change your theme, and sing of the making of the horse ^l492
-`493` of wood, which Epeius made with Athena's help, ^l493
+`493` of wood, which Epeius made with Athena’s help, ^l493
 `494` the trick which noble Odysseus once brought into the citadel, ^l494
 `495` filled with the men who sacked Ilium. ^l495
 `496` If you tell me this rightly, ^l496

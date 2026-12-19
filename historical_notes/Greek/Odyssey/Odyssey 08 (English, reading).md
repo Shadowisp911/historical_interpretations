@@ -276,7 +276,7 @@ come now, listen to my words, so that you may tell them
 to some other hero, when you are feasting  
 in your halls with your wife and your children,  
 remembering our excellence, what kind of deeds  
-Zeus has given us too, continually from our fathers' time.  
+Zeus has given us too, continually from our fathers’ time.  
 For we are not excellent boxers or wrestlers,  
 but we run swiftly on our feet and are the best with ships,  
 and always dear to us are the feast and the lyre and dancing,  
@@ -290,7 +290,7 @@ And let someone go quickly and fetch the clear-toned lyre for Demodocus,
 which is lying somewhere in our house.”  
 
 So godlike Alcinous spoke, and the herald rose  
-to bring the hollow lyre from the king's house.  
+to bring the hollow lyre from the king’s house.  
 Nine chosen umpires stood up,  
 officials of the people, who arranged everything well at the contests,  
 and they levelled a dancing-floor and laid out a fine wide space.  
@@ -373,7 +373,7 @@ And one would say, looking at his neighbour:
 “Bad deeds do not prosper; the slow man catches the swift,  
 as now Hephaestus, slow as he is, has caught Ares,  
 the swiftest of the gods who hold Olympus,  
-lame as he is, by his craft; so Ares owes the adulterer's fine.”  
+lame as he is, by his craft; so Ares owes the adulterer’s fine.”  
 
 So they spoke to one another;  
 
@@ -572,7 +572,7 @@ for you sing very rightly of the fate of the Achaeans,
 all that the Achaeans did and suffered and toiled at,  
 as if you had been there yourself, or heard it from another.  
 But come now, change your theme, and sing of the making of the horse  
-of wood, which Epeius made with Athena's help,  
+of wood, which Epeius made with Athena’s help,  
 the trick which noble Odysseus once brought into the citadel,  
 filled with the men who sacked Ilium.  
 If you tell me this rightly,  

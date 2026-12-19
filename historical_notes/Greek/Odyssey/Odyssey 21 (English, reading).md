@@ -63,13 +63,13 @@ stood, and in them lay fragrant clothes.
 Reaching up from there, she took the bow from its peg,  
 with the case that held it, which shone around it.  
 And she sat down there, laying it on her knees,  
-and wept aloud, and took out her lord's bow.  
+and wept aloud, and took out her lord’s bow.  
 And when she had had her fill of tearful lament,  
 she went to the hall among the proud suitors,  
 holding in her hand the back-bent bow and the quiver  
 that held the arrows; and many grievous arrows were in it.  
 With her the handmaids carried a chest, in which lay  
-much iron and bronze, the prizes of their lord's contests.  
+much iron and bronze, the prizes of their lord’s contests.  
 And when the bright lady came to the suitors,  
 she stood by the pillar of the strongly built roof,  
 holding her shining veil before her cheeks;  
@@ -92,13 +92,13 @@ which I think I shall remember even in my dreams.”
 So she spoke, and told Eumaeus, the bright swineherd,  
 to set the bow and the grey iron before the suitors.  
 And Eumaeus took it, weeping, and laid it down;  
-and the cowherd wept elsewhere, when he saw his lord's bow.  
+and the cowherd wept elsewhere, when he saw his lord’s bow.  
 
 But Antinous rebuked them, and spoke and called them by name:  
 
 “Foolish rustics, whose thoughts go no further than the day,  
 wretched pair, why do you shed tears and stir  
-the heart in the lady's breast? Her heart lies  
+the heart in the lady’s breast? Her heart lies  
 in pain enough already, since she has lost her dear husband.  
 Sit and eat in silence, or else go out of doors  
 and weep there, and leave the bow here,  
@@ -130,7 +130,7 @@ And I myself too would make trial of the bow;
 if I string it and shoot an arrow through the iron,  
 my lady mother would not, to my grief, leave this house  
 and go with another, while I was left behind,  
-able now to take up my father's beautiful prizes.”  
+able now to take up my father’s beautiful prizes.”  
 
 He spoke, and took the purple cloak from his shoulders,  
 springing up straight, and took the sharp sword from his shoulders.  
@@ -410,7 +410,7 @@ to go about their work; the bow shall be the concern of men,
 of all, and of me most of all; for mine is the power in the house.”  
 
 She went back to her room in amazement;  
-for she laid her son's wise words to heart.  
+for she laid her son’s wise words to heart.  
 And going up to the upper room with her serving women  
 she wept then for Odysseus, her dear husband, until  
 grey-eyed Athena cast sweet sleep on her eyelids.  

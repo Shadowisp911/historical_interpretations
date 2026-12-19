@@ -61,7 +61,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `50` come near the blood before I had questioned Teiresias. ^l50
 `51` The first to come was the spirit of my companion Elpenor; ^l51
 `52` for he had not yet been buried under the earth with its wide ways, ^l52
-`53` since we had left his body behind in Circe's hall, ^l53
+`53` since we had left his body behind in Circe’s hall, ^l53
 `54` unwept and unburied, because another task was pressing. ^l54
 `55` When I saw him I wept and pitied him in my heart, ^l55
 `56` and I spoke and addressed him with winged words: ^l56
@@ -70,7 +70,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `59` So I spoke, and with a groan he answered me: ^l59
 `60` ‘Son of Laertes, sprung from Zeus, resourceful Odysseus, ^l60
 `61` an evil fate from some god was my ruin, and wine beyond measure; ^l61
-`62` I lay down to sleep in Circe's hall, and did not think ^l62
+`62` I lay down to sleep in Circe’s hall, and did not think ^l62
 `63` to come back down by going to the long ladder, ^l63
 `64` but fell headlong from the roof; and my neck ^l64
 `65` was broken from the spine, and my spirit went down to Hades. ^l65
@@ -81,7 +81,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `70` you will put in with your well-built ship at the island of Aeaea. ^l70
 `71` There, my lord, I bid you remember me. ^l71
 `72` Do not go away and leave me behind unwept and unburied, ^l72
-`73` turning your back on me, so that I do not become a cause of the gods' anger against you; ^l73
+`73` turning your back on me, so that I do not become a cause of the gods’ anger against you; ^l73
 `74` but burn me with all the armour that is mine, ^l74
 `75` and heap up a mound for me on the shore of the grey sea, ^l75
 `76` the grave of an unlucky man, for men to come to hear of; ^l76
@@ -113,7 +113,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `102` you will escape the notice of the Earthshaker, who has laid up anger in his heart against you, ^l102
 `103` enraged because you blinded his dear son. ^l103
 `104` But even so you may still reach home, though you suffer evils, ^l104
-`105` if you are willing to restrain your own heart and your companions', ^l105
+`105` if you are willing to restrain your own heart and your companions’, ^l105
 `106` when you first bring your well-built ship ^l106
 `107` to the island of Thrinacia, escaping from the violet sea, ^l107
 `108` and find grazing there the cattle and fat sheep ^l108
@@ -123,7 +123,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `112` but if you harm them, then I foretell destruction ^l112
 `113` for your ship and your companions. And even if you yourself escape, ^l113
 `114` you will come home late and in misery, having lost all your companions, ^l114
-`115` in another man's ship; and you will find troubles in your house, ^l115
+`115` in another man’s ship; and you will find troubles in your house, ^l115
 `116` arrogant men who are eating up your livelihood, ^l116
 `117` wooing your godlike wife and offering her bride gifts. ^l117
 `118` Yet surely you will take vengeance for their violence when you come. ^l118
@@ -288,7 +288,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `277` and she went down to the house of Hades, the strong keeper of the gates, ^l277
 `278` having tied a sheer noose from the high roof beam, ^l278
 `279` held fast by her grief; and to him she left behind sorrows ^l279
-`280` beyond number, all that a mother's Furies bring to pass. ^l280
+`280` beyond number, all that a mother’s Furies bring to pass. ^l280
 `281` And I saw beautiful Chloris, whom Neleus once ^l281
 `282` married for her beauty, when he had given countless bride gifts, ^l282
 `283` the youngest daughter of Amphion son of Iasus, ^l283
@@ -429,7 +429,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `418` but you would have grieved most in your heart to see that sight, ^l418
 `419` how we lay in the hall around the mixing bowl and the loaded tables, ^l419
 `420` and the whole floor smoked with blood. ^l420
-`421` And most pitiful of all I heard the voice of Priam's daughter, ^l421
+`421` And most pitiful of all I heard the voice of Priam’s daughter, ^l421
 `422` Cassandra, whom treacherous Clytemnestra killed ^l422
 `423` beside me; and I, lying on the ground, raised my hands ^l423
 `424` and clutched at the sword as I was dying; but the dog-faced woman ^l424
@@ -446,7 +446,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `435` So he spoke, and I answered him and said: ^l435
 `436` ‘Ah, surely Zeus whose voice carries far has dreadfully hated ^l436
 `437` the race of Atreus from the beginning, through the counsels ^l437
-`438` of women; for Helen's sake many of us perished, ^l438
+`438` of women; for Helen’s sake many of us perished, ^l438
 `439` and Clytemnestra plotted treachery against you while you were far away.’ ^l439
 `440` So I spoke, and at once he answered me and said: ^l440
 `441` ‘So now, never be gentle even to your wife, ^l441
@@ -509,7 +509,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `498` For I am not there to help him under the rays of the sun, ^l498
 `499` such as I was once in wide Troy, ^l499
 `500` when I killed the best of the people, defending the Argives. ^l500
-`501` If I could come like that, even for a little while, to my father's house, ^l501
+`501` If I could come like that, even for a little while, to my father’s house, ^l501
 `502` I would make my strength and my invincible hands hateful ^l502
 `503` to any of those who do him violence and keep him from his honour.’ ^l503
 `504` So he spoke, and I answered him and said: ^l504
@@ -529,7 +529,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 11 (Gr
 `518` all the people he killed defending the Argives, ^l518
 `519` but what a man was the son of Telephus whom he slew with the bronze, ^l519
 `520` the hero Eurypylus! And many of his companions around him, ^l520
-`521` the Ceteians, were killed because of a woman's gifts. ^l521
+`521` the Ceteians, were killed because of a woman’s gifts. ^l521
 `522` He was the handsomest man I saw, after noble Memnon. ^l522
 `523` And when we, the best of the Argives, were going down into the horse ^l523
 `524` that Epeius made, and everything was entrusted to me, ^l524

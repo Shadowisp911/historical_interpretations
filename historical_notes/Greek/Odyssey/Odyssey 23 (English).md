@@ -38,7 +38,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 23 (Gr
 `27` Odysseus has come and is home, as I tell you, ^l27
 `28` that stranger whom everyone dishonoured in the halls. ^l28
 `29` Telemachus knew long ago that he was in the house, ^l29
-`30` but in his good sense he hid his father's plans, ^l30
+`30` but in his good sense he hid his father’s plans, ^l30
 `31` so that he might punish the violence of the arrogant men.” ^l31
 `32` So she spoke, and Penelope was glad, and sprang from the bed ^l32
 `33` and embraced the old woman, and let the tears fall from her eyelids, ^l33
@@ -212,7 +212,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 23 (Gr
 `201` and I stretched across it a thong of oxhide, bright with purple. ^l201
 `202` So I tell you this sign; but I do not know, ^l202
 `203` woman, whether my bed is still firm in its place, or whether ^l203
-`204` some man has already moved it elsewhere, cutting under the olive's stump.” ^l204
+`204` some man has already moved it elsewhere, cutting under the olive’s stump.” ^l204
 `205` So he spoke, and her knees and her dear heart went slack where she sat, ^l205
 `206` as she recognized the sure signs that Odysseus had told her; ^l206
 `207` and bursting into tears she ran straight to him, and threw her arms ^l207

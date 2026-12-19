@@ -43,12 +43,12 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `32` but now you talk nonsense like a child. ^l32
 `33` We two ate much hospitality from other men ^l33
 `34` before we came here, hoping that Zeus might some day ^l34
-`35` give us rest from misery. Go, unyoke the strangers' ^l35
+`35` give us rest from misery. Go, unyoke the strangers’ ^l35
 `36` horses, and lead the men in to feast.” ^l36
 `37` So he spoke, and Eteoneus hurried through the hall and called the other ^l37
 `38` busy squires to follow along with him. ^l38
 `39` They loosed the sweating horses from under the yoke ^l39
-`40` and tied them up at the horses' mangers, ^l40
+`40` and tied them up at the horses’ mangers, ^l40
 `41` and threw spelt before them and mixed in white barley, ^l41
 `42` and leaned the chariots against the gleaming walls of the gateway, ^l42
 `43` and led the men into the godlike house. And when they saw it ^l43
@@ -70,7 +70,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `59` Then fair-haired Menelaus greeted the two and said: ^l59
 `60` “Take some food and enjoy it. And afterwards, ^l60
 `61` when you have eaten your meal, we will ask who you are ^l61
-`62` among men; for in you two your parents' line has not been lost, ^l62
+`62` among men; for in you two your parents’ line has not been lost, ^l62
 `63` but you are of the race of men who are kings fostered by Zeus, ^l63
 `64` who hold the sceptre, since low men could not father such as you.” ^l64
 `65` So he spoke, and set before them the fat roast chine of an ox, ^l65
@@ -165,10 +165,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `154` holding up his purple cloak before his eyes.” ^l154
 `155` Then Pisistratus, son of Nestor, answered him: ^l155
 `156` “Menelaus, son of Atreus, fostered by Zeus, leader of the people, ^l156
-`157` this is truly that man's son, as you say. ^l157
+`157` this is truly that man’s son, as you say. ^l157
 `158` But he is modest, and in his heart he feels it would be wrong, ^l158
 `159` coming here for the first time, to make a show of rash talk ^l159
-`160` before you, whose voice we both delight in as if it were a god's. ^l160
+`160` before you, whose voice we both delight in as if it were a god’s. ^l160
 `161` And Nestor, the Gerenian horseman, sent me out ^l161
 `162` to go with him as his guide; for he longed to see you, ^l162
 `163` so that you might advise him with some word or some deed. ^l163
@@ -418,7 +418,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `407` There I will lead you at the first light of dawn ^l407
 `408` and lay you down in a row; and you choose well three ^l408
 `409` companions, the best you have beside your well-benched ships. ^l409
-`410` And I will tell you all the old man's tricks. ^l410
+`410` And I will tell you all the old man’s tricks. ^l410
 `411` First he will count the seals and go over them; ^l411
 `412` and when he has counted them all by fives and looked them over, ^l412
 `413` he will lie down in their midst, like a shepherd among his flocks of sheep. ^l413
@@ -453,7 +453,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `442` of the sea-bred seals oppressed us terribly. ^l442
 `443` For who would lie down beside a beast of the sea? ^l443
 `444` But she herself saved us and thought of a great help: ^l444
-`445` she brought ambrosia and put it under each man's nose, ^l445
+`445` she brought ambrosia and put it under each man’s nose, ^l445
 `446` breathing very sweetly, and it killed the stench of the beast. ^l446
 `447` All morning we waited with enduring hearts, ^l447
 `448` and the seals came out of the sea in crowds. Then they ^l448
@@ -545,7 +545,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `534` He brought him up, not knowing his doom, and killed him ^l534
 `535` after feasting him, as a man kills an ox at the manger. ^l535
 `536` Not one of the companions of the son of Atreus who followed him was left, ^l536
-`537` nor one of Aegisthus' men, but they were killed in the halls.’ ^l537
+`537` nor one of Aegisthus’ men, but they were killed in the halls.’ ^l537
 `538` So he spoke, and my heart was broken, ^l538
 `539` and I wept, sitting on the sand, and my heart ^l539
 `540` no longer wanted to live and see the light of the sun. ^l540
@@ -577,7 +577,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `566` no snow is there, nor heavy winter, nor ever rain, ^l566
 `567` but Ocean always sends up the breezes of the West Wind, ^l567
 `568` blowing clear, to cool men; ^l568
-`569` because you have Helen, and in the gods' eyes you are the son-in-law of Zeus.’ ^l569
+`569` because you have Helen, and in the gods’ eyes you are the son-in-law of Zeus.’ ^l569
 `570` So he spoke, and dived under the surging sea, ^l570
 `571` and I went to the ships with my godlike companions, ^l571
 `572` and my heart was deeply troubled as I went. ^l572
@@ -665,7 +665,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `654` Mentor, or a god, who was like him in every way. ^l654
 `655` But this I wonder at: I saw noble Mentor here ^l655
 `656` yesterday at dawn; yet then he went on board the ship for Pylos.” ^l656
-`657` So he spoke and went off to his father's house, ^l657
+`657` So he spoke and went off to his father’s house, ^l657
 `658` and the proud hearts of both the men were angered. ^l658
 `659` They made the suitors sit down together and stopped their games. ^l659
 `660` And Antinous, son of Eupeithes, spoke among them, ^l660
@@ -722,7 +722,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 04 (Gr
 `711` Then Medon, who had a wise mind, answered her: ^l711
 `712` “I do not know whether some god stirred him, or whether his own ^l712
 `713` heart moved him to go to Pylos, to learn ^l713
-`714` of his father's return, or what fate he has met.” ^l714
+`714` of his father’s return, or what fate he has met.” ^l714
 `715` So he spoke and went away through the house of Odysseus. ^l715
 `716` And heart-destroying grief poured over her, and she could no longer bear ^l716
 `717` to sit on a chair, though there were many in the house, ^l717

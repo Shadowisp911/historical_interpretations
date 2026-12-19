@@ -44,7 +44,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `33` were preparing the feast, roasting meat and putting other pieces on spits. ^l33
 `34` When they saw the strangers they all came crowding up, ^l34
 `35` and greeted them with their hands, and invited them to sit. ^l35
-`36` First Nestor's son Peisistratus came near ^l36
+`36` First Nestor’s son Peisistratus came near ^l36
 `37` and took them both by the hand and seated them at the feast ^l37
 `38` on soft fleeces, on the sands of the sea, ^l38
 `39` beside his brother Thrasymedes and his father. ^l39
@@ -60,7 +60,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `49` But he is younger, about my own age, ^l49
 `50` so I will give the golden cup to you first.” ^l50
 `51` So he spoke, and put the cup of sweet wine into her hand. ^l51
-`52` And Athena was glad at the man's good sense and fairness, ^l52
+`52` And Athena was glad at the man’s good sense and fairness, ^l52
 `53` because he had given the golden cup to her first, ^l53
 `54` and at once she prayed earnestly to lord Poseidon: ^l54
 `55` “Hear me, Poseidon, Earth-holder, and do not refuse ^l55
@@ -90,7 +90,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `79` “Nestor, son of Neleus, great glory of the Achaeans, ^l79
 `80` you ask where we are from, and I will tell you. ^l80
 `81` We have come from Ithaca, under Mount Neion. ^l81
-`82` The business I speak of is my own, not the people's. ^l82
+`82` The business I speak of is my own, not the people’s. ^l82
 `83` I am following the wide report of my father, in case I may hear something, ^l83
 `84` of noble Odysseus, the patient-hearted, who once, they say, ^l84
 `85` fought at your side and sacked the city of the Trojans. ^l85
@@ -205,7 +205,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `194` how he came home, and how Aegisthus planned his bitter death. ^l194
 `195` But he paid for it miserably. ^l195
 `196` So it is a good thing for a man who dies to leave a son behind, ^l196
-`197` since that son too took vengeance on his father's killer, ^l197
+`197` since that son too took vengeance on his father’s killer, ^l197
 `198` crafty Aegisthus, who had killed his famous father. ^l198
 `199` And you, my friend, for I see that you are tall and handsome, ^l199
 `200` be brave, so that men to come may speak well of you too.” ^l200
@@ -220,7 +220,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `209` and for my father. Now I must simply endure.” ^l209
 `210` Then Gerenian Nestor, the horseman, answered him: ^l210
 `211` “My friend, since you remind me of this and speak of it, ^l211
-`212` they say that many suitors, for your mother's sake, ^l212
+`212` they say that many suitors, for your mother’s sake, ^l212
 `213` are plotting evil in your halls against your will. ^l213
 `214` Tell me, do you submit to it willingly, or do the people ^l214
 `215` throughout the land hate you, following the voice of a god? ^l215
@@ -315,7 +315,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `305` For seven years he ruled over Mycenae, rich in gold, ^l305
 `304` after killing the son of Atreus, and the people were kept down under him. ^l304
 `306` But in the eighth year, to his ruin, noble Orestes came back ^l306
-`307` from Athens and killed his father's murderer, ^l307
+`307` from Athens and killed his father’s murderer, ^l307
 `308` crafty Aegisthus, who had killed his famous father. ^l308
 `309` And when he had killed him, he gave the Argives a funeral feast ^l309
 `310` for his hateful mother and for the coward Aegisthus. ^l310
@@ -434,7 +434,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `423` Let one go to the black ship of great-hearted Telemachus ^l423
 `424` and bring all his companions, and leave only two. ^l424
 `425` And let another tell the goldsmith Laerces ^l425
-`426` to come here, to pour gold round the heifer's horns. ^l426
+`426` to come here, to pour gold round the heifer’s horns. ^l426
 `427` The rest of you stay here together, and tell the maids ^l427
 `428` inside to prepare a feast throughout the glorious house, ^l428
 `429` and bring seats and firewood, and fetch clear water.” ^l429
@@ -446,7 +446,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `435` with which he worked the gold. And Athena came ^l435
 `436` to receive the sacrifice. The old horseman Nestor ^l436
 `437` gave the gold, and the smith worked it skilfully ^l437
-`438` and poured it round the heifer's horns, so that the goddess would be glad to see the offering. ^l438
+`438` and poured it round the heifer’s horns, so that the goddess would be glad to see the offering. ^l438
 `439` Stratius and noble Echephron led the heifer by the horns. ^l439
 `440` Aretus came from the storeroom bringing water for their hands ^l440
 `441` in a basin decorated with flowers, and in the other hand he held the barley grains ^l441
@@ -456,10 +456,10 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `445` began the rite with the washing water and the barley grains, and prayed earnestly ^l445
 `446` to Athena as he began, throwing hairs from the head into the fire. ^l446
 `447` And when they had prayed and thrown the barley grains, ^l447
-`448` at once Nestor's son, high-spirited Thrasymedes, ^l448
+`448` at once Nestor’s son, high-spirited Thrasymedes, ^l448
 `449` stood close and struck. The axe cut through the sinews ^l449
-`450` of the neck and loosed the heifer's strength, and the women raised the sacred cry, ^l450
-`451` Nestor's daughters and his sons' wives and his revered wife, ^l451
+`450` of the neck and loosed the heifer’s strength, and the women raised the sacred cry, ^l450
+`451` Nestor’s daughters and his sons’ wives and his revered wife, ^l451
 `452` Eurydice, the eldest of the daughters of Clymenus. ^l452
 `453` Then the men lifted the heifer from the broad-wayed earth ^l453
 `454` and held her, and Peisistratus, leader of men, cut her throat. ^l454
@@ -490,7 +490,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 03 (Gr
 `479` The housekeeper put in bread and wine ^l479
 `480` and other food, such as kings nurtured by Zeus eat. ^l480
 `481` Telemachus stepped up into the beautiful chariot, ^l481
-`482` and beside him Nestor's son Peisistratus, leader of men, ^l482
+`482` and beside him Nestor’s son Peisistratus, leader of men, ^l482
 `483` climbed into the chariot and took the reins in his hands. ^l483
 `484` He touched the horses with the whip to start them, and the pair flew willingly ^l484
 `485` into the plain, and left the steep city of Pylos behind. ^l485

@@ -27,7 +27,7 @@ For already her father and her brothers are urging her
 to marry Eurymachus; for he outdoes all the suitors  
 with his gifts, and has been raising his bride-price.  
 See that she does not carry some treasure out of the house against your will.  
-You know what kind of heart is in a woman's breast:  
+You know what kind of heart is in a woman’s breast:  
 she wants to build up the house of the man who marries her,  
 and of her former children and the husband of her youth  
 she no longer thinks, once he is dead, nor asks about them.  
@@ -147,7 +147,7 @@ the silver one; and Helen of the lovely cheeks stood by
 holding the robe in her hands, and spoke and called him by name:  
 
 “I too give you this gift, dear child,  
-a keepsake of Helen's hands, for the time of your longed-for marriage,  
+a keepsake of Helen’s hands, for the time of your longed-for marriage,  
 for your wife to wear; until then let it lie  
 in the hall with your dear mother. And may you arrive happily  
 at your well-built house and your native land.”  
@@ -232,7 +232,7 @@ and then Telemachus spoke to the son of Nestor:
 
 “Son of Nestor, would you promise to do  
 what I ask of you? We call ourselves friends from of old  
-because of our fathers' friendship, and we are the same age too;  
+because of our fathers’ friendship, and we are the same age too;  
 and this journey will bring us still closer in mind.  
 Do not take me past my ship, cherished by Zeus, but leave me there,  
 so that the old man does not keep me in his house against my will  
@@ -289,7 +289,7 @@ Antiphates fathered great-hearted Oicles,
 and Oicles fathered Amphiaraus, rouser of armies,  
 whom aegis-bearing Zeus and Apollo loved in their hearts  
 with every kind of love; but he did not reach the threshold of old age,  
-but died at Thebes because of a woman's bribe.  
+but died at Thebes because of a woman’s bribe.  
 His sons were Alcmaon and Amphilochus.  
 
 Mantius in turn fathered Polypheides and Cleitus;  
@@ -443,7 +443,7 @@ or deed, since disaster has fallen on the house,
 these arrogant men; and the servants badly want  
 to speak face to face with their mistress and hear all the news,  
 and to eat and drink, and then also to carry something back  
-to the fields, the kind of thing that always warms a servant's heart.”  
+to the fields, the kind of thing that always warms a servant’s heart.”  
 
 Then resourceful Odysseus answered him:  
 
@@ -454,7 +454,7 @@ was the city of wide streets sacked
 where your father and lady mother lived,  
 or did hostile men find you alone with the sheep or the cattle,  
 take you in their ships, and sell you  
-to this man's house, and he paid a good price?”  
+to this man’s house, and he paid a good price?”  
 
 Then the swineherd, leader of men, said to him:  
 
@@ -463,11 +463,11 @@ listen now in silence and enjoy yourself, and drink your wine
 as you sit here. These nights are endless; there is time to sleep,  
 and time to listen and enjoy it; you need not  
 go to bed before it is time; too much sleep is a weariness.  
-As for the others, whoever's heart and spirit bids him,  
+As for the others, whoever’s heart and spirit bids him,  
 let him go out and sleep; and at dawn  
-let him have breakfast and follow our master's pigs.  
+let him have breakfast and follow our master’s pigs.  
 But let us two in the hut drink and eat  
-and take pleasure in each other's grim sorrows,  
+and take pleasure in each other’s grim sorrows,  
 remembering them; for a man takes pleasure even in his pains afterward,  
 when he has suffered a great deal and wandered far.  
 So I will tell you what you ask and question me about.  
@@ -487,7 +487,7 @@ Ctesius son of Ormenus, like the immortals.
 
 There came Phoenicians, men famous for their ships,  
 greedy traders, bringing countless trinkets in their black ship.  
-There was a Phoenician woman in my father's house,  
+There was a Phoenician woman in my father’s house,  
 tall and beautiful and skilled in splendid handiwork;  
 and the crafty Phoenicians led her astray.  
 As she was washing clothes, one of them first lay with her by the hollow ship  
@@ -499,7 +499,7 @@ and she at once pointed out the high-roofed house of my father:
 and I am the daughter of Arybas, who had wealth in streams;  
 but Taphian pirates seized me  
 as I was coming in from the fields, and brought me here and sold me  
-to this man's house; and he paid a good price.’  
+to this man’s house; and he paid a good price.’  
 Then the man who had lain with her in secret said to her:  
 ‘Then would you come back home again with us,  
 to see the high-roofed house of your father and mother,  
@@ -529,7 +529,7 @@ and they stayed among us there for a whole year
 and acquired many goods in their hollow ship.  
 But when the hollow ship was loaded for them to sail,  
 they sent a messenger to bring the woman word.  
-A cunning man came to my father's house  
+A cunning man came to my father’s house  
 with a golden necklace strung with amber beads.  
 In the hall the serving women and my lady mother  
 were handling it and gazing at it,  

@@ -36,13 +36,13 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `25` Ithaca itself lies low, furthest out to sea ^l25
 `26` toward the darkness, and the others lie apart toward the dawn and the sun; ^l26
 `27` it is rugged, but a good nurse of young men; I for one ^l27
-`28` can see nothing sweeter than one's own land. ^l28
+`28` can see nothing sweeter than one’s own land. ^l28
 `29` Calypso, the bright goddess, kept me there with her ^l29
 `30` in her hollow caves, longing for me to be her husband; ^l30
 `31` and in the same way Circe held me back in her halls, ^l31
 `32` the cunning woman of Aeaea, longing for me to be her husband. ^l32
 `33` But they could never persuade the heart in my chest. ^l33
-`34` So nothing is sweeter than one's own land and parents, ^l34
+`34` So nothing is sweeter than one’s own land and parents, ^l34
 `35` even if a man lives far away in a rich house ^l35
 `36` in a foreign land, far from his parents. ^l36
 `37` But come, let me tell you too of my homecoming full of troubles, ^l37
@@ -146,7 +146,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `135` at harvest-time, since the soil underneath is very rich. ^l135
 `136` And there is a harbour with good anchorage, where there is no need of a mooring-rope, ^l136
 `137` or of casting anchor-stones or tying stern-cables, ^l137
-`138` but you can beach your ship and stay until the sailors' ^l138
+`138` but you can beach your ship and stay until the sailors’ ^l138
 `139` hearts urge them on and the winds blow. ^l139
 `140` At the head of the harbour bright water flows, ^l140
 `141` a spring under a cave; and poplars grow around it. ^l141
@@ -392,7 +392,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `381` stood round me; and some god breathed great courage into us. ^l381
 `382` They took the stake of olive-wood, sharp at the end, ^l382
 `383` and thrust it into his eye, while I leaned on it from above ^l383
-`384` and twirled it round, as a man bores a ship's timber ^l384
+`384` and twirled it round, as a man bores a ship’s timber ^l384
 `385` with a drill, and others below keep it spinning with a strap, ^l385
 `386` holding it at either end, and it runs round without stopping; ^l386
 `387` so we took the fire-hardened stake and twirled it round ^l387
@@ -461,7 +461,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `450` with long strides, and the first to reach the streams of the rivers, ^l450
 `451` and the first to want to go back to the fold ^l451
 `452` in the evening; but now you are the very last. Surely you are grieving ^l452
-`453` for your master's eye, which a wicked man has blinded ^l453
+`453` for your master’s eye, which a wicked man has blinded ^l453
 `454` with his miserable companions, after overpowering my wits with wine, ^l454
 `455` Nobody, who I say has not yet escaped destruction. ^l455
 `456` If only you could think as I do and could speak, ^l456
@@ -481,9 +481,9 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `470` the many fleecy sheep on board and sail away over the salt water. ^l470
 `471` They quickly went on board and sat down at the oarlocks, ^l471
 `472` and sitting in order they struck the grey sea with their oars. ^l472
-`473` But when I was as far off as a man's shout can carry, ^l473
+`473` But when I was as far off as a man’s shout can carry, ^l473
 `474` then I called out to the Cyclops with mocking words: ^l474
-`475` ‘Cyclops, so it was not a weakling's companions after all ^l475
+`475` ‘Cyclops, so it was not a weakling’s companions after all ^l475
 `476` that you were going to eat in your hollow cave by brute force. ^l476
 `477` Your evil deeds were bound to catch up with you, ^l477
 `478` cruel one, since you did not shrink from eating your guests ^l478
@@ -506,7 +506,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `495` Just now he threw his missile into the sea and drove the ship ^l495
 `496` back to the land, and we thought we would die there. ^l496
 `497` If he had heard any one of us make a sound or speak, ^l497
-`498` he would have smashed our heads and our ship's timbers ^l498
+`498` he would have smashed our heads and our ship’s timbers ^l498
 `499` with a jagged rock; he throws so far.’ ^l499
 `500` So they spoke, but they did not persuade my great heart, ^l500
 `501` and I answered him again with angry heart: ^l501
@@ -556,7 +556,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 09 (Gr
 `545` sat grieving, always waiting for us. ^l545
 `546` When we came there we beached our ship on the sand, ^l546
 `547` and went ashore ourselves on the beach of the sea. ^l547
-`548` We took the Cyclops' flocks out of the hollow ship ^l548
+`548` We took the Cyclops’ flocks out of the hollow ship ^l548
 `549` and divided them, so that no one might go without his fair share because of me. ^l549
 `550` And my well-greaved companions gave the ram to me alone, ^l550
 `551` as a special gift when the flocks were divided; and on the shore ^l551

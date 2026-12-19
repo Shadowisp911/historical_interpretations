@@ -95,9 +95,9 @@ Then thoughtful Telemachus answered him:
 how can I welcome this stranger into my house?  
 I am young myself, and do not yet trust my hands  
 to defend me against a man who attacks first;  
-and my mother's heart is divided in her breast,  
+and my mother’s heart is divided in her breast,  
 whether to stay here with me and look after the house,  
-respecting her husband's bed and the voice of the people,  
+respecting her husband’s bed and the voice of the people,  
 or to go off now with whoever is the best of the Achaeans  
 who courts her in the halls and offers the most gifts.  
 But as for this stranger, since he has come to your house,  
@@ -179,7 +179,7 @@ Then thoughtful Telemachus answered him:
 
 “It is sadder, but still we will leave him, grieved as we are;  
 for if mortals could have everything for the choosing,  
-we would choose first the day of my father's homecoming.  
+we would choose first the day of my father’s homecoming.  
 No, give your message and come back, and do not wander through the fields  
 after him; but tell my mother  
 to send the housekeeper, her maid, as quickly as she can,  
@@ -358,7 +358,7 @@ if you are truly my son and of our blood,
 let no one hear that Odysseus is home,  
 let Laertes not know it, nor the swineherd,  
 nor anyone of the household, nor Penelope herself,  
-but let you and me alone find out the women's attitude;  
+but let you and me alone find out the women’s attitude;  
 and we might also test some of the serving men,  
 to see who honors us and fears us in his heart,  
 and who cares nothing and slights you, such a man as you are.”  
@@ -453,7 +453,7 @@ or on the road; and let us take his livelihood and his possessions ourselves,
 dividing them fairly among us, and the house  
 we can give to his mother to keep, and to whoever marries her.  
 But if this plan does not please you, and you would rather  
-he lived and kept all his father's goods,  
+he lived and kept all his father’s goods,  
 then let us not gather here any longer and devour  
 his abundant, heart-pleasing wealth, but let each man from his own hall  
 court her and seek her with bride-gifts; and then she  
@@ -556,9 +556,9 @@ and it was loaded with shields and two-edged spears;
 and I thought it was them, but I do not know.”  
 
 So he spoke, and the strong and holy Telemachus smiled,  
-glancing at his father, but he kept out of the swineherd's sight.  
+glancing at his father, but he kept out of the swineherd’s sight.  
 
 When they had finished the work and prepared the meal,  
-they feasted, and no one's heart lacked a fair share of the feast.  
+they feasted, and no one’s heart lacked a fair share of the feast.  
 But when they had put away the desire for drink and food,  
 they thought of rest and took the gift of sleep.  

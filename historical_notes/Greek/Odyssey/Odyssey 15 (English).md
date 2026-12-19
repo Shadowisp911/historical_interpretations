@@ -28,7 +28,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `17` to marry Eurymachus; for he outdoes all the suitors ^l17
 `18` with his gifts, and has been raising his bride-price. ^l18
 `19` See that she does not carry some treasure out of the house against your will. ^l19
-`20` You know what kind of heart is in a woman's breast: ^l20
+`20` You know what kind of heart is in a woman’s breast: ^l20
 `21` she wants to build up the house of the man who marries her, ^l21
 `22` and of her former children and the husband of her youth ^l22
 `23` she no longer thinks, once he is dead, nor asks about them. ^l23
@@ -134,7 +134,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `123` the silver one; and Helen of the lovely cheeks stood by ^l123
 `124` holding the robe in her hands, and spoke and called him by name: ^l124
 `125` “I too give you this gift, dear child, ^l125
-`126` a keepsake of Helen's hands, for the time of your longed-for marriage, ^l126
+`126` a keepsake of Helen’s hands, for the time of your longed-for marriage, ^l126
 `127` for your wife to wear; until then let it lie ^l127
 `128` in the hall with your dear mother. And may you arrive happily ^l128
 `129` at your well-built house and your native land.” ^l129
@@ -205,7 +205,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `194` and then Telemachus spoke to the son of Nestor: ^l194
 `195` “Son of Nestor, would you promise to do ^l195
 `196` what I ask of you? We call ourselves friends from of old ^l196
-`197` because of our fathers' friendship, and we are the same age too; ^l197
+`197` because of our fathers’ friendship, and we are the same age too; ^l197
 `198` and this journey will bring us still closer in mind. ^l198
 `199` Do not take me past my ship, cherished by Zeus, but leave me there, ^l199
 `200` so that the old man does not keep me in his house against my will ^l200
@@ -255,7 +255,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `244` and Oicles fathered Amphiaraus, rouser of armies, ^l244
 `245` whom aegis-bearing Zeus and Apollo loved in their hearts ^l245
 `246` with every kind of love; but he did not reach the threshold of old age, ^l246
-`247` but died at Thebes because of a woman's bribe. ^l247
+`247` but died at Thebes because of a woman’s bribe. ^l247
 `248` His sons were Alcmaon and Amphilochus. ^l248
 `249` Mantius in turn fathered Polypheides and Cleitus; ^l249
 `250` but golden-throned Dawn carried off Cleitus ^l250
@@ -387,7 +387,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `376` these arrogant men; and the servants badly want ^l376
 `377` to speak face to face with their mistress and hear all the news, ^l377
 `378` and to eat and drink, and then also to carry something back ^l378
-`379` to the fields, the kind of thing that always warms a servant's heart.” ^l379
+`379` to the fields, the kind of thing that always warms a servant’s heart.” ^l379
 `380` Then resourceful Odysseus answered him: ^l380
 `381` “Ah, then, you were very small, swineherd Eumaeus, ^l381
 `382` when you were carried far from your country and your parents. ^l382
@@ -396,18 +396,18 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `385` where your father and lady mother lived, ^l385
 `386` or did hostile men find you alone with the sheep or the cattle, ^l386
 `387` take you in their ships, and sell you ^l387
-`388` to this man's house, and he paid a good price?” ^l388
+`388` to this man’s house, and he paid a good price?” ^l388
 `389` Then the swineherd, leader of men, said to him: ^l389
 `390` “Stranger, since you ask and question me about this, ^l390
 `391` listen now in silence and enjoy yourself, and drink your wine ^l391
 `392` as you sit here. These nights are endless; there is time to sleep, ^l392
 `393` and time to listen and enjoy it; you need not ^l393
 `394` go to bed before it is time; too much sleep is a weariness. ^l394
-`395` As for the others, whoever's heart and spirit bids him, ^l395
+`395` As for the others, whoever’s heart and spirit bids him, ^l395
 `396` let him go out and sleep; and at dawn ^l396
-`397` let him have breakfast and follow our master's pigs. ^l397
+`397` let him have breakfast and follow our master’s pigs. ^l397
 `398` But let us two in the hut drink and eat ^l398
-`399` and take pleasure in each other's grim sorrows, ^l399
+`399` and take pleasure in each other’s grim sorrows, ^l399
 `400` remembering them; for a man takes pleasure even in his pains afterward, ^l400
 `401` when he has suffered a great deal and wandered far. ^l401
 `402` So I will tell you what you ask and question me about. ^l402
@@ -425,7 +425,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `414` Ctesius son of Ormenus, like the immortals. ^l414
 `415` There came Phoenicians, men famous for their ships, ^l415
 `416` greedy traders, bringing countless trinkets in their black ship. ^l416
-`417` There was a Phoenician woman in my father's house, ^l417
+`417` There was a Phoenician woman in my father’s house, ^l417
 `418` tall and beautiful and skilled in splendid handiwork; ^l418
 `419` and the crafty Phoenicians led her astray. ^l419
 `420` As she was washing clothes, one of them first lay with her by the hollow ship ^l420
@@ -437,7 +437,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `426` and I am the daughter of Arybas, who had wealth in streams; ^l426
 `427` but Taphian pirates seized me ^l427
 `428` as I was coming in from the fields, and brought me here and sold me ^l428
-`429` to this man's house; and he paid a good price.’ ^l429
+`429` to this man’s house; and he paid a good price.’ ^l429
 `430` Then the man who had lain with her in secret said to her: ^l430
 `431` ‘Then would you come back home again with us, ^l431
 `432` to see the high-roofed house of your father and mother, ^l432
@@ -467,7 +467,7 @@ A plain English translation made directly from Allen's Greek in [[Odyssey 15 (Gr
 `456` and acquired many goods in their hollow ship. ^l456
 `457` But when the hollow ship was loaded for them to sail, ^l457
 `458` they sent a messenger to bring the woman word. ^l458
-`459` A cunning man came to my father's house ^l459
+`459` A cunning man came to my father’s house ^l459
 `460` with a golden necklace strung with amber beads. ^l460
 `461` In the hall the serving women and my lady mother ^l461
 `462` were handling it and gazing at it, ^l462

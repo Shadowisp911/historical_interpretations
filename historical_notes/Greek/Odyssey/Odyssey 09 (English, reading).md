@@ -34,13 +34,13 @@ Dulichium and Same and wooded Zacynthus.
 Ithaca itself lies low, furthest out to sea  
 toward the darkness, and the others lie apart toward the dawn and the sun;  
 it is rugged, but a good nurse of young men; I for one  
-can see nothing sweeter than one's own land.  
+can see nothing sweeter than one’s own land.  
 Calypso, the bright goddess, kept me there with her  
 in her hollow caves, longing for me to be her husband;  
 and in the same way Circe held me back in her halls,  
 the cunning woman of Aeaea, longing for me to be her husband.  
 But they could never persuade the heart in my chest.  
-So nothing is sweeter than one's own land and parents,  
+So nothing is sweeter than one’s own land and parents,  
 even if a man lives far away in a rich house  
 in a foreign land, far from his parents.  
 But come, let me tell you too of my homecoming full of troubles,  
@@ -150,7 +150,7 @@ There is level ploughland; they would always reap a deep crop
 at harvest-time, since the soil underneath is very rich.  
 And there is a harbour with good anchorage, where there is no need of a mooring-rope,  
 or of casting anchor-stones or tying stern-cables,  
-but you can beach your ship and stay until the sailors'  
+but you can beach your ship and stay until the sailors’  
 hearts urge them on and the winds blow.  
 At the head of the harbour bright water flows,  
 a spring under a cave; and poplars grow around it.  
@@ -405,7 +405,7 @@ then I brought it near out of the fire, and my companions
 stood round me; and some god breathed great courage into us.  
 They took the stake of olive-wood, sharp at the end,  
 and thrust it into his eye, while I leaned on it from above  
-and twirled it round, as a man bores a ship's timber  
+and twirled it round, as a man bores a ship’s timber  
 with a drill, and others below keep it spinning with a strap,  
 holding it at either end, and it runs round without stopping;  
 so we took the fire-hardened stake and twirled it round  
@@ -476,7 +476,7 @@ but you were always far the first to graze on the tender flowers of the grass,
 with long strides, and the first to reach the streams of the rivers,  
 and the first to want to go back to the fold  
 in the evening; but now you are the very last. Surely you are grieving  
-for your master's eye, which a wicked man has blinded  
+for your master’s eye, which a wicked man has blinded  
 with his miserable companions, after overpowering my wits with wine,  
 Nobody, who I say has not yet escaped destruction.  
 If only you could think as I do and could speak,  
@@ -496,9 +496,9 @@ with my brows to stop; and I told them quickly to put
 the many fleecy sheep on board and sail away over the salt water.  
 They quickly went on board and sat down at the oarlocks,  
 and sitting in order they struck the grey sea with their oars.  
-But when I was as far off as a man's shout can carry,  
+But when I was as far off as a man’s shout can carry,  
 then I called out to the Cyclops with mocking words:  
-‘Cyclops, so it was not a weakling's companions after all  
+‘Cyclops, so it was not a weakling’s companions after all  
 that you were going to eat in your hollow cave by brute force.  
 Your evil deeds were bound to catch up with you,  
 cruel one, since you did not shrink from eating your guests  
@@ -521,7 +521,7 @@ tried to stop me, one after another, with gentle words:
 Just now he threw his missile into the sea and drove the ship  
 back to the land, and we thought we would die there.  
 If he had heard any one of us make a sound or speak,  
-he would have smashed our heads and our ship's timbers  
+he would have smashed our heads and our ship’s timbers  
 with a jagged rock; he throws so far.’  
 So they spoke, but they did not persuade my great heart,  
 and I answered him again with angry heart:  
@@ -571,7 +571,7 @@ our well-benched ships were waiting all together, and round them our companions
 sat grieving, always waiting for us.  
 When we came there we beached our ship on the sand,  
 and went ashore ourselves on the beach of the sea.  
-We took the Cyclops' flocks out of the hollow ship  
+We took the Cyclops’ flocks out of the hollow ship  
 and divided them, so that no one might go without his fair share because of me.  
 And my well-greaved companions gave the ram to me alone,  
 as a special gift when the flocks were divided; and on the shore  
