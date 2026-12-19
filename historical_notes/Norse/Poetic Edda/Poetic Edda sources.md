@@ -59,3 +59,7 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 18 Fáfnismál (The Sayings of Fafnir): [[18 Fáfnismál (English, reading)|reading version]] · [[18 Fáfnismál (English)|numbered]] · [[18 Fáfnismál (Old Norse)|Old Norse]]
 - 19 Sigrdrífumál (The Sayings of Sigrdrifa): [[19 Sigrdrífumál (English, reading)|reading version]] · [[19 Sigrdrífumál (English)|numbered]] · [[19 Sigrdrífumál (Old Norse)|Old Norse]]
 - 20 Brot af Sigurðarkviðu (Fragment of a Poem of Sigurd): [[20 Brot af Sigurðarkviðu (English, reading)|reading version]] · [[20 Brot af Sigurðarkviðu (English)|numbered]] · [[20 Brot af Sigurðarkviðu (Old Norse)|Old Norse]]
+- 21 Guðrúnarkviða I (The First Poem of Gudrun): [[21 Guðrúnarkviða I (English, reading)|reading version]] · [[21 Guðrúnarkviða I (English)|numbered]] · [[21 Guðrúnarkviða I (Old Norse)|Old Norse]]
+- 22 Sigurðarkviða in skamma (The Short Poem of Sigurd): [[22 Sigurðarkviða in skamma (English, reading)|reading version]] · [[22 Sigurðarkviða in skamma (English)|numbered]] · [[22 Sigurðarkviða in skamma (Old Norse)|Old Norse]]
+- 23 Helreið Brynhildar (Brynhild's Ride to Hel): [[23 Helreið Brynhildar (English, reading)|reading version]] · [[23 Helreið Brynhildar (English)|numbered]] · [[23 Helreið Brynhildar (Old Norse)|Old Norse]]
+- 24 Dráp Niflunga (The Killing of the Niflungs): [[24 Dráp Niflunga (English, reading)|reading version]] · [[24 Dráp Niflunga (English)|numbered]] · [[24 Dráp Niflunga (Old Norse)|Old Norse]]
