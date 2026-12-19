@@ -50,3 +50,6 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 9 Þrymskviða (The Poem of Thrym): [[09 Þrymskviða (English, reading)|reading version]] · [[09 Þrymskviða (English)|numbered]] · [[09 Þrymskviða (Old Norse)|Old Norse]]
 - 10 Völundarkviða (The Poem of Volund): [[10 Völundarkviða (English, reading)|reading version]] · [[10 Völundarkviða (English)|numbered]] · [[10 Völundarkviða (Old Norse)|Old Norse]]
 - 11 Alvíssmál (The Sayings of Alvis): [[11 Alvíssmál (English, reading)|reading version]] · [[11 Alvíssmál (English)|numbered]] · [[11 Alvíssmál (Old Norse)|Old Norse]]
+- 12 Helgakviða Hundingsbana I (The First Poem of Helgi Hundingsbani): [[12 Helgakviða Hundingsbana I (English, reading)|reading version]] · [[12 Helgakviða Hundingsbana I (English)|numbered]] · [[12 Helgakviða Hundingsbana I (Old Norse)|Old Norse]]
+- 13 Helgakviða Hjörvarðssonar (The Poem of Helgi Hiorvardsson): [[13 Helgakviða Hjörvarðssonar (English, reading)|reading version]] · [[13 Helgakviða Hjörvarðssonar (English)|numbered]] · [[13 Helgakviða Hjörvarðssonar (Old Norse)|Old Norse]]
+- 14 Helgakviða Hundingsbana II (The Second Poem of Helgi Hundingsbani): [[14 Helgakviða Hundingsbana II (English, reading)|reading version]] · [[14 Helgakviða Hundingsbana II (English)|numbered]] · [[14 Helgakviða Hundingsbana II (Old Norse)|Old Norse]]

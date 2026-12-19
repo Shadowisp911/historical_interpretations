@@ -28,7 +28,7 @@ META = json.load(open(os.path.join(HERE, 'poems.json'), encoding='utf-8'))
 
 def parse(path):
     """Return (title, items): ('page', n) | ('stanza', num, lines, {line_index: page}) | ('prose', text) | ('rule',)"""
-    title, items, cur = None, [], None
+    title, items, cur, unnum = None, [], None, 0
     def close():
         nonlocal cur
         if cur:
@@ -51,6 +51,9 @@ def parse(path):
             close(); items.append(('rule',)); continue
         if line.startswith('> '):
             close(); items.append(('prose', line[2:])); continue
+        if line.startswith('~ '):   # unnumbered verse (e.g. lines quoted inside prose)
+            close(); unnum += 1; cur = [f'v{unnum}', [], []]; line = line[2:]
+            cur[1].append(line); continue
         m = re.match(r'^(\d+[a-z]?) (.*)$', line)
         if m:
             close(); cur = [m.group(1), [], []]; line = m.group(2)
@@ -85,10 +88,11 @@ def build(code, outdir):
     stem = f'{n:02d} {name}'
     pages = [it[1] for it in items if it[0] == 'page'] + [int(x) for it in items if it[0] == 'prose' for x in re.findall(r'\{@p (\d+)\}', it[1])] + [p for it in items if it[0] == 'stanza' for p in it[3].values()]
     stanzas = [it for it in items if it[0] == 'stanza']
+    nstanzas = len([s for s in stanzas if not s[1].startswith('v')])
     # Old Norse note
     L = ['---', f'poem: "{name}"', f'neckel_title: "{title}"', f'number: {n}',
          'base_text: "Gustav Neckel, Edda (Heidelberg, 1914), vol. I"',
-         f'neckel_pages: "{min(pages)}–{max(pages)}"', f'stanzas: {len(stanzas)}', '---', '',
+         f'neckel_pages: "{min(pages)}–{max(pages)}"', f'stanzas: {nstanzas}', '---', '',
          f'# {name}: Old Norse text', '',
          f"Neckel's text of *{title}* as printed in his 1914 edition, typed from the scans and checked against them page by page. "
          "Stanza numbers are Neckel's (he leaves out or moves a few stanzas of the manuscript, so some numbers are missing or out of order). "
@@ -110,8 +114,11 @@ def build(code, outdir):
                 if k in breaks:
                     out.append(f'*{page_link(breaks[k])}*')
                 out.append(fmt_norse(ln))
-            out[0] = f'**{num}** ' + out[0]
-            L.append('  \n'.join(out) + f' ^s{num}'); L.append('')
+            if num.startswith('v'):
+                L.append('  \n'.join(out) + f' ^{num}'); L.append('')
+            else:
+                out[0] = f'**{num}** ' + out[0]
+                L.append('  \n'.join(out) + f' ^s{num}'); L.append('')
     open(os.path.join(outdir, 'Old Norse text', stem + ' (Old Norse).md'), 'w', encoding='utf-8').write('\n'.join(L).rstrip() + '\n')
     if eng is None:
         return
@@ -140,7 +147,10 @@ def build(code, outdir):
             A += [text, '']; B += [text, '']
         elif it[0] == 'stanza':
             lines = [l.replace(' | ', ' ') for l in eng.get(it[1], ['[not yet translated]'])]
-            A.append(f'**{it[1]}** ' + '  \n'.join(lines) + f' ^s{it[1]}'); A.append('')
+            if it[1].startswith('v'):
+                A.append('  \n'.join(lines) + f' ^{it[1]}'); A.append('')
+            else:
+                A.append(f'**{it[1]}** ' + '  \n'.join(lines) + f' ^s{it[1]}'); A.append('')
             B.append('  \n'.join(lines)); B.append('')
     if pi != len(eprose):
         print(code, 'prose paragraphs: Old Norse', pi, 'English', len(eprose))
