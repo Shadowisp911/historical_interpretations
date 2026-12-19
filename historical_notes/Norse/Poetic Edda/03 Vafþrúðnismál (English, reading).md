@@ -5,7 +5,7 @@ number: 3
 
 # Vafþrúðnismál (The Lay of Vafthrudnir)
 
-*Reading version. The same translation as [[03 Vafþrúðnismál (English)]], without stanza numbers.*
+*Reading version. The same translation as [[03 Vafþrúðnismál (English)]], without stanza numbers. Plain English spellings of the names: [[00 Name key]].*
 
 "Advise me now, Frigg, since I have a mind to go  
 to visit Vafþrúðnir!  

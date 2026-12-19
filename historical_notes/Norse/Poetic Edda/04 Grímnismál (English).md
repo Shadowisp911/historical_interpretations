@@ -7,7 +7,7 @@ translator: "Claude, for this project"
 
 # Grímnismál (The Lay of Grimnir)
 
-A plain English translation made directly from Neckel's Old Norse in [[04 Grímnismál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.
+A plain English translation made directly from Neckel's Old Norse in [[04 Grímnismál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes. Names are in Old Norse; [[00 Name key]] gives their plain English spellings.
 
 **About the sons of King Hrauðungr.** King Hrauðungr had two sons; one was called Agnarr, and the other Geirröðr. Agnarr was ten winters old, and Geirröðr eight. The two of them rowed out in a boat with their fishing lines to catch small fish. The wind drove them out to sea. In the dark of night they were wrecked on a shore, and went up on land; they found a poor farmer. There they stayed the winter. The old woman fostered Agnarr, and the old man fostered Geirröðr and taught him cunning.
 

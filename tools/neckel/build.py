@@ -127,9 +127,10 @@ def build(code, outdir):
             'translator: "Claude, for this project"', '---', '']
     A = head + [f'# {name} ({meta["english"]})', '',
                 f"A plain English translation made directly from Neckel's Old Norse in [[{stem} (Old Norse)]], "
-                "stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.", '']
+                "stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes. "
+                "Names are in Old Norse; [[00 Name key]] gives their plain English spellings.", '']
     B = head[:3] + ['---', '', f'# {name} ({meta["english"]})', '',
-                    f'*Reading version. The same translation as [[{stem} (English)]], without stanza numbers.*', '']
+                    f'*Reading version. The same translation as [[{stem} (English)]], without stanza numbers. Plain English spellings of the names: [[00 Name key]].*', '']
     pi = 0
     for it in items:   # follow the Old Norse layout: rules, prose and stanzas
         if it[0] == 'rule':

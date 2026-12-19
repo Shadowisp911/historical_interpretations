@@ -43,3 +43,5 @@ A plain English translation made directly from Neckel's Old Norse, with no schol
 - 2 Hávamál (The Sayings of the High One): [[02 Hávamál (English, reading)|reading version]] · [[02 Hávamál (English)|numbered]] · [[02 Hávamál (Old Norse)|Old Norse]]
 - 3 Vafþrúðnismál (The Lay of Vafthrudnir): [[03 Vafþrúðnismál (English, reading)|reading version]] · [[03 Vafþrúðnismál (English)|numbered]] · [[03 Vafþrúðnismál (Old Norse)|Old Norse]]
 - 4 Grímnismál (The Lay of Grimnir): [[04 Grímnismál (English, reading)|reading version]] · [[04 Grímnismál (English)|numbered]] · [[04 Grímnismál (Old Norse)|Old Norse]]
+- 5 Skírnismál (Skirnir's Journey): [[05 Skírnismál (English, reading)|reading version]] · [[05 Skírnismál (English)|numbered]] · [[05 Skírnismál (Old Norse)|Old Norse]]
+- 6 Hárbarðsljóð (The Song of Harbard): [[06 Hárbarðsljóð (English, reading)|reading version]] · [[06 Hárbarðsljóð (English)|numbered]] · [[06 Hárbarðsljóð (Old Norse)|Old Norse]]

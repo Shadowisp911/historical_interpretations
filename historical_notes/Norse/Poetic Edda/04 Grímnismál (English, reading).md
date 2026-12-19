@@ -5,7 +5,7 @@ number: 4
 
 # Grímnismál (The Lay of Grimnir)
 
-*Reading version. The same translation as [[04 Grímnismál (English)]], without stanza numbers.*
+*Reading version. The same translation as [[04 Grímnismál (English)]], without stanza numbers. Plain English spellings of the names: [[00 Name key]].*
 
 **About the sons of King Hrauðungr.** King Hrauðungr had two sons; one was called Agnarr, and the other Geirröðr. Agnarr was ten winters old, and Geirröðr eight. The two of them rowed out in a boat with their fishing lines to catch small fish. The wind drove them out to sea. In the dark of night they were wrecked on a shore, and went up on land; they found a poor farmer. There they stayed the winter. The old woman fostered Agnarr, and the old man fostered Geirröðr and taught him cunning.
 

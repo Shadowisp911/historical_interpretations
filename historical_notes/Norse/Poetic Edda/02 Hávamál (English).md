@@ -7,7 +7,7 @@ translator: "Claude, for this project"
 
 # Hávamál (The Sayings of the High One)
 
-A plain English translation made directly from Neckel's Old Norse in [[02 Hávamál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.
+A plain English translation made directly from Neckel's Old Norse in [[02 Hávamál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes. Names are in Old Norse; [[00 Name key]] gives their plain English spellings.
 
 **1** All the doorways, before one walks in,  
 one should look around,  

@@ -5,7 +5,7 @@ number: 1
 
 # Völuspá (The Seeress's Prophecy)
 
-*Reading version. The same translation as [[01 Völuspá (English)]], without stanza numbers.*
+*Reading version. The same translation as [[01 Völuspá (English)]], without stanza numbers. Plain English spellings of the names: [[00 Name key]].*
 
 I ask a hearing of all the holy kindreds,  
 greater and lesser, the sons of Heimdallr!  

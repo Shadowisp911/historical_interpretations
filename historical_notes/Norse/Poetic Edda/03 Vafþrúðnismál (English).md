@@ -7,7 +7,7 @@ translator: "Claude, for this project"
 
 # Vafþrúðnismál (The Lay of Vafthrudnir)
 
-A plain English translation made directly from Neckel's Old Norse in [[03 Vafþrúðnismál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.
+A plain English translation made directly from Neckel's Old Norse in [[03 Vafþrúðnismál (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes. Names are in Old Norse; [[00 Name key]] gives their plain English spellings.
 
 **1** "Advise me now, Frigg, since I have a mind to go  
 to visit Vafþrúðnir!  

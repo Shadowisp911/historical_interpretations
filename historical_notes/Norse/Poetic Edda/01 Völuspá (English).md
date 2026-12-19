@@ -7,7 +7,7 @@ translator: "Claude, for this project"
 
 # Völuspá (The Seeress's Prophecy)
 
-A plain English translation made directly from Neckel's Old Norse in [[01 Völuspá (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes.
+A plain English translation made directly from Neckel's Old Norse in [[01 Völuspá (Old Norse)]], stanza for stanza and line for line, with Neckel's stanza numbers. There are no notes. Names are in Old Norse; [[00 Name key]] gives their plain English spellings.
 
 **1** I ask a hearing of all the holy kindreds,  
 greater and lesser, the sons of Heimdallr!  

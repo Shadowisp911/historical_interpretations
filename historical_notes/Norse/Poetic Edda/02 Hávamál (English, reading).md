@@ -5,7 +5,7 @@ number: 2
 
 # Hávamál (The Sayings of the High One)
 
-*Reading version. The same translation as [[02 Hávamál (English)]], without stanza numbers.*
+*Reading version. The same translation as [[02 Hávamál (English)]], without stanza numbers. Plain English spellings of the names: [[00 Name key]].*
 
 All the doorways, before one walks in,  
 one should look around,  
