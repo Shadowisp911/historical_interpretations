@@ -23,7 +23,7 @@ The well-known English translations (Miriam Lichtheim 1976, Edward Wente 1972, W
 | 4,7 and 8,7 | Set as Heru's "elder brother"; Heru as Set's "young brother" | "adult uncle" and "little nephew" | The Egyptian literally says "big brother" and "little brother"; Popko gives the actual family relation. Ours is literal but can confuse. Suggest "his uncle, the elder" style, or keep with the name key explaining. Your call. |
 | 5,6 | Nemty "sitting near his boat" | Nemty "just turning to his boat" | Minor. Either. |
 | 6,7 | Set "stood behind a tree" | "behind a sycamore" | The Egyptian word means sycamore fig. Change to "sycamore". |
-| 6,14 and 7,1 | Aset: "Weep for yourself!"; Set goes off "weeping" | "Shame on you (?)!"; Set goes off "ashamed (?)" | Uncertain: the Egyptian word is rare. Both are found in other translations. Keep ours or change; your call. |
+| 6,14 and 7,1 | Aset: "Weep for yourself!"; Set goes off "weeping" | "Shame on you (?)!"; Set goes off "ashamed (?)" | Uncertain: the Egyptian word is rare and its meaning is debated. Keep ours or change; your call. |
 | 7,3 | Set: "She has played a trick on me again." | "She has made a great fuss at me again." | The word means shouting or making a scene. Change to "She has made a scene in front of me again." |
 | 8,12 | Aset brought "a hank of yarn" | "a rope one *hepet* long" (a measure of length) | Minor. Change to "a length of rope" for clarity. |
 | 9,6 | Set: "Do you love the stranger more than your brother of one mother, Set?" | "Do you want to be hostile to Set, your brother of one mother?" | Uncertain: a word is missing in the papyrus and editors restore it differently. Ours follows the restoration in our transliteration. Keep ours. |
