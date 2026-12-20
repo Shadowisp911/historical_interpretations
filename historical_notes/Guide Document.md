@@ -21,7 +21,7 @@ The goal is to read ancient myths first-hand to understand human storytelling an
 
 ## Tracker
 
-Greek is under way, with the Odyssey complete. Norse is under way, with the Poetic Edda complete. The other 11 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
+Greek is under way, with the Odyssey complete. Norse is under way, with the Poetic Edda and the Völsunga saga complete. The other 11 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
 
 | Tradition | Status | Original language(s) | Approx. date of texts | Public-domain English |
 | --- | --- | --- | --- | --- |
@@ -55,9 +55,9 @@ The Greek tradition has several core texts. The Greek row above stays at Transla
 
 | Text | Status | Notes |
 | --- | --- | --- |
-| *Poetic Edda* | **Complete** (Dec 19, 2026) | All 35 poems translated from Gustav Neckel's Old Norse edition (1914): the 31 Codex Regius poems in manuscript order, then Baldrs draumar, Rígsþula, Hyndluljóð and Grottasöngr. Sources and poem list: [[Poetic Edda sources]]. Name key: [[00 Name key]]. Printable edition: `Norse/Poetic Edda/Print edition/`. |
+| *Poetic Edda* | **Complete** (Dec 19, 2026) | All 35 poems translated from Gustav Neckel's Old Norse edition (1914): the 31 Codex Regius poems in manuscript order, then Baldrs draumar, Rígsþula, Hyndluljóð and Grottasöngr. Sources and poem list: [[Poetic Edda sources]]. Name key: [[Norse/Poetic Edda/00 Name key|00 Name key]]. Printable edition: `Norse/Poetic Edda/Print edition/`. |
 | Snorri Sturluson, *Prose Edda* | Not started | |
-| *Völsunga saga* | Not started | |
+| *Völsunga saga* | **Complete** (Dec 20, 2026) | All 43 chapters translated from Bugge's Old Norse text as edited by Wilhelm Ranisch (1908), with the saga's 30 verses set as verse. Sources: [[Völsunga saga sources]]. Name key: [[Norse/Völsunga saga/00 Name key|00 Name key]]. Printable edition: `Norse/Völsunga saga/Print edition/`. |
 
 ## Key texts and translations
 
