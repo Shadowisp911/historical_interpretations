@@ -21,12 +21,12 @@ The goal is to read ancient myths first-hand to understand human storytelling an
 
 ## Tracker
 
-Greek is under way, with the Odyssey complete. Norse is under way, with the Poetic Edda and the Völsunga saga complete. The other 11 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
+Greek is under way, with the Odyssey complete. Norse is under way, with the Poetic Edda and the Völsunga saga complete. Egyptian is under way, with the Contendings of Horus and Set complete. The other 10 are candidates. Edit the Status cell as work moves along. The last column says how easy it is to find a free, out-of-copyright English translation to work from.
 
 | Tradition | Status | Original language(s) | Approx. date of texts | Public-domain English |
 | --- | --- | --- | --- | --- |
 | Mesopotamian | Not chosen | Sumerian, Akkadian | c. 2100–600 BCE | Some |
-| Egyptian | Not chosen | Egyptian (Old, Middle, Late) | c. 2400 BCE–100 CE | Plenty |
+| Egyptian | Translating | Egyptian (Old, Middle, Late) | c. 2400 BCE–100 CE | Plenty |
 | Greek | Translating | Ancient Greek | c. 750 BCE–200 CE | Plenty |
 | Roman | Not chosen | Latin | 1st c. BCE–1st c. CE | Plenty |
 | Norse | Translating | Old Norse | written c. 1220–1270 CE | Plenty |
@@ -58,6 +58,14 @@ The Greek tradition has several core texts. The Greek row above stays at Transla
 | *Poetic Edda* | **Complete** (Dec 19, 2026) | All 35 poems translated from Gustav Neckel's Old Norse edition (1914): the 31 Codex Regius poems in manuscript order, then Baldrs draumar, Rígsþula, Hyndluljóð and Grottasöngr. Sources and poem list: [[Poetic Edda sources]]. Name key: [[Norse/Poetic Edda/00 Name key|00 Name key]]. Printable edition: `Norse/Poetic Edda/Print edition/`. |
 | Snorri Sturluson, *Prose Edda* | Not started | |
 | *Völsunga saga* | **Complete** (Dec 20, 2026) | All 43 chapters translated from Bugge's Old Norse text as edited by Wilhelm Ranisch (1908), with the saga's 30 verses set as verse. Sources: [[Völsunga saga sources]]. Name key: [[Norse/Völsunga saga/00 Name key|00 Name key]]. Printable edition: `Norse/Völsunga saga/Print edition/`. |
+
+### Egyptian texts
+
+Egyptian is written in hieroglyphs, or on papyrus in hieratic, the joined-up form. Our base texts are Egyptologists' hieroglyphic editions, read through a published transliteration (the Egyptian words in Latin letters), and translated by us from that.
+
+| Text | Status | Notes |
+| --- | --- | --- |
+| *The Contendings of Horus and Set* | **Complete** (Dec 20, 2026) | Translated from the Late Egyptian of Papyrus Chester Beatty I (pages 1-16), as edited by Alan Gardiner in *Late-Egyptian Stories* (1932), using Lutz Popko's transliteration for the Thesaurus Linguae Aegyptiae. Sources: [[The Contendings of Horus and Set sources]]. Name key: [[Egyptian/Contendings of Horus and Set/00 Name key|00 Name key]]. Printable edition: `Egyptian/Contendings of Horus and Set/Print edition/`. |
 
 ## Key texts and translations
 
