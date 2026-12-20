@@ -9,7 +9,7 @@
 @S15 Then [Inheret] said: "Let the royal name-ring be taken for Heru, and let the [White Crown] be put on his head."
 @S17 Then the Lord of All was silent for a [long] time, for he was angry with the Nine Gods.
 @S18 Then Set, son of Nut, said: "Let him be sent outside with me, and I will let you see my hand overcome his hand in front of the Nine Gods, since no one knows [any] other way to strip him of it."
-@S21 Then Djehuty said to him: "Shall we not know who is in the wrong? Shall the office of Wesir be given to Set while his son Heru is standing there?"
+@S21 Then Djehuty said to him: "We will not stand for such a wrong! Shall the office of Wesir be given to Set while his son Heru is standing there?"
 @S24 Then Ra-Heru-akhty was very angry indeed, for Ra[-Heru-akhty] wished to give the office to Set, great of strength, son of Nut.
 @S26 And Inheret gave a great cry before the Nine Gods, saying: "What are we to do?"
 @S28 Then Atum, the Great Prince who is in Iunu, said: "Let Banebdjedet, the great living god, be summoned, so that he may judge the two lads."
@@ -28,11 +28,11 @@
 
 ## Baba's insult
 @S63 Then the Lord of All was angry with Heru, and he said to him: "You are weak in your body, and this office is too great for you, you lad whose breath stinks in his mouth!"
-@S67 Then Inheret was angry a million times over, and so was the whole of the Nine Gods, the Thirty as well. And the god Baba rose up and said to Ra-Heru-akhty: "Your shrine is empty!"
+@S67 Then Inheret was angry a million times over, and so was the whole of the Nine Gods, sitting as the court of the Thirty. And the god Baba rose up and said to Ra-Heru-akhty: "Your shrine is empty!"
 @S71 Then Ra-Heru-akhty was hurt by the answer that had been made to him, and he lay down on his back, and his heart was very sore.
 @S73 Then the Nine Gods went outside, and they gave a great cry in the face of the god Baba, and they said to him: "Get out! This crime you have done is very great!" And they went to their tents.
 @S79 Then the great god spent a day lying on his back in his pavilion, and his heart was very sore, and he was alone.
-@S80 Now after a long time, Hut-Heru, Lady of the Southern Sycamore, came, and she stood before her father, the Lord of All, and she uncovered her nakedness in front of his face. Then the great god laughed at her.
+@S80 Now after a long time, Hut-Heru, Lady of the Southern Sycamore, came, and she stood before her father, the Lord of All, and she uncovered her private parts in front of his face. Then the great god laughed at her.
 @S84 Then he rose up and sat with the Great Nine Gods, and he said to Heru and Set: "Speak for yourselves."
 @S88 Then Set, great of strength, son of Nut, said: "As for me, I am Set, the greatest in strength among the Nine Gods. I kill the enemy of Ra every day, standing at the front of the Boat of Millions, and no other god can do it. I should receive the office of Wesir."
 @S92 Then they said: "Set son of Nut is right."
@@ -59,13 +59,13 @@
 @S141 Then he ferried her across to the Island-in-the-Middle. Now as she was walking under the trees, she looked, and she saw the Nine Gods sitting and eating bread before the Lord of All in his pavilion.
 @S144 Then Set looked, and he saw her coming from far off. Then she cast a spell with her magic, and she changed herself into a young girl, beautiful in her body, and there was none like her in the whole land. Then he desired her very badly.
 @S149 Then Set rose up from where he was sitting, eating bread with the Great Nine Gods, and he went to catch up with her, and no one but he had seen her.
-@S151 Then he stood behind a tree, and he called out to her, and he said to her: "I am here with you, beautiful girl!"
+@S151 Then he stood behind a sycamore, and he called out to her, and he said to her: "I am here with you, beautiful girl!"
 @S155 She said to him: "No, my great lord! As for me, I was the wife of a herdsman, and I bore him a son. My husband died, and the lad began to look after his father's cattle. But then a stranger came, and he sat down in my cattle shed, and this is what he said to my son: 'I will beat you, and I will take away your father's cattle, and I will throw you out.' So he said to him. Now I want you to be a champion for him."
 @S164 Then Set said to her: "Shall the cattle be given to the stranger while the son of the man of the house is still alive?"
 @S166 Then Aset changed herself into a kite, and she flew up and perched on the top of an acacia, and she called out to Set, and she said to him: "Weep for yourself! It is your own mouth that has said it. It is your own cleverness that has judged you. What is wrong with you now?"
 @S175 Then he stood there weeping, and he went to where Ra-Heru-akhty was, weeping.
 @S177 Then Ra-Heru-akhty said to him: "What is wrong with you now?"
-@S179 Then Set said to him: "That wicked woman has come to me again. She has played a trick on me again. She changed herself into a beautiful girl in front of me, and she said to me: 'As for me, I was the wife of a herdsman. He died, and I bore him a son, and he looks after his father's cattle. But a stranger came into my cattle shed with my son, and I gave him bread. Then many days after this the intruder said to my son: I will beat you, and I will take away your father's cattle, and they will be mine.' So she said to me."
+@S179 Then Set said to him: "That wicked woman has come to me again. She has made a scene in front of me again. She changed herself into a beautiful girl in front of me, and she said to me: 'As for me, I was the wife of a herdsman. He died, and I bore him a son, and he looks after his father's cattle. But a stranger came into my cattle shed with my son, and I gave him bread. Then many days after this the intruder said to my son: I will beat you, and I will take away your father's cattle, and they will be mine.' So she said to me."
 @S190 Then Ra-Heru-akhty said to him: "And what did you say to her?"
 @S192 Then Set said to him: "I said to her: 'Shall the cattle be given to the stranger while the son of the man of the house is still alive?' So I said to her. 'The intruder's face should be beaten with a stick, and he should be thrown out, and your son should be put in the place of his father.' So I said to her."
 @S196 Then Ra-Heru-akhty said to him: "Well, look: it is you who have judged yourself. What is wrong with you now?"
@@ -84,7 +84,7 @@
 @S223 Then Set said to Heru: "Come, let us change ourselves into two hippopotamuses, and let us plunge into the deep water in the middle of the Great Green. Whoever comes up within the span of three months of days, the office shall not be given to him."
 @S226 Then the two of them plunged.
 @S227 Then Aset sat weeping, saying: "Set has killed Heru, my son!"
-@S229 Then she brought a hank of yarn, and she made a rope. She brought a deben of copper, and she cast it into a harpoon for the water, and she tied the rope to it, and she threw it into the water at the place where Heru and Set had plunged.
+@S229 Then she brought a length of rope, and she made a noose. She brought a deben of copper, and she cast it into a harpoon for the water, and she tied the rope to it, and she threw it into the water at the place where Heru and Set had plunged.
 @S235 Then the copper bit into the body of her son Heru. Then Heru gave a great cry, saying: "Come to me, my mother Aset, my mother! Call to your copper! Let go of me! I am Heru son of Aset!"
 @S241 Then Aset gave a great cry, and she said to her copper: "Let go of him! Look, this is my son Heru, my child!" Then her copper let go of him.
 @S246 Then she threw it into the water again, and it bit into the body of Set. Then Set gave a great cry, saying: "What have I done to you, my sister Aset? Call to your copper! Let go of me! I am your brother, born of your own mother, Aset!"
@@ -110,8 +110,8 @@
 @S312 Then Set said to Heru: "Come, let us have a holiday at my house." Then Heru said to him: "I will, yes, I will!"
 @S317 Now afterwards, at evening time, a bed was spread for them, and the two of them lay down.
 @S319 And in the night Set made his penis stiff, and he put his penis between the thighs of Heru. Then Heru put his two hands between his thighs, and he caught the semen of Set.
-@S323 Then Heru went to say to his mother Aset: "Come to me, Aset, my mother! Come and see what Set has done to me!" And he opened his hand, and he let her see the semen of Set.
-@S328 She gave a great cry, and she took her copper knife, and she cut off his hand, and she threw it into the water, and she drew out for him a hand of equal worth.
+@S323 Then Heru went to say to his mother Aset: "Come to me, Aset, my mother! Come and see what Set has done to me!" And he opened his hands, and he let her see the semen of Set.
+@S328 She gave a great cry, and she took her copper knife, and she cut off his hands, and she threw them into the water, and she drew out for him hands of equal worth.
 @S333 Then she brought a little sweet ointment, and she put it on the penis of Heru. Then she made it stiff, and she put it into a jar, and he let his semen run down into it.
 @S338 Then Aset went, carrying the semen of Heru, in the morning time, to the garden of Set, and she said to Set's gardener: "What vegetable is it that Set eats here with you?"
 @S341 Then the gardener said to her: "He does not eat any vegetable here with me except lettuces."
@@ -121,7 +121,7 @@
 ## The two seeds speak
 @S347 Then Set went to say to Heru: "Come, let us go, so that I may contend with you in the court." Then Heru said to him: "I will, yes, I will!"
 @S353 Then the two of them went to the court, and they stood before the Great Nine Gods, and they were told: "Speak for yourselves."
-@S357 Then Set said: "Let the office of Ruler, may he live, be whole and healthy, be given to me. As for Heru, the one standing here, I have done the work of a warrior against him."
+@S357 Then Set said: "Let the office of Ruler, may he live, be whole and healthy, be given to me. As for Heru, the one standing here, I have done a man's work on him."
 @S359 Then the Nine Gods gave a great cry, and they spat in the face of Heru. Then Heru laughed at them.
 @S362 Then Heru swore an oath by the god, saying: "Everything Set has said is false. Let the semen of Set be called, and let us see where it answers from. And let mine be called, and let us see where it answers from."
 @S365 Then Djehuty, lord of the god's words, true scribe of the Nine Gods, laid his hand on the arm of Heru, and he said: "Come out, semen of Set!" And it answered him from the water in the middle of the marsh.
@@ -167,6 +167,6 @@
 @S487 Then Ptah the great, South of his Wall, lord of Ankhtawy, said: "What is to be done for Set? For look, Heru has been put in the seat of his father Wesir."
 @S490 Then Ra-Heru-akhty said: "Let Set son of Nut be given to me. He shall live with me, and be with me as a son, and he shall thunder in the sky, and men shall be afraid of him."
 @S493 Then they went to say to Ra-Heru-akhty: "Heru son of Aset has arisen as Ruler, may he live, be whole and healthy!"
-@S495 Then Ra was very, very glad, and he said to the Nine Gods: "Shout for joy to the ground, to the ground, for Heru son of Aset!"
+@S495 Then Ra was very, very glad, and he said to the Nine Gods: "Rejoice! Bow down to the ground, to the ground, for Heru son of Aset!"
 @S498 Then Aset said: "Heru has arisen as Ruler, may he live, be whole and healthy! The Nine Gods are in festival, the sky is in joy. They put on garlands when they see Heru son of Aset, arisen as great Ruler of Egypt, may he live, be whole and healthy. The Nine Gods, their hearts are content. The whole land is in jubilation, when they see Heru son of Aset, now that the office of his father Wesir, lord of Djedu, has been handed over to him."
 @S505 It has come to a good end, in Waset, the Place of Truth.

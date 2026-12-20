@@ -9,7 +9,7 @@ Our English ([[The Contendings of Horus and Set (English)]]) was checked sentenc
 
 The well-known English translations (Miriam Lichtheim 1976, Edward Wente 1972, William Kelly Simpson 2003) are still in copyright and could not be reached from here, so they were not used.
 
-**Result:** in about 485 of the 505 sentences the two translations say the same thing. The places where they differ are listed below. Nothing has been changed yet. Each entry gives the papyrus line, what ours says, what Popko says, and a suggestion. "Uncertain" means the Egyptian word itself is unclear and scholars disagree, so either version is defensible.
+**Result:** in about 485 of the 505 sentences the two translations say the same thing. The places where they differ are listed below. On Dec 20, 2026 Emma chose to apply the nine suggestions marked "Change"; they are now in the translation. The uncertain places were left as they were. Each entry gives the papyrus line, what ours says, what Popko says, and a suggestion. "Uncertain" means the Egyptian word itself is unclear and scholars disagree, so either version is defensible.
 
 ## Places where the meaning differs
 
