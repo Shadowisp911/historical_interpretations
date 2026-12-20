@@ -32,7 +32,7 @@ The translation gives the names in a simple spelling of their Egyptian form (Her
 | Ra-Heru-akhty | Re-Harakhti | Pꜣ-Rꜥ-Ḥr,w-ꜣḫ,tj | Ra as "Heru of the Two Horizons"; the same god as the Lord of All |
 | Sau | Sais | Sꜣw | Neit's city in the western Delta |
 | Set | Seth | Stẖ | Brother of Wesir and Aset, Heru's rival |
-| Setjet | Setjet | Sṯ,t | A place where Banebdjedet lives; the name is restored and uncertain |
+| Setjet | Sehel | Sṯ,t | The region of the island of Sehel near Aswan, where Banebdjedet lives (the name is restored in a gap) |
 | Shu | Shu | Šw | God of air, son of Ra |
 | Sobek | Sobek | Sbk | The crocodile god |
 | Waset | Thebes | Wꜣs,t | The city where the papyrus was copied |
